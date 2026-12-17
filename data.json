@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797521780953,
+  "version": 1797521955712,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -147,6 +147,7 @@
      459
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -181,6 +182,7 @@
      175
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -215,6 +217,7 @@
      460
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -357,6 +360,7 @@
      545
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -391,6 +395,7 @@
      3846
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -425,6 +430,7 @@
      1068
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -459,6 +465,7 @@
      209
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -493,6 +500,7 @@
      399
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -527,6 +535,7 @@
      190
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -561,6 +570,7 @@
      166
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -595,6 +605,7 @@
      115
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -629,6 +640,7 @@
      342
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -663,6 +675,7 @@
      185
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -697,6 +710,7 @@
      310
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -731,6 +745,7 @@
      210
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -765,6 +780,7 @@
      146
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -799,6 +815,7 @@
      1529
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -833,6 +850,7 @@
      149
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -867,6 +885,7 @@
      97
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -901,6 +920,7 @@
      73
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -935,6 +955,7 @@
      242
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -969,6 +990,7 @@
      1075
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -1003,6 +1025,7 @@
      795
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -1037,6 +1060,7 @@
      10
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -1071,6 +1095,7 @@
      170
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -1105,6 +1130,7 @@
      10
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -1139,6 +1165,7 @@
      255
     ]
    ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -1173,9 +1200,1165 @@
      327
     ]
    ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-115kv6ns91",
+   "cat": "audio",
+   "name": "ลำโพงบลูทูธ JMAX JM-1E เชื่อมต่อได้ 2 ตัว พร้อมสายหิ้ว",
+   "brand": "JMAX",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztd-mfkoiphs91ji5d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/115Kv6Ns91",
+     "price": 114,
+     "full": 393,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     114
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-3g6660v74d",
+   "cat": "audio",
+   "name": "ลำโพงบลูทูธ JMAX JM-4D 10W เชื่อมต่อได้ 2 ตัว",
+   "brand": "JMAX",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztf-mfkr67afturud7.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3g6660V74d",
+     "price": 310,
+     "full": 1000,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     310
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-8krveaqxwe",
+   "cat": "audio",
+   "name": "ลำโพงบลูทูธคาราโอเกะ K12 ไมค์คู่ ไฟ RGB พกพา",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r98o-lya6ytsg6ld5bd.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8KrveaQxWe",
+     "price": 93,
+     "full": 404,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 30000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     93
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-5autsmzeb6",
+   "cat": "phone",
+   "name": "ฟิล์มกระจกเต็มจอ iPhone แบบกันมอง",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ra0k-mdgx40yagrf7fb.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5AutsmzEB6",
+     "price": 44,
+     "full": 152,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     44
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-8fum3dzagc",
+   "cat": "phone",
+   "name": "ฟิล์มกระจก X-GORiLLA เกรดพรีเมียม สำหรับไอโฟน",
+   "brand": "X-GORiLLA",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7rasf-m7grlexnehbkd3.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8fUm3DzAgc",
+     "price": 179,
+     "full": 407,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 8000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     179
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-8ayvsje8xb",
+   "cat": "phone",
+   "name": "ฟิล์มไฮโดรเจล Focus Hydroplus ฟิล์มหลังรอบเครื่อง iPhone",
+   "brand": "Focus",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztq-mw6njrdgzeh1e4.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8AYVSJE8Xb",
+     "price": 66,
+     "full": 330,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 7000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     66
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-3ltfhrwxr7",
+   "cat": "computer",
+   "name": "คีย์บอร์ดเกมมิ่ง IWACHI K5 ไฟ RGB ภาษาไทย",
+   "brand": "IWACHI",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztc-mvr0vbanhvd29a.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3LTFhRWxR7",
+     "price": 148,
+     "full": 344,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 831
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     148
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-1cnjjzb2g",
+   "cat": "computer",
+   "name": "คีย์บอร์ดเมคานิคอล FANTECH MK889 ไฟ RGB",
+   "brand": "FANTECH",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztc-msxwvn5edtdxc1.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1CnjJzb2G",
+     "price": 890,
+     "full": 1780,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 330
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     890
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-80f5g2vdbm",
+   "cat": "appliance",
+   "name": "พัดลมตั้งโต๊ะ Hatari CycloneMax 8 นิ้ว ประกันมอเตอร์ 3 ปี",
+   "brand": "Hatari",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7rasl-m5axz9wjoa0m27.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/80F5G2VdBM",
+     "price": 548,
+     "full": 596,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     548
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-8fum3glrpm",
+   "cat": "appliance",
+   "name": "พัดลมตั้งพื้น KASHIWA FS-1812 18 นิ้ว ลมแรง",
+   "brand": "KASHIWA",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zte-mojkb4g0f3lsf2.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8fUm3GlRpM",
+     "price": 1119,
+     "full": 2072,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     1119
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-bwdveubhp",
+   "cat": "appliance",
+   "name": "พัดลมสไลด์ Hatari 16 นิ้ว S16M1 ประกันมอเตอร์ 3 ปี",
+   "brand": "Hatari",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7rase-m4tpmicudulm12.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/BWDveUBHP",
+     "price": 1148,
+     "full": 1148,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     1148
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-50btgyau12",
+   "cat": "fashion",
+   "name": "กางเกงขายาวสไตล์เกาหลี ผ้ายืด กระเป๋ามีซิป",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zte-mj6higp15eyv4a.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/50bTgYAU12",
+     "price": 259,
+     "full": 398,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     259
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-1w1bw7caww",
+   "cat": "fashion",
+   "name": "กางเกงคาร์โก้ SpinnyHouse เอวยางยืด",
+   "brand": "SpinnyHouse",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134201-81zte-mv38v6dta9kz8c.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1W1bW7cAww",
+     "price": 67,
+     "full": 197,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 7000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     67
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-4vfd5diqfk",
+   "cat": "fashion",
+   "name": "กางเกงวอร์มขายาวขากว้าง NICO BRA ทรงหลวม",
+   "brand": "NICO BRA",
+   "img": "https://down-bs-th.img.susercontent.com/cn-11134207-820l4-mnb9jdsmot8hed.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4VfD5diQFk",
+     "price": 129,
+     "full": 193,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     129
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-3ltfhvmsz3",
+   "cat": "beauty",
+   "name": "นีเวีย ลูมินัส630 สกิน โกลว์ เซรั่ม 7 มล. x6",
+   "brand": "NIVEA",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ra0o-mbrp7qyggk0jca.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3LTFhVmSZ3",
+     "price": 222,
+     "full": 234,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     222
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-2bhijn7ord",
+   "cat": "beauty",
+   "name": "The Ordinary Niacinamide 10% + Zinc 1% เซรั่มลดสิว",
+   "brand": "The Ordinary",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-824jc-med1rm2xdv5y16.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2BHIJN7Ord",
+     "price": 370,
+     "full": 370,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 7000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     370
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-40iwukie32",
+   "cat": "beauty",
+   "name": "d'Alba White Truffle First Spray Serum 50/100ml",
+   "brand": "d'Alba",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134207-824gz-mpn2q17lujnk28.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/40iwUkIE32",
+     "price": 371,
+     "full": 700,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     371
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-2laivhkf1v",
+   "cat": "home",
+   "name": "กล่องเก็บเสื้อผ้า GREENIKA 240 ลิตร ผ้าหนา กันน้ำ",
+   "brand": "GREENIKA",
+   "img": "https://down-bs-th.img.susercontent.com/cn-11134207-7r98o-lyhpyoc22wma13.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2LaiVhKf1v",
+     "price": 72,
+     "full": 160,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     72
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-7pvf3oh7cx",
+   "cat": "home",
+   "name": "กล่องเก็บของพลาสติก Living ฝาสไลด์ 25–400 ลิตร",
+   "brand": "Living",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7rasj-m7pwq6ioygty80.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7pvf3oH7Cx",
+     "price": 57,
+     "full": 119,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     57
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-7kzostw532",
+   "cat": "home",
+   "name": "กล่องอาหารแก้ว AIKOKY กันรั่ว ทนร้อนทนเย็น",
+   "brand": "AIKOKY",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-7rffr-m9r7570ry8nt5a.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7KzOStW532",
+     "price": 24,
+     "full": 50,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     24
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-6anr4mlyin",
+   "cat": "baby",
+   "name": "ทิชชู่เปียกเด็ก POOMSOFT 80 แผ่น x 5 แพ็ก",
+   "brand": "POOMSOFT",
+   "img": "https://down-bs-th.img.susercontent.com/4f33fa81fbb9fde1cf428261fd0fd94f.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6AnR4mLYIN",
+     "price": 106,
+     "full": 200,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     106
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-70my4jblyb",
+   "cat": "baby",
+   "name": "ทิชชู่เปียก DODOLOVE Baby Wipes ยกลัง 6 แพ็ก",
+   "brand": "DODOLOVE",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztd-mrmx6th9h1qg9b.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/70MY4JblYb",
+     "price": 122,
+     "full": 642,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     122
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-70my4jou3x",
+   "cat": "baby",
+   "name": "ทิชชู่เปียก ViVa Prebiotic Baby Wipes 40 แผ่น x 6",
+   "brand": "ViVa",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ra0q-md4wkm83uev9d1.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/70MY4JoU3x",
+     "price": 125,
+     "full": 132,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     125
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-7vioffz6if",
+   "cat": "sport",
+   "name": "เสื่อโยคะ TRAILTOP NBR หนา 8/10 มม. กันลื่น",
+   "brand": "TRAILTOP",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztj-mun5p38wk3r8a0.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7VIofFz6If",
+     "price": 115,
+     "full": 240,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     115
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-5vxkhakfaq",
+   "cat": "sport",
+   "name": "แผ่นยางปูพื้น EVA 1x1 ม. หนา 2.5 ซม. กันลื่น",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r98v-lp7pq7ms1x8e00.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5VXkHaKfaq",
+     "price": 152,
+     "full": 345,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     152
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-7afygfc8mo",
+   "cat": "pet",
+   "name": "แผ่นรองฉี่สุนัข EGG ซึมซับดี ต้านแบคทีเรีย",
+   "brand": "EGG",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7qul3-lgylrzka8duw84.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7AfyGfC8MO",
+     "price": 102,
+     "full": 300,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     102
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-115kvkrczj",
+   "cat": "pet",
+   "name": "ทรายแมวเต้าหู้ PMT 6 ลิตร กำจัดกลิ่น",
+   "brand": "PMT",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ras9-m7a94exf4zq2b3.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/115KvKrCzJ",
+     "price": 68,
+     "full": 139,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     68
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-9kksqeygqd",
+   "cat": "pet",
+   "name": "ทรายเต้าหู้ Meow Space ยกลัง 4 ถุง (24 ลิตร)",
+   "brand": "Meow Space",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-825ag-mv09tmzjgv0he0.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9KkSqeYgQd",
+     "price": 308,
+     "full": 497,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     308
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-6l6rh9pt4l",
+   "cat": "toys",
+   "name": "เกมบล็อกตัวต่อเปลี่ยนหน้า เกมฝึกสมอง 2–4 คน",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r98u-loxpg73nbhpl10.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6L6rH9pt4L",
+     "price": 25,
+     "full": 66,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     25
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-6anr4r2lvn",
+   "cat": "toys",
+   "name": "เกม Tic Tac Toe กระดานฝึกความจำ เล่นทั้งครอบครัว",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-82630-mlad6ic03thr60.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6AnR4r2LVn",
+     "price": 168,
+     "full": 600,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     168
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-8ayvsxqknk",
+   "cat": "food",
+   "name": "ขนมปังปี๊บ VFOODS ขนาดกลาง 750 ก.–1.3 กก.",
+   "brand": "VFOODS",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7rasc-m1rxdd6qgi211e.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8AYVSXqknk",
+     "price": 150,
+     "full": 221,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     150
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-6l6rhbevtx",
+   "cat": "food",
+   "name": "บราวนี่ช็อกโกแลต ริณริณ 12 ชิ้น",
+   "brand": "ริณริณ",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ra0k-mc3n56g079bb7d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6L6rHBEVTX",
+     "price": 41,
+     "full": 55,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     41
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-1gl1ibjcgo",
+   "cat": "food",
+   "name": "ขนมปังปี๊บจิ๋ว VFOODS 250–430 ก.",
+   "brand": "VFOODS",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7rasd-m4qz4l87a47ofe.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1gL1ibjCGo",
+     "price": 69,
+     "full": 85,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     69
+    ]
+   ],
+   "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   }
  ],
- "exported": "2026-12-17T15:36:20.953Z"
+ "exported": "2026-12-17T15:39:15.712Z"
 }
