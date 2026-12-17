@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797522377691,
+  "version": 1797522740709,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -2361,7 +2361,2037 @@
    "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
+  },
+  {
+   "id": "s-50bth1ht3a",
+   "cat": "audio",
+   "name": "หูฟังไร้สาย JBL Tune Flex 2 ตัดเสียงรบกวน Adaptive ANC",
+   "brand": "JBL",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztc-mw6z659hc9hme7.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/50bTh1HT3a",
+     "price": 3290,
+     "full": 4329,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     3290
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-40iwvbygdr",
+   "cat": "audio",
+   "name": "ลำโพงติดรถยนต์ JBL Stage1 62 แกนร่วม 6.5 นิ้ว",
+   "brand": "JBL",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zte-mpt0no70k2yz68.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/40iwVBYGdR",
+     "price": 1590,
+     "full": 2607,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     1590
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-8pocg4wdo8",
+   "cat": "audio",
+   "name": "ลำโพงติดรถยนต์ JBL Stage 2 ทาง/3 ทาง 6.5 นิ้ว (1 คู่)",
+   "brand": "JBL",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztk-mpt0ak6tsbup72.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8poCG4Wdo8",
+     "price": 1471,
+     "full": 3976,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     1471
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-2gdyukcwio",
+   "cat": "audio",
+   "name": "หูฟังบลูทูธ Anker Soundcore R50i NC แปลภาษาด้วย AI",
+   "brand": "Soundcore",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zte-mwh7jeq7myocab.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2gDYukcwIO",
+     "price": 671,
+     "full": 746,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     671
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-80f5gyan7t",
+   "cat": "audio",
+   "name": "ลำโพงบลูทูธ Anker Soundcore Select 4 Go กันน้ำ",
+   "brand": "Soundcore",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztq-mwh7h28yv40d7f.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/80F5GYaN7t",
+     "price": 899,
+     "full": 899,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 790
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     899
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-9fnjfdsf32",
+   "cat": "audio",
+   "name": "หูฟังบลูทูธ Xiaomi Redmi Buds 6 Play (ประกันศูนย์ไทย)",
+   "brand": "Xiaomi",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztj-mnm7jvigm2v7f7.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9fNJFdSf32",
+     "price": 368,
+     "full": 497,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 826
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     368
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-9pgjrwkj0z",
+   "cat": "audio",
+   "name": "หูฟังบลูทูธ Xiaomi Redmi Buds 8 Lite ตัดเสียงรบกวน",
+   "brand": "Xiaomi",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztl-mn2nue20zn5vae.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9pgjRwkj0z",
+     "price": 881,
+     "full": 1602,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 38
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     881
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-1gl1jtg9qk",
+   "cat": "audio",
+   "name": "หูฟังแปลภาษา AI Lenovo ERAZER XF38 บลูทูธ 5.4",
+   "brand": "Lenovo",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-7rdxc-mczrbkwlmxqs73.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1gL1jTg9Qk",
+     "price": 652,
+     "full": 1449,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     652
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-a009enrkax",
+   "cat": "audio",
+   "name": "หูฟังบลูทูธ Lenovo LE302 กันน้ำ IPX5",
+   "brand": "Lenovo",
+   "img": "https://down-bs-th.img.susercontent.com/cn-11134207-7ras8-md44lopimctld4.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/A009enRkaX",
+     "price": 324,
+     "full": 531,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     324
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-80f5gazhz5",
+   "cat": "phone",
+   "name": "แบตสำรอง Anker 10000mAh 30W USB-C ชาร์จเร็ว",
+   "brand": "Anker",
+   "img": "https://down-bs-th.img.susercontent.com/cn-11134207-820l4-mwp46mdgjaj55d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/80F5GaZhZ5",
+     "price": 599,
+     "full": 1130,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 280
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     599
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-907csqnht2",
+   "cat": "phone",
+   "name": "แบตสำรอง Anker Zolo 10000/20000mAh PD 30W สายในตัว",
+   "brand": "Anker",
+   "img": "https://down-bs-th.img.susercontent.com/cn-11134207-820l4-mwin3124btvy8f.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/907cSQnHt2",
+     "price": 1682,
+     "full": 2304,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 119
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     1682
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-5qaagccxeu",
+   "cat": "phone",
+   "name": "แบตสำรองแม่เหล็ก Anker MagGo 2 Pro 10000mAh Qi2.2",
+   "brand": "Anker",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztl-mwjoke6uhfr5a5.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5qAagcCXeU",
+     "price": 4899,
+     "full": 5697,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 99
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     4899
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-115kvktihp",
+   "cat": "phone",
+   "name": "มือถือ Samsung Galaxy A07s 4/64GB",
+   "brand": "Samsung",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztc-mwjtougihogdd4.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/115KvkTiHP",
+     "price": 4599,
+     "full": 5475,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     4599
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-4fydiwjlwx",
+   "cat": "computer",
+   "name": "เมาส์ไร้สาย Logitech MX Anywhere 3S",
+   "brand": "Logitech",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztf-mwl8ojjuqex358.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4fydIWJLWx",
+     "price": 2490,
+     "full": 4016,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     2490
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-1qervjiiif",
+   "cat": "computer",
+   "name": "เมาส์ไร้สายคลิกเงียบ Logitech M331 Silent Plus",
+   "brand": "Logitech",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztk-mtagomfc3guhfa.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1qeRvJiIIf",
+     "price": 279,
+     "full": 900,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     279
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-bwdwg1lks",
+   "cat": "computer",
+   "name": "เมาส์ไร้สาย Logitech M171",
+   "brand": "Logitech",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-8259g-mwh0vyi7a3nz8c.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/BWDwG1lks",
+     "price": 259,
+     "full": 740,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     259
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-qlujv6jvk",
+   "cat": "appliance",
+   "name": "ไส้กรองเครื่องฟอกอากาศ Xiaomi 4 Pro/4 Lite/4/Pro H",
+   "brand": "Xiaomi",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztj-mqya2w8yuw3l0a.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/qlujV6jVk",
+     "price": 695,
+     "full": 772,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     695
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-5auttt3r4e",
+   "cat": "appliance",
+   "name": "เครื่องฟอกอากาศ Xiaomi Mi Smart Air Purifier 4 Lite",
+   "brand": "Xiaomi",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r992-lr71irslc6lq1c.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5AuttT3R4E",
+     "price": 4690,
+     "full": 6013,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     4690
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-akd02ykkdr",
+   "cat": "appliance",
+   "name": "เตารีดไอน้ำ Philips GC3929/60 2600 วัตต์",
+   "brand": "Philips",
+   "img": "https://down-bs-th.img.susercontent.com/17896c867374ea0caa85875c721dea61.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AKd02ykKDr",
+     "price": 3422,
+     "full": 4173,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 8000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     3422
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-8fum3vtz8f",
+   "cat": "appliance",
+   "name": "หม้อหุงข้าวดิจิทัล Tefal 1.8 ลิตร หม้อเคลือบ 4 ชั้น",
+   "brand": "Tefal",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztj-mwpi2y0dmsqvd2.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8fUm3vtZ8F",
+     "price": 1589,
+     "full": 2408,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     1589
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-70my4se8nu",
+   "cat": "appliance",
+   "name": "กระทะก้นลึก Tefal Cook Easy 32 ซม.",
+   "brand": "Tefal",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r992-lxt9bpzjpqr42e.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/70MY4sE8nU",
+     "price": 329,
+     "full": 1097,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 7000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     329
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-9kksrycgjn",
+   "cat": "appliance",
+   "name": "ไดร์เป่าผม Panasonic EH-ND37 1800 วัตต์",
+   "brand": "Panasonic",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ra0r-mdcvzxoq4vom45.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9KkSrYCGjn",
+     "price": 690,
+     "full": 793,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 856
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     690
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-gsuxgfhoj",
+   "cat": "fashion",
+   "name": "รองเท้าแตะ adidas Adilette Aqua สีดำ",
+   "brand": "adidas",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-824in-mfjzc1et81scd1.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/gSUXGfhoj",
+     "price": 680,
+     "full": 800,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     680
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-9kksrcplgd",
+   "cat": "fashion",
+   "name": "รองเท้าวิ่ง adidas Adizero Evo SL (ตรวจของแท้โดย SASOM)",
+   "brand": "adidas",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-81zvr-mmj3221bt8nj3d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9KkSrCPlGD",
+     "price": 5120,
+     "full": 5120,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     5120
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-8pocgherdy",
+   "cat": "fashion",
+   "name": "รองเท้าวิ่ง adidas Duramo SL ผู้ชาย สีดำ",
+   "brand": "adidas",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134201-7rasg-m6v5xaxeh48l31.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8poCGHerdY",
+     "price": 2200,
+     "full": 2200,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     2200
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-2vu8if3wfy",
+   "cat": "fashion",
+   "name": "รองเท้าลำลอง Crocs Baya Clog",
+   "brand": "Crocs",
+   "img": "https://down-bs-th.img.susercontent.com/br-11134201-820l8-mve7e19hz37m5c.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2Vu8if3wfy",
+     "price": 1750,
+     "full": 2188,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     1750
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-4qi3uxxgse",
+   "cat": "beauty",
+   "name": "ลา โรช-โพเซย์ Cicaplast Baume B5+ (ขนาดใหญ่)",
+   "brand": "La Roche-Posay",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztm-mef8y5c7jugy49.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4qI3UxxGsE",
+     "price": 976,
+     "full": 1084,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     976
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-4vfd6mhred",
+   "cat": "beauty",
+   "name": "ลา โรช-โพเซย์ Cicaplast Baume B5+ บาล์มบำรุงผิว",
+   "brand": "La Roche-Posay",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztq-ml3bcuuu9vyd33.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4VfD6MHReD",
+     "price": 539,
+     "full": 612,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     539
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-5qaagoua1o",
+   "cat": "beauty",
+   "name": "เซตาฟิล Moisturising Cream ครีมบำรุงผิว",
+   "brand": "Cetaphil",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-8258i-mwpzmpid1q823b.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5qAagouA1O",
+     "price": 245,
+     "full": 318,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     245
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-8fum420hju",
+   "cat": "beauty",
+   "name": "เซตาฟิล Gentle Skin Cleanser เจลล้างหน้า",
+   "brand": "Cetaphil",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-8259l-mwpzn0gc3g20fc.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8fUm420Hju",
+     "price": 218,
+     "full": 260,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     218
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-5frauwtheh",
+   "cat": "beauty",
+   "name": "การ์นิเย่ คัลเลอร์ แนทเชอรัลส์ สีย้อมผม x6",
+   "brand": "Garnier",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztc-mqrgu30lbdvla2.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5frAUWtheh",
+     "price": 333,
+     "full": 392,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     333
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-50bthjesup",
+   "cat": "beauty",
+   "name": "การ์นิเย่ ไมเซล่า วอเตอร์ ฝาชมพู 400 มล. แพ็กคู่",
+   "brand": "Garnier",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztj-mtqekb0n6t5177.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/50bThJESUp",
+     "price": 501,
+     "full": 576,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     501
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-2bhikmdxiq",
+   "cat": "beauty",
+   "name": "ยาสีฟันคอลเกต อ๊อพติคไวท์ เพอร์เพิล 100 ก.",
+   "brand": "Colgate",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zte-mv3fenco0e857b.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2BHIKMdxIQ",
+     "price": 112,
+     "full": 149,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     112
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-9v3t3qvdzr",
+   "cat": "beauty",
+   "name": "ยาสีฟันคอลเกต หลอดเล็ก 20 ก. ยกโหล",
+   "brand": "Colgate",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ra0s-mdeaphph8etcb6.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9V3t3qVDZr",
+     "price": 124,
+     "full": 124,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 269
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     124
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-w94l3vool",
+   "cat": "home",
+   "name": "ชุดกล่องแก้วถนอมอาหาร LocknLock 230 มล. 3 ชิ้น",
+   "brand": "LocknLock",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztq-mwav5juw8qgw7d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/W94L3VOOl",
+     "price": 420,
+     "full": 600,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     420
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-lpe8kmnhe",
+   "cat": "home",
+   "name": "ปิ่นโตเก็บอุณหภูมิ LocknLock Tower Vacuum Lunch Box",
+   "brand": "LocknLock",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zto-mw6nlgdcw6blda.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/Lpe8kmnhe",
+     "price": 1032,
+     "full": 1395,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     1032
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-9kksrix5mh",
+   "cat": "home",
+   "name": "สเปรย์ฆ่าเชื้อเดทตอล ดิสอินเฟคแทนท์ คริสป์บรีซ",
+   "brand": "Dettol",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134301-824iw-mf2bzkpggsgcff.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9KkSrIx5Mh",
+     "price": 153,
+     "full": 153,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     153
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-4b2mhoylxy",
+   "cat": "home",
+   "name": "น้ำยาล้างเครื่องซักผ้าเดทตอล เลมอน 250 มล.",
+   "brand": "Dettol",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztq-mpsv2r2abksga5.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4B2MhoYLxy",
+     "price": 175,
+     "full": 194,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 8000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     175
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-7fcesg31i0",
+   "cat": "home",
+   "name": "ชุดถังปั่นไม้ถูพื้น 3M Scotch-Brite T7 Dual Wash",
+   "brand": "Scotch-Brite",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztc-mongo1y9kemn0d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7fcEsG31i0",
+     "price": 899,
+     "full": 1913,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     899
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-8ayvtbivag",
+   "cat": "home",
+   "name": "ผ้าม็อบอะไหล่ 3M Scotch-Brite T0/T1/T7 ไมโครไฟเบอร์",
+   "brand": "Scotch-Brite",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztn-mmr7kbh7cpoic1.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8AYVTBIvag",
+     "price": 168,
+     "full": 317,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     168
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-8fum47kx3a",
+   "cat": "baby",
+   "name": "ทิชชู่เปียก Huggies Pure Clean 64 แผ่น (4 แพ็ก)",
+   "brand": "Huggies",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztq-ms16f8g5d53ca0.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8fUm47Kx3A",
+     "price": 349,
+     "full": 420,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     349
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-7viofycalz",
+   "cat": "baby",
+   "name": "ทิชชู่เปียก Huggies Pure Clean ยกลัง",
+   "brand": "Huggies",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztc-ms15w1cdnzew92.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7VIofycalZ",
+     "price": 949,
+     "full": 1265,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     949
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-aajzqtdjlz",
+   "cat": "baby",
+   "name": "จุกนมเสมือนนมมารดา Pigeon ซอฟท์ทัช รุ่นพลัส แพ็ก 4",
+   "brand": "Pigeon",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztc-mwqtyghw24nf34.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AAJZqtDjlZ",
+     "price": 542,
+     "full": 669,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     542
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-30qpjiu0tb",
+   "cat": "baby",
+   "name": "จุกนมเสมือนนมมารดา Pigeon ซอฟท์ทัช รุ่นพลัส แพ็ก 2",
+   "brand": "Pigeon",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztl-mwqo8yyv99mw4e.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/30qPJiu0Tb",
+     "price": 283,
+     "full": 358,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     283
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-9v3t3gg0c1",
+   "cat": "sport",
+   "name": "ถุงเท้ากีฬา Nike Everyday Cushioned (3 คู่)",
+   "brand": "Nike",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-825bc-mwrdx4f5f3ev57.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9V3t3gG0c1",
+     "price": 600,
+     "full": 600,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     600
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-20xs7twajx",
+   "cat": "sport",
+   "name": "กระเป๋า Nike Brasilia Training Duffel 41 ลิตร",
+   "brand": "Nike",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-825bb-mwrfpt3ygc99fa.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/20xs7twaJX",
+     "price": 1027,
+     "full": 1300,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 439
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     1027
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-2qwz7ryevo",
+   "cat": "sport",
+   "name": "เครื่องชั่งน้ำหนักวัดไขมัน Xiaomi Body Composition Scale S400",
+   "brand": "Xiaomi",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztf-mn5jedsi21vpf3.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2qWz7RyEVO",
+     "price": 599,
+     "full": 1015,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 380
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     599
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-7viog2nqw2",
+   "cat": "pet",
+   "name": "อาหารเปียกสุนัข Royal Canin ยกกล่อง 12 ซอง",
+   "brand": "Royal Canin",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztl-me8sb6l2sbnpf4.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7VIog2NqW2",
+     "price": 315,
+     "full": 315,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     315
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-6q37spoond",
+   "cat": "pet",
+   "name": "อาหารเม็ดลูกแมว Me-O รสปลาทะเล 1.1 กก.",
+   "brand": "Me-O",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-821fo-mha89l68ritpb6.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6q37spOoNd",
+     "price": 135,
+     "full": 167,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 8000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     135
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-60u0tjoknh",
+   "cat": "toys",
+   "name": "LEGO Speed Champions 77243 Oracle Red Bull Racing RB20",
+   "brand": "LEGO",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134201-7rask-m859nsxc5ev072.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/60U0tJokNh",
+     "price": 1390,
+     "full": 1390,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     1390
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-8pocgwr1sa",
+   "cat": "toys",
+   "name": "LEGO Speed Champions 77244 Mercedes-AMG F1 W15",
+   "brand": "LEGO",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134201-7ras8-m859nts4uy26ad.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8poCGWr1Sa",
+     "price": 1390,
+     "full": 1390,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     1390
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-7kzotmdign",
+   "cat": "toys",
+   "name": "LEGO DUPLO Classic 10913 Brick Box (65 ชิ้น)",
+   "brand": "LEGO",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134201-7rasd-m85a3pqrv1f262.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7KzOTmDIgN",
+     "price": 1490,
+     "full": 1490,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     1490
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-4llmuh78du",
+   "cat": "toys",
+   "name": "รถเหล็ก Hot Wheels สุ่ม 1 คัน ของแท้",
+   "brand": "Hot Wheels",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r992-lop2pnfmxjjx4f.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4LLmuH78Du",
+     "price": 67,
+     "full": 67,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     67
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-6vqhughemq",
+   "cat": "toys",
+   "name": "รถเหล็ก Hot Wheels Basic Car สเกล 1:64 ลิขสิทธิ์แท้",
+   "brand": "Hot Wheels",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zto-mwlq4x8qwydm12.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6VQHUGHEmq",
+     "price": 67,
+     "full": 82,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 826
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     67
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-30qpjqtcbl",
+   "cat": "food",
+   "name": "แคปซูลกาแฟ Starbucks by Nescafé Dolce Gusto",
+   "brand": "Starbucks",
+   "img": "https://down-bs-th.img.susercontent.com/68684e6b5f53e135f022b6936b576509.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/30qPJqTCBl",
+     "price": 319,
+     "full": 319,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     319
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-5fraukbk5s",
+   "cat": "food",
+   "name": "กาแฟสกัดคาเฟอีน Nescafé Gold Decaf",
+   "brand": "Nescafe",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztq-mninch6ynimad8.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5frAUkbk5S",
+     "price": 389,
+     "full": 389,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     389
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-9fnjg74ekd",
+   "cat": "food",
+   "name": "ไมโล แอคทีฟ-โก ชนิดผง 520 กรัม",
+   "brand": "Milo",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztg-mqenao2tq03md4.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9fNJG74Ekd",
+     "price": 147,
+     "full": 147,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     147
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "s-2qwz7ztee0",
+   "cat": "food",
+   "name": "มันฝรั่งเลย์ คลาสสิค (แพ็ก 6)",
+   "brand": "Lay's",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztm-mualzjt351xkef.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2qWz7ZTEE0",
+     "price": 123,
+     "full": 132,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     123
+    ]
+   ],
+   "rev": 0,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
   }
  ],
- "exported": "2026-12-17T15:46:17.691Z"
+ "exported": "2026-12-17T15:52:20.709Z"
 }
