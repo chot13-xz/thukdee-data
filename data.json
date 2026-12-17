@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797522978654,
+  "version": 1797523441349,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -8,6 +8,63 @@
   "updated": "2026-12-17"
  },
  "products": [
+  {
+   "id": "cn-uv",
+   "cat": "beauty",
+   "name": "กันแดดเคลียร์โนส Clear Nose UV Sun Serum SPF50+",
+   "brand": "Clear Nose",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ra0l-mbuv1yhc339c80.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/20xs8ovu0Y",
+     "price": 499,
+     "full": 998,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7fcEtEqgtc",
+     "price": 358,
+     "full": 688,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7pvf5Y3KAT",
+     "price": 487,
+     "full": 994,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     358
+    ]
+   ],
+   "rev": 1797523447975,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
   {
    "id": "s-a009vmv553",
    "cat": "audio",
@@ -52,33 +109,53 @@
    "img": "https://down-bs-th.img.susercontent.com/cn-11134207-820l4-mj9jjmzr7qbob9.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/9pgjJ5YTxh",
-     "price": 387,
-     "full": 387,
-     "mall": true,
+     "price": 418,
+     "full": 1348,
+     "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
      "count": 0,
      "sold": 2000,
      "ref": "1382961114.26264722963"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/qluka1fQS",
+     "price": 490,
+     "full": 1815,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 16
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/907cTakfck",
+     "price": 500,
+     "full": 1852,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2
     }
    ],
    "history": [
     [
      "2026-12-17",
-     387
+     418
     ]
    ],
+   "rev": 1797523447975,
    "added": "2026-12-17",
-   "updated": "2026-12-17",
-   "rev": 1797521111349
+   "updated": "2026-12-17"
   },
   {
    "id": "s-8vblidql13",
@@ -2793,9 +2870,7 @@
    "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztc-mwjtougihogdd4.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
@@ -2808,6 +2883,17 @@
      "rating": 0,
      "count": 0,
      "sold": 1000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5LEK6pdio1",
+     "price": 4789,
+     "full": 6472,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 24
     }
    ],
    "history": [
@@ -2816,7 +2902,7 @@
      4599
     ]
    ],
-   "rev": 0,
+   "rev": 1797523447975,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -2828,9 +2914,7 @@
    "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztf-mwl8ojjuqex358.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
@@ -2843,6 +2927,28 @@
      "rating": 0,
      "count": 0,
      "sold": 6000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6AnR6RpN9N",
+     "price": 2150,
+     "full": 2150,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/20xs8nIMg4",
+     "price": 2660,
+     "full": 2660,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 90
     }
    ],
    "history": [
@@ -2851,7 +2957,7 @@
      2490
     ]
    ],
-   "rev": 0,
+   "rev": 1797523447975,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -2898,9 +3004,7 @@
    "img": "https://down-bs-th.img.susercontent.com/sg-11134201-8259g-mwh0vyi7a3nz8c.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
@@ -2913,6 +3017,28 @@
      "rating": 0,
      "count": 0,
      "sold": 1000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/80F5HgCQVx",
+     "price": 259,
+     "full": 617,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2gDYvsjvhJ",
+     "price": 369,
+     "full": 369,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2
     }
    ],
    "history": [
@@ -2921,7 +3047,7 @@
      259
     ]
    ],
-   "rev": 0,
+   "rev": 1797523447975,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -2968,9 +3094,7 @@
    "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r992-lr71irslc6lq1c.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
@@ -2983,6 +3107,17 @@
      "rating": 0,
      "count": 0,
      "sold": 5000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5VXkJ7uGUk",
+     "price": 3647,
+     "full": 5979,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 79
     }
    ],
    "history": [
@@ -2991,7 +3126,7 @@
      4690
     ]
    ],
-   "rev": 0,
+   "rev": 1797523447975,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -4088,9 +4223,7 @@
    "img": "https://down-bs-th.img.susercontent.com/th-11134201-7rask-m859nsxc5ev072.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
@@ -4103,6 +4236,17 @@
      "rating": 0,
      "count": 0,
      "sold": 4000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4VfD7LDdNN",
+     "price": 1276,
+     "full": 1595,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 551
     }
    ],
    "history": [
@@ -4111,7 +4255,7 @@
      1390
     ]
    ],
-   "rev": 0,
+   "rev": 1797523447975,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -4123,9 +4267,7 @@
    "img": "https://down-bs-th.img.susercontent.com/th-11134201-7ras8-m859nts4uy26ad.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
@@ -4138,6 +4280,17 @@
      "rating": 0,
      "count": 0,
      "sold": 4000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1gL1k9SPrN",
+     "price": 1276,
+     "full": 1595,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1
     }
    ],
    "history": [
@@ -4146,7 +4299,7 @@
      1390
     ]
    ],
-   "rev": 0,
+   "rev": 1797523447975,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -4158,9 +4311,7 @@
    "img": "https://down-bs-th.img.susercontent.com/th-11134201-7rasd-m85a3pqrv1f262.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
@@ -4173,6 +4324,17 @@
      "rating": 0,
      "count": 0,
      "sold": 1000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/gSUYKRLnk",
+     "price": 1405,
+     "full": 1405,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1
     }
    ],
    "history": [
@@ -4181,7 +4343,7 @@
      1490
     ]
    ],
-   "rev": 0,
+   "rev": 1797523447975,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -4394,7 +4556,174 @@
    "rev": 0,
    "added": "2026-12-17",
    "updated": "2026-12-17"
+  },
+  {
+   "id": "cn-moist",
+   "cat": "beauty",
+   "name": "มอยส์บูสเตอร์เคลียร์โนส Clear Nose Skin Barrier Moisturizer",
+   "brand": "Clear Nose",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ra0i-mbuv32k5lbnk28.webp",
+   "about": "",
+   "pros": [],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8KrvgTEYEu",
+     "price": 504,
+     "full": 1008,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     504
+    ]
+   ],
+   "rev": 1797523447975,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "cn-sachet",
+   "cat": "beauty",
+   "name": "ครีมซองเคลียร์โนส รวมทุกสูตร",
+   "brand": "Clear Nose",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zto-mtz0s3ibzo5c7d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับสูตรที่เลือก"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AAJZrqKq8w",
+     "price": 32,
+     "full": 59,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     32
+    ]
+   ],
+   "rev": 1797523447975,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "mistine-aqua",
+   "cat": "beauty",
+   "name": "สเปรย์กันแดด Mistine Aqua Base Mineral Spray",
+   "brand": "Mistine",
+   "img": "https://down-bs-th.img.susercontent.com/9594ffa772215c680cdf2298c65d8ab9.webp",
+   "about": "",
+   "pros": [],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AAJZrrUGaG",
+     "price": 129,
+     "full": 136,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     129
+    ]
+   ],
+   "rev": 1797523447975,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "srichand-perfect",
+   "cat": "beauty",
+   "name": "แป้งศรีจันทร์ แบร์ ทู เพอร์เฟคท์ ทรานส์ลูเซนท์ พาวเดอร์",
+   "brand": "Srichand",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztc-mw9tea0bgsn8f8.webp",
+   "about": "",
+   "pros": [],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/70MY63OSND",
+     "price": 279,
+     "full": 321,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     279
+    ]
+   ],
+   "rev": 1797523447975,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
+  },
+  {
+   "id": "srichand-glow",
+   "cat": "beauty",
+   "name": "แป้งศรีจันทร์ แบร์ ทู เพอร์เฟคท์ โกลว์อิง ทรานส์ลูเซนท์",
+   "brand": "Srichand",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zth-mukfmpw5k4cndd.webp",
+   "about": "",
+   "pros": [],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/BWDxV1Smq",
+     "price": 279,
+     "full": 349,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-17",
+     279
+    ]
+   ],
+   "rev": 1797523447975,
+   "added": "2026-12-17",
+   "updated": "2026-12-17"
   }
  ],
- "exported": "2026-12-17T15:56:18.654Z"
+ "exported": "2026-12-17T16:04:01.349Z"
 }
