@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797582648707,
+  "version": 1797583304677,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -5213,7 +5213,1556 @@
    "rev": 1797582692337,
    "added": "2026-12-18",
    "updated": "2026-12-18"
+  },
+  {
+   "id": "s-2qx0etf6r0",
+   "cat": "home",
+   "name": "กระดาษชำระม้วนใหญ่ ยาว 300–500 เมตร (1 ม้วน)",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r98s-lwpenhk9hvhsf5.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2qX0ETf6r0",
+     "price": 42,
+     "full": 95,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     42
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-50buoskcjh",
+   "cat": "home",
+   "name": "กระดาษชำระ ZILK คอตตอน แพ็ก 24 ม้วน",
+   "brand": "ZILK",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-82584-mw5nsi3kya6n58.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านอาจขายรสหรือแพ็กต่างกันเล็กน้อย เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/50bUoSkCJh",
+     "price": 195,
+     "full": 195,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jCrqe?t=p-i4wvLHb-sK95HH1",
+     "price": 227,
+     "full": 227,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2678
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     195
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-20xtey4ul5",
+   "cat": "home",
+   "name": "ทิชชู่ป๊อปอัพเล็ก หนา 4 ชั้น",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zte-mwcltce1687793.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/20xtEy4uL5",
+     "price": 59,
+     "full": 328,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 7000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     59
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-1licrlgnqo",
+   "cat": "beauty",
+   "name": "ครีมซองมิสทีน Orange Pulpy Serum 8 มล. (ครีมซองเซเว่น)",
+   "brand": "Mistine",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ras9-m7kdpyj3x4df01.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1LiCRlgNQO",
+     "price": 42,
+     "full": 42,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     42
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-8funbfnbrk",
+   "cat": "beauty",
+   "name": "ครีมซองบิโอเร UV Aqua Rich Watery Gel SPF50",
+   "brand": "Biore",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134275-824h7-mffl2lr301s9d9.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8fUnBFNBrk",
+     "price": 68,
+     "full": 68,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     68
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-3vmh1ls5tt",
+   "cat": "beauty",
+   "name": "เคที่ดอลล์ แฮร์ไลน์ คุชชั่น 2 ก.",
+   "brand": "Cathy Doll",
+   "img": "https://down-bs-th.img.susercontent.com/3aa42d973c10ebe99ea9525ac37de0e8.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3Vmh1lS5Tt",
+     "price": 129,
+     "full": 129,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     129
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-4llo1icwia",
+   "cat": "beauty",
+   "name": "เคที่ดอลล์ สลีปปิ้งมาสก์ช็อต 4 มล. (กล่อง 12 ชิ้น)",
+   "brand": "Cathy Doll",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztn-mt7s5h37oflye0.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4LLo1IcWiA",
+     "price": 144,
+     "full": 144,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     144
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-6l6sozhvcb",
+   "cat": "beauty",
+   "name": "เบบี้ไบร์ท บูสเตอร์มาส์กชีท 20 ก. (ยกกล่อง)",
+   "brand": "Baby Bright",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztq-mqppmn1fxp1qe5.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6L6sOzHvcb",
+     "price": 120,
+     "full": 235,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     120
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-lpffxsfc0",
+   "cat": "beauty",
+   "name": "เบบี้ไบร์ท เอสเซนต์มาส์กชีท 20 ก. (ยกกล่อง)",
+   "brand": "Baby Bright",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztf-mqpo4r7vd5hpa8.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/LpfFxsFC0",
+     "price": 120,
+     "full": 235,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     120
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-w95sha5w4",
+   "cat": "beauty",
+   "name": "ลิป 4U2 Velvet Tint เนื้อเวลเวท",
+   "brand": "4U2",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zto-mw0w3xkenbic4c.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/W95SHa5W4",
+     "price": 139,
+     "full": 302,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     139
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-5qabo5rguz",
+   "cat": "beauty",
+   "name": "ลิปทินท์ออยล์ 4U2 Serum Tint Oil",
+   "brand": "4U2",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zti-mv6bd8bde4nd93.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5qAbo5RGUz",
+     "price": 179,
+     "full": 298,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     179
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-9ar3mdxk0v",
+   "cat": "beauty",
+   "name": "MizuMi UV Blush & Highlight Stick SPF50+",
+   "brand": "MizuMi",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zti-mws56ybkcahcd2.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9AR3mDxk0V",
+     "price": 236,
+     "full": 492,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     236
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-7fcfztfpg3",
+   "cat": "beauty",
+   "name": "เจลล้างหน้า MizuMi Extra Mild Facial Cleanser 500 มล.",
+   "brand": "MizuMi",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-8258z-mws44syvtgjxa0.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7fcFzTFPg3",
+     "price": 368,
+     "full": 783,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     368
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-1bomfxrndr",
+   "cat": "audio",
+   "name": "หูฟังมีสาย Sanmax i14B มีไมค์ในตัว",
+   "brand": "Sanmax",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zto-mswrnbx3x24i12.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1BOmFXRnDr",
+     "price": 53,
+     "full": 108,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     53
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-7afzozh3al",
+   "cat": "audio",
+   "name": "หูฟังมีสาย Type-C มีไมค์ในตัว",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztl-mrh300h29o1s3b.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7AfzOZH3Al",
+     "price": 22,
+     "full": 88,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     22
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-3vmh1pj26f",
+   "cat": "audio",
+   "name": "หูฟังมีสาย Sanmax แจ็ค 3.5 มม. มีไมค์",
+   "brand": "Sanmax",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zte-msy8pcb3wg08fa.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3Vmh1pj26f",
+     "price": 48,
+     "full": 91,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     48
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-8krwmj8yrx",
+   "cat": "audio",
+   "name": "หูฟังมีสาย Sony MDR-EX15AP มีไมค์",
+   "brand": "Sony",
+   "img": "https://down-bs-th.img.susercontent.com/d90d44dbe5d1586c27a73d25e4a41c2a.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านอาจขายรสหรือแพ็กต่างกันเล็กน้อย เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8Krwmj8yRx",
+     "price": 214,
+     "full": 357,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jCq7F?t=p-iY28qQ-syNrLx",
+     "price": 490,
+     "full": 490,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1227
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     214
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-8aywar0kuz",
+   "cat": "home",
+   "name": "ไม้แขวนเสื้อ Eden แพ็ก 10/20 ชิ้น",
+   "brand": "Eden",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7rasm-m4srbya4wnca4d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8AYWaR0KuZ",
+     "price": 15,
+     "full": 39,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 7000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     15
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-9ar3mh8ylj",
+   "cat": "home",
+   "name": "ที่เก็บไม้แขวนเสื้อ จัดระเบียบตู้",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/dcd5ac3e83f981bed219e19329bb2932.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9AR3mH8YlJ",
+     "price": 27,
+     "full": 39,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     27
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-7kzpauxfqi",
+   "cat": "home",
+   "name": "ปลั๊กไฟ 8 ช่อง 2300W พร้อม USB/PD 3 ช่อง",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zte-mht2ux4n670i18.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7KzPauxfqI",
+     "price": 129,
+     "full": 226,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     129
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-5vxlpyjqva",
+   "cat": "home",
+   "name": "ปลั๊กพ่วงสายยาว 10/20/30 เมตร",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztc-mi9m200wpt6p66.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5VXlPYJQva",
+     "price": 61,
+     "full": 218,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     61
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-lpfg4kh5j",
+   "cat": "home",
+   "name": "ไฟเซ็นเซอร์ LED ติดห้อง/หัวเตียง",
+   "brand": "YTL",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-7rd67-lx9ff4nr382242.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/LpfG4KH5j",
+     "price": 28,
+     "full": 97,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 30000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     28
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-3vmh1tkrum",
+   "cat": "home",
+   "name": "หลอดไฟเซ็นเซอร์ LED ติดผนัง",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-7rfhg-m9objzegxtbd94.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3Vmh1tKrum",
+     "price": 24,
+     "full": 59,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     24
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-9fnknektdp",
+   "cat": "home",
+   "name": "ชั้นวางของรถเข็น HELAA 3/4/5 ชั้น มีล้อ",
+   "brand": "HELAA",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-824hw-mpuy1hy27z7y20.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9fNKNEkTdP",
+     "price": 63,
+     "full": 91,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 30000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     63
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-4qi4cmx2gs",
+   "cat": "home",
+   "name": "โคมไฟตั้งโต๊ะ LED แบบสัมผัส ชาร์จได้",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/cn-11134207-7r98o-lxntodg8usedc5.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4qI4cMx2gs",
+     "price": 168,
+     "full": 467,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 7000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     168
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-5vxlpb9qfd",
+   "cat": "home",
+   "name": "โคมไฟตั้งโต๊ะ LED 3 สี ไร้สาย",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztp-mhvel349fz0gcd.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5VXlPb9QFD",
+     "price": 149,
+     "full": 339,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     149
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-7kzpayjgs7",
+   "cat": "home",
+   "name": "ราวผ้าม่าน/ราวตากผ้า สแตนเลส ยืดได้ 55–410 ซม.",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zti-meqy92h8yqrn7f.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7KzPayjgS7",
+     "price": 89,
+     "full": 494,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     89
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-9pgkzznqzq",
+   "cat": "home",
+   "name": "ราวแขวนผ้าเช็ดตัว VNICE ปรับระดับได้",
+   "brand": "VNICE",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ra0s-mbjc1vge9jdkad.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9pgkZZnQzQ",
+     "price": 80,
+     "full": 200,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     80
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-1w1ceh9xi2",
+   "cat": "home",
+   "name": "ชุดทำน้ำยาล้างจาน DIY ทำได้ 15 กก.",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztn-mfmqkh5yn0ge9d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1W1ceH9xI2",
+     "price": 115,
+     "full": 160,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     115
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-70mzco2lzu",
+   "cat": "home",
+   "name": "หัวเชื้อน้ำยาล้างจาน คลีนไวท์",
+   "brand": "คลีนไวท์",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ras9-m44q54tcekqye2.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/70MZCO2Lzu",
+     "price": 38,
+     "full": 69,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     38
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-2vu9q8j0ph",
+   "cat": "beauty",
+   "name": "แปรงสีฟันพร้อมยาสีฟันออร์แกนิค Kindee",
+   "brand": "Kindee",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztq-mtnne5xflz4026.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2Vu9q8J0pH",
+     "price": 50,
+     "full": 65,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 7000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     50
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-8funbthj84",
+   "cat": "beauty",
+   "name": "แชมพูเฮดแอนด์โชวเดอร์ คูลเมนทอล (แพ็กคู่)",
+   "brand": "Head & Shoulders",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztk-mvo5fkud7x1dd2.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8fUnBThj84",
+     "price": 175,
+     "full": 398,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     175
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-5auv138jr1",
+   "cat": "beauty",
+   "name": "แชมพูเฮดแอนด์โชวเดอร์ แอปเปิ้ลเฟรช (แพ็กคู่)",
+   "brand": "Head & Shoulders",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zto-mvo49b8ogohufc.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5Auv138Jr1",
+     "price": 175,
+     "full": 398,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     175
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-lpfgbdn0k",
+   "cat": "home",
+   "name": "หมอนหนุนขนาดมาตรฐาน ลายการ์ตูน",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zte-mw15dvsfn3ezf2.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/LpfGBdn0K",
+     "price": 65,
+     "full": 70,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 40000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     65
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-6fjinprdmq",
+   "cat": "home",
+   "name": "ไส้หมอนอิงโซฟา",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r98q-lz5pqohrmnwh3a.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6fjinpRdmQ",
+     "price": 38,
+     "full": 64,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     38
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-2lajdsusuk",
+   "cat": "home",
+   "name": "ถุงสูญญากาศจัดเก็บผ้าห่ม/เสื้อผ้า",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-82624-mlom0stkfmko68.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2LajdsUsUK",
+     "price": 23,
+     "full": 58,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     23
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-1gl2qefs6c",
+   "cat": "home",
+   "name": "ผ้าห่มนาโน 4 ฟุต ลายการ์ตูน",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7qul2-li5ovht7a4mg9c.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1gL2qefs6C",
+     "price": 68,
+     "full": 128,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     68
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-907da91fer",
+   "cat": "beauty",
+   "name": "ยาสีฟัน usmile Optical White 2.0 (ม่วง)",
+   "brand": "usmile",
+   "img": "https://down-bs-th.img.susercontent.com/cn-11134207-820l4-muyb2bys90qo36.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/907da91FER",
+     "price": 136,
+     "full": 567,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     136
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-2qx0eocc8n",
+   "cat": "beauty",
+   "name": "ยาสีฟันซอลส์ 140 ก. แพ็ก 3",
+   "brand": "Salz",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztn-ms3o444caqdk1b.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านอาจขายรสหรือแพ็กต่างกันเล็กน้อย เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2qX0EocC8n",
+     "price": 112,
+     "full": 167,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 8000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jCsTu?t=p-i51Ev3W-sKYjg16",
+     "price": 108,
+     "full": 108,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 64488
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     108
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-1bomfltlgd",
+   "cat": "home",
+   "name": "ผงขจัดคราบเสื้อผ้า Cleamix",
+   "brand": "Cleamix",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zto-mpbpk3swxczl67.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1BOmFlTlgd",
+     "price": 156,
+     "full": 236,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     156
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-4llo1aw9jv",
+   "cat": "home",
+   "name": "น้ำยาขจัดคราบไฮยีน ผ้าขาวและผ้าสี 1000 มล.",
+   "brand": "ไฮยีน",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zti-mwpfu1o10niod8.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4LLo1aW9Jv",
+     "price": 62,
+     "full": 70,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     62
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-8vbmzfy4tt",
+   "cat": "food",
+   "name": "บะหมี่แม็กกี้ (เลือกรส)",
+   "brand": "MAGGI",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ra0s-mcazfpp6qlkvd4.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8VBMzFy4tt",
+     "price": 79,
+     "full": 79,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     79
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "s-4b2npirqkq",
+   "cat": "food",
+   "name": "มาม่า ยกลัง 30 ซอง (เลือกรส)",
+   "brand": "MAMA",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztg-mmfr5l5yrxfle3.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านอาจขายรสหรือแพ็กต่างกันเล็กน้อย เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4B2NpIRqKQ",
+     "price": 275,
+     "full": 387,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jCNuw?t=p-inj78J-s1X6Xtv",
+     "price": 199,
+     "full": 199,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 12000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     199
+    ]
+   ],
+   "rev": 1797583341699,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
   }
  ],
- "exported": "2026-12-18T08:30:48.707Z"
+ "exported": "2026-12-18T08:41:44.677Z"
 }
