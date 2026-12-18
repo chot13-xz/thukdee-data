@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797580738479,
+  "version": 1797582648707,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -130,9 +130,9 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/qluka1fQS",
-     "price": 459,
-     "full": 459,
-     "mall": true,
+     "price": 490,
+     "full": 1815,
+     "mall": false,
      "shop": "อีกร้านบน Shopee",
      "rating": 0,
      "count": 0,
@@ -142,14 +142,25 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/907cTakfck",
-     "price": 525,
-     "full": 525,
+     "price": 500,
+     "full": 1852,
      "mall": false,
      "shop": "อีกร้านบน Shopee",
      "rating": 0,
      "count": 0,
      "sold": 2,
      "ref": "1514837132.41332183545"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jwMwD?t=p-iHeHXQE-s2EqofOL",
+     "price": 846,
+     "full": 846,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0
     }
    ],
    "history": [
@@ -162,7 +173,7 @@
      418
     ]
    ],
-   "rev": 1797580736497,
+   "rev": 1797582692337,
    "added": "2026-12-17",
    "updated": "2026-12-18"
   },
@@ -183,24 +194,39 @@
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/8VBLidql13",
      "price": 1206,
-     "full": 1990,
-     "mall": true,
+     "full": 1977,
+     "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
      "count": 0,
      "sold": 1000,
      "ref": "106754729.23467744403"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jw8mS?t=p-i542dUU-sKoKXdR",
+     "price": 1390,
+     "full": 1390,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2775
     }
    ],
    "history": [
     [
      "2026-12-17",
      1206
+    ],
+    [
+     "2026-12-18",
+     1206
     ]
    ],
+   "rev": 1797582692337,
    "added": "2026-12-17",
-   "updated": "2026-12-17",
-   "rev": 1797521118329
+   "updated": "2026-12-18"
   },
   {
    "id": "s-w94by3yuz",
@@ -1604,17 +1630,32 @@
      "rating": 0,
      "count": 0,
      "sold": 3000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jD4yd?t=p-i665pwf-sPwkcSC",
+     "price": 548,
+     "full": 548,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 3486
     }
    ],
    "history": [
     [
      "2026-12-17",
      548
+    ],
+    [
+     "2026-12-18",
+     548
     ]
    ],
-   "rev": 0,
+   "rev": 1797582692337,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "id": "s-8fum3glrpm",
@@ -2654,17 +2695,32 @@
      "rating": 0,
      "count": 0,
      "sold": 826
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jwpEI?t=p-i5scYxn-sOySnkl",
+     "price": 399,
+     "full": 399,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 4780
     }
    ],
    "history": [
     [
      "2026-12-17",
      368
+    ],
+    [
+     "2026-12-18",
+     368
     ]
    ],
-   "rev": 0,
+   "rev": 1797582692337,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "id": "s-9pgjrwkj0z",
@@ -2908,17 +2964,32 @@
      "rating": 0,
      "count": 0,
      "sold": 24
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jwDK1?t=p-iHmdVXL-s2FLzrFh",
+     "price": 4990,
+     "full": 4990,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2832
     }
    ],
    "history": [
     [
      "2026-12-17",
      4599
+    ],
+    [
+     "2026-12-18",
+     4599
     ]
    ],
-   "rev": 1797523447975,
+   "rev": 1797582692337,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "id": "s-4fydiwjlwx",
@@ -2963,17 +3034,32 @@
      "rating": 0,
      "count": 0,
      "sold": 90
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jD0Sj?t=p-i55OhrZ-sKvCuxg",
+     "price": 2509,
+     "full": 2509,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 4686
     }
    ],
    "history": [
     [
      "2026-12-17",
      2490
+    ],
+    [
+     "2026-12-18",
+     2150
     ]
    ],
-   "rev": 1797523447975,
+   "rev": 1797582692337,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "id": "s-1qervjiiif",
@@ -3132,17 +3218,32 @@
      "rating": 0,
      "count": 0,
      "sold": 79
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jwEE8?t=p-i3cygBg-sDTDvbL",
+     "price": 4289,
+     "full": 4289,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 3220
     }
    ],
    "history": [
     [
      "2026-12-17",
      4690
+    ],
+    [
+     "2026-12-18",
+     3647
     ]
    ],
-   "rev": 1797523447975,
+   "rev": 1797582692337,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "id": "s-akd02ykkdr",
@@ -3307,17 +3408,32 @@
      "rating": 0,
      "count": 0,
      "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jD25p?t=p-i3mlvE6-sE2DZge",
+     "price": 599,
+     "full": 599,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0
     }
    ],
    "history": [
     [
      "2026-12-17",
      680
+    ],
+    [
+     "2026-12-18",
+     599
     ]
    ],
-   "rev": 0,
+   "rev": 1797582692337,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "id": "s-9kksrcplgd",
@@ -4305,17 +4421,32 @@
      "rating": 0,
      "count": 0,
      "sold": 1
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jwzDd?t=p-i68ZplN-sQ7TyLN",
+     "price": 1390,
+     "full": 1390,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 754
     }
    ],
    "history": [
     [
      "2026-12-17",
      1390
+    ],
+    [
+     "2026-12-18",
+     1276
     ]
    ],
-   "rev": 1797523447975,
+   "rev": 1797582692337,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "id": "s-7kzotmdign",
@@ -4349,17 +4480,32 @@
      "rating": 0,
      "count": 0,
      "sold": 1
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jDZ62?t=p-iitiAp-s1Pdz2A",
+     "price": 1223,
+     "full": 1223,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 754
     }
    ],
    "history": [
     [
      "2026-12-17",
      1490
+    ],
+    [
+     "2026-12-18",
+     1223
     ]
    ],
-   "rev": 1797523447975,
+   "rev": 1797582692337,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-18"
   },
   {
    "id": "s-4llmuh78du",
@@ -4737,7 +4883,337 @@
    "rev": 1797523447975,
    "added": "2026-12-17",
    "updated": "2026-12-17"
+  },
+  {
+   "id": "lz-monster-mqt52",
+   "cat": "audio",
+   "name": "หูฟังไร้สาย Monster MQT52 แบตอึด",
+   "brand": "Monster",
+   "img": "",
+   "about": "",
+   "pros": [],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jD84S?t=p-i64Ws4Y-sPpb493",
+     "price": 299,
+     "full": 299,
+     "mall": true,
+     "shop": "LazMall",
+     "rating": 0,
+     "count": 0,
+     "sold": 6627
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     299
+    ]
+   ],
+   "rev": 1797582692337,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "lz-jeep-ew130",
+   "cat": "audio",
+   "name": "หูฟังไร้สาย Jeep EW130 บลูทูธ 5.4 แบต 80 ชม.",
+   "brand": "Jeep",
+   "img": "",
+   "about": "",
+   "pros": [],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jDjVx?t=p-i5zwLr5-sPSAP2a",
+     "price": 320,
+     "full": 320,
+     "mall": true,
+     "shop": "LazMall",
+     "rating": 0,
+     "count": 0,
+     "sold": 2075
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     320
+    ]
+   ],
+   "rev": 1797582692337,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "lz-nivea-630-spf50",
+   "cat": "beauty",
+   "name": "นีเวีย ลูมินัส 630 แอนติสปอต เดลี่ มอยส์เจอไรเซอร์ SPF50",
+   "brand": "NIVEA",
+   "img": "",
+   "about": "",
+   "pros": [],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jDmVB?t=p-i2gEDH7-s9Na4Iw",
+     "price": 499,
+     "full": 499,
+     "mall": true,
+     "shop": "LazMall",
+     "rating": 0,
+     "count": 0,
+     "sold": 8948
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     499
+    ]
+   ],
+   "rev": 1797582692337,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "lz-nivea-sun-serum",
+   "cat": "beauty",
+   "name": "นีเวีย ซัน ซูเปอร์ โปรเทค ซัน เซรั่ม SPF50+ 180 มล.",
+   "brand": "NIVEA",
+   "img": "https://th-live-01.slatic.net/p/81e94f09264f5516e8c3818bb4f0e02e.png",
+   "about": "",
+   "pros": [],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jDNYP?t=p-imqTzy-s1VaDTV",
+     "price": 349,
+     "full": 349,
+     "mall": true,
+     "shop": "LazMall",
+     "rating": 0,
+     "count": 0,
+     "sold": 6287
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     349
+    ]
+   ],
+   "rev": 1797582692337,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "lz-soganics-refill",
+   "cat": "home",
+   "name": "น้ำยาซักผ้า SOGANICS รีฟิล ถุงเติม",
+   "brand": "SOGANICS",
+   "img": "https://th-live-01.slatic.net/p/63bd7d422b5bc610b3795ba9a00fea29.jpg",
+   "about": "",
+   "pros": [],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jDodC?t=p-i2LuPxC-s7qEjO4",
+     "price": 328,
+     "full": 328,
+     "mall": true,
+     "shop": "LazMall",
+     "rating": 0,
+     "count": 0,
+     "sold": 14723
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     328
+    ]
+   ],
+   "rev": 1797582692337,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "lz-breeze-capsule",
+   "cat": "home",
+   "name": "น้ำยาซักผ้าแคปซูล Breeze",
+   "brand": "Breeze",
+   "img": "",
+   "about": "",
+   "pros": [],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jDL2k?t=p-i5JglRw-sQaOIeb",
+     "price": 348,
+     "full": 348,
+     "mall": true,
+     "shop": "LazMall",
+     "rating": 0,
+     "count": 0,
+     "sold": 11796
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     348
+    ]
+   ],
+   "rev": 1797582692337,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "lz-royalcanin-hairball",
+   "cat": "pet",
+   "name": "อาหารเปียกแมว Royal Canin Hairball Care ยกกล่อง 12 ซอง",
+   "brand": "Royal Canin",
+   "img": "",
+   "about": "",
+   "pros": [],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jDp2o?t=p-iGcyAg-sPbGP9",
+     "price": 388,
+     "full": 388,
+     "mall": true,
+     "shop": "LazMall",
+     "rating": 0,
+     "count": 0,
+     "sold": 6241
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     388
+    ]
+   ],
+   "rev": 1797582692337,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "lz-meo-20kg",
+   "cat": "pet",
+   "name": "อาหารแมว Me-O รสปลาแมคเคอเรล 20 กก.",
+   "brand": "Me-O",
+   "img": "https://th-live-01.slatic.net/p/11af9cf38508720461c195d8865e1fd3.jpg",
+   "about": "",
+   "pros": [],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jDKW0?t=p-iw3wnU-s1tPHwQ",
+     "price": 2015,
+     "full": 2015,
+     "mall": true,
+     "shop": "LazMall",
+     "rating": 0,
+     "count": 0,
+     "sold": 4265
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     2015
+    ]
+   ],
+   "rev": 1797582692337,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "lz-mamypoko-softtouch",
+   "cat": "baby",
+   "name": "กางเกงผ้าอ้อม MamyPoko Soft Touch M–XXL (3 ห่อ)",
+   "brand": "MamyPoko",
+   "img": "https://th-live-01.slatic.net/p/1f2b33877a3f65d250029d3ba7a7cf95.jpg",
+   "about": "",
+   "pros": [],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jDqzm?t=p-i5lcTpe-sOYHK68",
+     "price": 814,
+     "full": 814,
+     "mall": true,
+     "shop": "LazMall",
+     "rating": 0,
+     "count": 0,
+     "sold": 4458
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     814
+    ]
+   ],
+   "rev": 1797582692337,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
+  },
+  {
+   "id": "lz-kaduola-diaper",
+   "cat": "baby",
+   "name": "ผ้าอ้อมเด็ก Kaduola เกรดพรีเมียม",
+   "brand": "Kaduola",
+   "img": "https://th-live-01.slatic.net/p/43581bc6b779a0a05dc81b67c54096dd.jpg",
+   "about": "",
+   "pros": [],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jDJer?t=p-i6LrF60-sR34EhL",
+     "price": 156,
+     "full": 156,
+     "mall": true,
+     "shop": "LazMall",
+     "rating": 0,
+     "count": 0,
+     "sold": 1607
+    }
+   ],
+   "history": [
+    [
+     "2026-12-18",
+     156
+    ]
+   ],
+   "rev": 1797582692337,
+   "added": "2026-12-18",
+   "updated": "2026-12-18"
   }
  ],
- "exported": "2026-12-18T07:58:58.479Z"
+ "exported": "2026-12-18T08:30:48.707Z"
 }
