@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797583304677,
+  "version": 1797585029113,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -341,22 +341,31 @@
    "img": "https://down-bs-th.img.susercontent.com/cn-11134207-820l4-mgnn0g8wxczy39.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/5AutkZbE7E",
      "price": 220,
-     "full": 534,
-     "mall": true,
+     "full": 710,
+     "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
      "count": 0,
      "sold": 7000,
      "ref": "65302368.27326070522"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jAGa3?t=p-i65Vv3F-sPtuRbJ",
+     "price": 319,
+     "full": 319,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 15050
     }
    ],
    "history": [
@@ -365,9 +374,9 @@
      220
     ]
    ],
+   "rev": 1797585068999,
    "added": "2026-12-17",
-   "updated": "2026-12-17",
-   "rev": 1797521775003
+   "updated": "2026-12-17"
   },
   {
    "id": "s-8poc7jbduu",
@@ -377,33 +386,42 @@
    "img": "https://down-bs-th.img.susercontent.com/sg-11134201-825aa-mwtez4l4we8hca.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/8poC7JbDuU",
-     "price": 236,
-     "full": 236,
-     "mall": true,
+     "price": 263,
+     "full": 751,
+     "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
      "count": 0,
      "sold": 5000,
      "ref": "28426506.5606980067"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jAvgC?t=p-i1KzPKQ-sLWmZOh",
+     "price": 279,
+     "full": 279,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 7926
     }
    ],
    "history": [
     [
      "2026-12-17",
-     236
+     263
     ]
    ],
+   "rev": 1797585068999,
    "added": "2026-12-17",
-   "updated": "2026-12-17",
-   "rev": 1797521773721
+   "updated": "2026-12-17"
   },
   {
    "id": "s-2vu8zgbhxk",
@@ -485,22 +503,31 @@
    "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztk-mqya242jfitg2f.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/8fUlv2ArGf",
      "price": 3846,
-     "full": 4490,
-     "mall": true,
+     "full": 4472,
+     "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
      "count": 0,
      "sold": 1000,
      "ref": "17331040.26570814201"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jAwMP?t=p-iHbcPwJ-s2EiHFxD",
+     "price": 3985,
+     "full": 3985,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 7874
     }
    ],
    "history": [
@@ -509,7 +536,7 @@
      3846
     ]
    ],
-   "rev": 1797522373130,
+   "rev": 1797585068999,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -3583,9 +3610,7 @@
    "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztq-ml3bcuuu9vyd33.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
@@ -3598,6 +3623,17 @@
      "rating": 0,
      "count": 0,
      "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0QaaNX?t=p-i4gPRNl-sIc2gCb",
+     "price": 592,
+     "full": 592,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 56600
     }
    ],
    "history": [
@@ -3606,7 +3642,7 @@
      539
     ]
    ],
-   "rev": 0,
+   "rev": 1797585068999,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -3618,9 +3654,7 @@
    "img": "https://down-bs-th.img.susercontent.com/sg-11134201-8258i-mwpzmpid1q823b.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
@@ -3633,6 +3667,17 @@
      "rating": 0,
      "count": 0,
      "sold": 5000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0QaZuU?t=p-i4GFszE-sGNN0rf",
+     "price": 269,
+     "full": 269,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 11507
     }
    ],
    "history": [
@@ -3641,7 +3686,7 @@
      245
     ]
    ],
-   "rev": 0,
+   "rev": 1797585068999,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -4248,9 +4293,7 @@
    "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztf-mn5jedsi21vpf3.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
@@ -4263,6 +4306,17 @@
      "rating": 0,
      "count": 0,
      "sold": 380
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jAEoT?t=p-iRMq6u-sPIZlKp",
+     "price": 519,
+     "full": 519,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 28022
     }
    ],
    "history": [
@@ -4271,7 +4325,7 @@
      599
     ]
    ],
-   "rev": 0,
+   "rev": 1797585068999,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -4318,9 +4372,7 @@
    "img": "https://down-bs-th.img.susercontent.com/sg-11134201-821fo-mha89l68ritpb6.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
@@ -4333,6 +4385,17 @@
      "rating": 0,
      "count": 0,
      "sold": 8000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jACo2?t=p-ig9szp-sDjH6NA",
+     "price": 180,
+     "full": 180,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1567
     }
    ],
    "history": [
@@ -4341,7 +4404,7 @@
      135
     ]
    ],
-   "rev": 0,
+   "rev": 1797585068999,
    "added": "2026-12-17",
    "updated": "2026-12-17"
   },
@@ -6539,9 +6602,7 @@
    "img": "https://down-bs-th.img.susercontent.com/cn-11134207-820l4-muyb2bys90qo36.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
@@ -6554,6 +6615,17 @@
      "rating": 0,
      "count": 0,
      "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jAzMF?t=p-i6cFPGE-s2FQfXS3",
+     "price": 136,
+     "full": 136,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 977
     }
    ],
    "history": [
@@ -6562,7 +6634,7 @@
      136
     ]
    ],
-   "rev": 1797583341699,
+   "rev": 1797585068999,
    "added": "2026-12-18",
    "updated": "2026-12-18"
   },
@@ -6655,9 +6727,7 @@
    "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zti-mwpfu1o10niod8.webp",
    "about": "",
    "pros": [],
-   "cons": [
-    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
-   ],
+   "cons": [],
    "opinion": "",
    "offers": [
     {
@@ -6670,6 +6740,17 @@
      "rating": 0,
      "count": 0,
      "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0jABtK?t=p-i5rCk2A-sOu04Og",
+     "price": 75,
+     "full": 75,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 272
     }
    ],
    "history": [
@@ -6678,7 +6759,7 @@
      62
     ]
    ],
-   "rev": 1797583341699,
+   "rev": 1797585068999,
    "added": "2026-12-18",
    "updated": "2026-12-18"
   },
@@ -6764,5 +6845,5 @@
    "updated": "2026-12-18"
   }
  ],
- "exported": "2026-12-18T08:41:44.677Z"
+ "exported": "2026-12-18T09:10:29.113Z"
 }
