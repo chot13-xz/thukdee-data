@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797776996068,
+  "version": 1797777182541,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -6866,7 +6866,7 @@
    "cat": "audio",
    "name": "หูฟังไร้สาย Monster MQT52 แบตอึด",
    "brand": "Monster",
-   "img": "",
+   "img": "https://down-ws-th.img.susercontent.com/cn-11134207-820l4-mw1betpnpma11e.webp",
    "about": "",
    "pros": [],
    "cons": [],
@@ -6929,7 +6929,7 @@
      249
     ]
    ],
-   "rev": 1797770379719,
+   "rev": 1797770379720,
    "added": "2026-12-18",
    "updated": "2026-12-20"
   },
@@ -6938,7 +6938,7 @@
    "cat": "audio",
    "name": "หูฟังไร้สาย Jeep EW130 บลูทูธ 5.4 แบต 80 ชม.",
    "brand": "Jeep",
-   "img": "",
+   "img": "https://down-ws-th.img.susercontent.com/cn-11134207-7ras8-m3aif1s6q0a708.webp",
    "about": "",
    "pros": [],
    "cons": [],
@@ -6978,7 +6978,7 @@
      287
     ]
    ],
-   "rev": 1797770380735,
+   "rev": 1797770380736,
    "added": "2026-12-18",
    "updated": "2026-12-20"
   },
@@ -6987,7 +6987,7 @@
    "cat": "beauty",
    "name": "นีเวีย ลูมินัส 630 แอนติสปอต เดลี่ มอยส์เจอไรเซอร์ SPF50",
    "brand": "NIVEA",
-   "img": "",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-7qul4-ljfsfqoeiw2w62.webp",
    "about": "",
    "pros": [],
    "cons": [],
@@ -7039,7 +7039,7 @@
      565
     ]
    ],
-   "rev": 1797770395484,
+   "rev": 1797770395485,
    "added": "2026-12-18",
    "updated": "2026-12-20"
   },
@@ -7174,7 +7174,7 @@
    "cat": "pet",
    "name": "อาหารเปียกแมว Royal Canin Hairball Care ยกกล่อง 12 ซอง",
    "brand": "Royal Canin",
-   "img": "",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-7r98o-llxdfim7j5s75f.webp",
    "about": "",
    "pros": [],
    "cons": [],
@@ -7225,7 +7225,7 @@
      340
     ]
    ],
-   "rev": 1797771586423,
+   "rev": 1797771586424,
    "added": "2026-12-18",
    "updated": "2026-12-20"
   },
@@ -10973,5 +10973,5 @@
    "updated": "2026-12-20"
   }
  ],
- "exported": "2026-12-20T14:29:56.068Z"
+ "exported": "2026-12-20T14:33:02.541Z"
 }
