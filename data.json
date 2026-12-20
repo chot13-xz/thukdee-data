@@ -1,11 +1,61 @@
 {
  "site": {
-  "version": 1797770395520,
+  "version": 1797770485024,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
   "showDemo": false,
-  "updated": "2026-12-20"
+  "updated": "2026-12-20",
+  "coupons": [
+   {
+    "plat": "Lazada",
+    "title": "หน้าเก็บคูปอง Lazada",
+    "desc": "รวมคูปองส่วนลดและโค้ดส่งฟรีของ Lazada กดเก็บก่อนสั่งซื้อ",
+    "url": "https://s.lazada.co.th/s.0ktajn?t=h5",
+    "code": "",
+    "until": ""
+   },
+   {
+    "plat": "Lazada",
+    "title": "ดีลพิเศษจาก Lazada",
+    "desc": "สินค้าลดราคาพิเศษที่ Lazada คัดมา",
+    "url": "https://s.lazada.co.th/s.0ktaQo?t=ntv-t1_best_deal_new",
+    "code": "",
+    "until": ""
+   },
+   {
+    "plat": "Lazada",
+    "title": "ซื้อได้ในราคาที่ดีที่สุด",
+    "desc": "รวมสินค้าราคาดีที่สุดบน Lazada",
+    "url": "https://s.lazada.co.th/s.0kta9b?t=n",
+    "code": "",
+    "until": ""
+   },
+   {
+    "plat": "Shopee",
+    "title": "Shopee Flash Sale",
+    "desc": "ดีลลดราคาจำกัดเวลา เปลี่ยนทุกรอบ",
+    "url": "https://s.shopee.co.th/7KzT3SBbVu",
+    "code": "",
+    "until": ""
+   },
+   {
+    "plat": "Shopee",
+    "title": "Shopee Mall ของแท้",
+    "desc": "ร้านทางการของแบรนด์ มักมีโค้ดร้านให้กดเก็บ",
+    "url": "https://s.shopee.co.th/7VItFlAyAx",
+    "code": "",
+    "until": ""
+   },
+   {
+    "plat": "Shopee",
+    "title": "หน้าแรก Shopee เก็บโค้ดประจำวัน",
+    "desc": "กดเก็บโค้ดส่งฟรีและโค้ดลดที่หน้าแรกของแอป",
+    "url": "https://s.shopee.co.th/5frF4OHwtc",
+    "code": "",
+    "until": ""
+   }
+  ]
  },
  "products": [
   {
@@ -56,6 +106,30 @@
      "count": 0,
      "sold": 2000,
      "ref": "1937806938.54922181184"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0kHAuP?t=p-i4u2IN2-sJqZg7k",
+     "price": 495,
+     "full": 990,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L4492553420-18183396688"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0kHAup?t=p-iHls6Ck-s2FJXe9P",
+     "price": 167,
+     "full": 498,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16281639502-127631233199"
     }
    ],
    "history": [
@@ -65,10 +139,10 @@
     ],
     [
      "2026-12-20",
-     358
+     167
     ]
    ],
-   "rev": 1797769721709,
+   "rev": 1797769721710,
    "added": "2026-12-17",
    "updated": "2026-12-20"
   },
@@ -108,9 +182,9 @@
      219
     ]
    ],
+   "rev": 1797769722529,
    "added": "2026-12-17",
-   "updated": "2026-12-20",
-   "rev": 1797769722529
+   "updated": "2026-12-20"
   },
   {
    "id": "s-9pgjj5ytxh",
@@ -494,9 +568,9 @@
      164
     ]
    ],
+   "rev": 1797521780944,
    "added": "2026-12-17",
-   "updated": "2026-12-17",
-   "rev": 1797521780944
+   "updated": "2026-12-17"
   },
   {
    "id": "s-5vxk9d9zo7",
@@ -4862,17 +4936,44 @@
      "rating": 0,
      "count": 0,
      "sold": 3000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/50bYGXj2YQ",
+     "price": 431,
+     "full": 431,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0kHAuG?t=p-i5RfJcf-sMyFb2O",
+     "price": 949,
+     "full": 999,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L4989472113-21045219760"
     }
    ],
    "history": [
     [
      "2026-12-17",
      504
+    ],
+    [
+     "2026-12-20",
+     431
     ]
    ],
-   "rev": 1797523447975,
+   "rev": 1797523447976,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "cn-sachet",
@@ -5807,17 +5908,33 @@
      "rating": 0,
      "count": 0,
      "sold": 4000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0kHAv9?t=p-iyQt5V-s1xcYnZ",
+     "price": 330,
+     "full": 790,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L892988449-1797126889"
     }
    ],
    "history": [
     [
      "2026-12-18",
      368
+    ],
+    [
+     "2026-12-20",
+     330
     ]
    ],
-   "rev": 1797583341699,
+   "rev": 1797583341700,
    "added": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-1bomfxrndr",
@@ -6919,7 +7036,589 @@
    "rev": 1797583341699,
    "added": "2026-12-18",
    "updated": "2026-12-18"
+  },
+  {
+   "id": "cn-xmoist",
+   "cat": "beauty",
+   "name": "เอ็กซ์ตร้า มอยส์เคลียร์โนส Clear Nose Extra Moist Gel Cream 120 มล.",
+   "brand": "Clear Nose",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztg-mgxqhw8vsbgred.webp",
+   "about": "มอยส์เจอไรเซอร์เนื้อเจลครีม เพิ่มความชุ่มชื้น เสริมเกราะป้องกันผิว เหมาะกับผิวแห้งถึงผิวผสม",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/115PVfbljV",
+     "price": 504,
+     "full": 504,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AAJeQW8IsM",
+     "price": 360,
+     "full": 360,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4fyhsPXMkx",
+     "price": 431,
+     "full": 431,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 726
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0kHAuE?t=p-i6M2ikC-sR3dIM9",
+     "price": 949,
+     "full": 999,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5822525040-24789280829"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     360
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "cn-serum",
+   "cat": "beauty",
+   "name": "เซรั่มบูสต์ผิวเคลียร์โนส Clear Nose Serum 100 มล.",
+   "brand": "Clear Nose",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztn-me9xy9a5af41d3.webp",
+   "about": "เซรั่มสำหรับผิวเป็นสิวง่าย ขวดใหญ่ 100 มล.",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2BHMtKxXTd",
+     "price": 449,
+     "full": 449,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AAJeQ2WS5x",
+     "price": 459,
+     "full": 459,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     449
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "cn-vitc",
+   "cat": "beauty",
+   "name": "เซรั่มวิตซีเคลียร์โนส Clear Nose Vitamin C Serum 120 มล.",
+   "brand": "Clear Nose",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztp-me9ucfsxk6pz66.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/A00EDjcaOa",
+     "price": 554,
+     "full": 554,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 959
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     554
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "cn-bodyuv",
+   "cat": "beauty",
+   "name": "กันแดดทาตัวเคลียร์โนส Clear Nose UV Body Sun Serum SPF50+ 200 มล.",
+   "brand": "Clear Nose",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztg-mk0vbckgj4zr9d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7KzT2prCqq",
+     "price": 275,
+     "full": 275,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 572
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     275
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "cn-wbody",
+   "cat": "beauty",
+   "name": "โลชั่นเคลียร์โนส Clear Nose White Body Derma Serum 250 มล.",
+   "brand": "Clear Nose",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zti-mk2cm3zg2kg88a.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3g6Ag69DlP",
+     "price": 292,
+     "full": 292,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 376
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     292
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "mz-tint",
+   "cat": "beauty",
+   "name": "กันแดดทินท์ MizuMi UV Tint Pigment Defense 40 กรัม",
+   "brand": "MizuMi",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztf-mv5jla1ld15108.webp",
+   "about": "กันแดดมีสีปรับโทนผิว เนื้อเบา ขายดีอันดับต้นๆ ของ MizuMi",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3qPasQzOLd",
+     "price": 445,
+     "full": 445,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0kHAvf?t=p-iHpBF8G-s2FXREnU",
+     "price": 409,
+     "full": 890,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16330531060-127836574476"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     409
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "mz-moist",
+   "cat": "beauty",
+   "name": "มอยส์เจอไรเซอร์ MizuMi Moisture Barrier Balance 75 กรัม",
+   "brand": "MizuMi",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztk-mwsizqd0a8zrde.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8VBQR0mVVB",
+     "price": 445,
+     "full": 445,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     445
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "mz-uvwater",
+   "cat": "beauty",
+   "name": "กันแดด MizuMi UV Water Serum SPF50+ 40 กรัม",
+   "brand": "MizuMi",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-8259k-mws44cy7qs5ge8.webp",
+   "about": "กันแดดเนื้อเซรั่มน้ำ บางเบา ซึมไว ตัวขายดีของ MizuMi",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5AuySspi4b",
+     "price": 519,
+     "full": 519,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0kHAvJ?t=p-iFJqCJ-sNQ6I0",
+     "price": 477,
+     "full": 890,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L226373923-346076436"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     477
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "mz-body180",
+   "cat": "beauty",
+   "name": "เซรั่มกันแดดทาตัว MizuMi UV Bright Body Serum 180 มล.",
+   "brand": "MizuMi",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-8259u-mws45iml39j907.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/907h1vseAb",
+     "price": 459,
+     "full": 459,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6VQM3L5js4",
+     "price": 239,
+     "full": 239,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0kHAEc?t=p-i5GIPKv-sLyM3OF",
+     "price": 191,
+     "full": 390,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L4821472837-20130625883"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     191
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "mz-niacin",
+   "cat": "beauty",
+   "name": "เซรั่ม MizuMi Advance Niacinamide 15 Concentrate 30 มล.",
+   "brand": "MizuMi",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-8258m-mws467eeoa9t9d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/70MceGGpQe",
+     "price": 479,
+     "full": 479,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0kHAE6?t=p-i5Kyjy8-sMTPcMs",
+     "price": 846,
+     "full": 890,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L4890667268-20589541738"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     479
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "mz-lipbalm",
+   "cat": "beauty",
+   "name": "ลิปบาล์มกันแดด MizuMi UV Lip Glassy Balm 3.5 กรัม",
+   "brand": "MizuMi",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-8258g-mws47mnlqlfu5d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/30qTsuaf6v",
+     "price": 139,
+     "full": 139,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0kHAvE?t=p-i5v3MVs-sP9TeJO",
+     "price": 276,
+     "full": 290,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5423716840-23043374298"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     139
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "mz-cleansing500",
+   "cat": "beauty",
+   "name": "คลีนซิ่งวอเตอร์ MizuMi Smooth Cleansing Water 500 มล.",
+   "brand": "MizuMi",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-825an-mws44gj1mr63bd.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7VItFBBh4p",
+     "price": 269,
+     "full": 269,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5LEOfCGA4h",
+     "price": 529,
+     "full": 529,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     269
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "mz-cleanser100",
+   "cat": "beauty",
+   "name": "เจลล้างหน้า MizuMi Extra Mild Facial Cleanser 100 มล.",
+   "brand": "MizuMi",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-82581-mws44pojo1e699.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7VItFBOkug",
+     "price": 129,
+     "full": 129,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     129
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
   }
  ],
- "exported": "2026-12-20T12:39:55.520Z"
+ "exported": "2026-12-20T12:41:25.025Z"
 }
