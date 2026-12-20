@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797772792905,
+  "version": 1797772846351,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -418,6 +418,18 @@
      "count": 0,
      "sold": 666,
      "ref": "65302368.27271186164"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbM9?t=p-i61ODeK-sPb2p5X",
+     "price": 373,
+     "full": 799,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5517345672-23450718275"
     }
    ],
    "history": [
@@ -427,10 +439,10 @@
     ],
     [
      "2026-12-20",
-     437
+     373
     ]
    ],
-   "rev": 1797770388337,
+   "rev": 1797770388338,
    "added": "2026-12-17",
    "updated": "2026-12-20"
   },
@@ -566,6 +578,18 @@
      "count": 0,
      "sold": 4000,
      "ref": "65302368.29708536674"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbMB?t=p-i5mkXoF-sOd7p3J",
+     "price": 159,
+     "full": 399,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5301021343-22565329617"
     }
    ],
    "history": [
@@ -575,10 +599,10 @@
     ],
     [
      "2026-12-20",
-     191
+     159
     ]
    ],
-   "rev": 1797770973364,
+   "rev": 1797770973365,
    "added": "2026-12-17",
    "updated": "2026-12-20"
   },
@@ -606,6 +630,18 @@
      "count": 0,
      "sold": 2000,
      "ref": "316135716.26701537151"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktboh?t=p-i5m785u-sOb4JKP",
+     "price": 864,
+     "full": 2799,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5291627702-22534940013"
     }
    ],
    "history": [
@@ -618,7 +654,7 @@
      545
     ]
    ],
-   "rev": 1797770975197,
+   "rev": 1797770975198,
    "added": "2026-12-17",
    "updated": "2026-12-20"
   },
@@ -735,6 +771,18 @@
      "count": 0,
      "sold": 10000,
      "ref": "69426059.2416816865"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktboo?t=p-i5z270u-sPOO90c",
+     "price": 222,
+     "full": 299,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5482524276-23263707370"
     }
    ],
    "history": [
@@ -744,10 +792,10 @@
     ],
     [
      "2026-12-20",
-     299
+     222
     ]
    ],
-   "rev": 1797771589751,
+   "rev": 1797771589752,
    "added": "2026-12-17",
    "updated": "2026-12-20"
   },
@@ -775,6 +823,18 @@
      "count": 0,
      "sold": 10000,
      "ref": "16621457.1147474136"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbL0?t=p-iHYhuon-s2EKdCSV",
+     "price": 303,
+     "full": 578,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16087120085-126731200223"
     }
    ],
    "history": [
@@ -784,10 +844,10 @@
     ],
     [
      "2026-12-20",
-     399
+     303
     ]
    ],
-   "rev": 1797771581922,
+   "rev": 1797771581923,
    "added": "2026-12-17",
    "updated": "2026-12-20"
   },
@@ -815,6 +875,18 @@
      "count": 0,
      "sold": 20000,
      "ref": "240723932.41926838455"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbL6?t=p-iHkOvnB-s2FEpDri",
+     "price": 190,
+     "full": 190,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16259911629-127561540382"
     }
    ],
    "history": [
@@ -827,7 +899,7 @@
      185
     ]
    ],
-   "rev": 1797771586860,
+   "rev": 1797771586861,
    "added": "2026-12-17",
    "updated": "2026-12-20"
   },
@@ -855,6 +927,18 @@
      "count": 0,
      "sold": 10000,
      "ref": "168932539.18284848416"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbLK?t=p-i6IYpZ9-s2EE6Ara",
+     "price": 183,
+     "full": 490,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5771072415-126634671250"
     }
    ],
    "history": [
@@ -868,10 +952,10 @@
     ],
     [
      "2026-12-20",
-     199
+     183
     ]
    ],
-   "rev": 1797772166398,
+   "rev": 1797772166399,
    "added": "2026-12-17",
    "updated": "2026-12-20"
   },
@@ -899,6 +983,18 @@
      "count": 0,
      "sold": 9000,
      "ref": "240723932.5823318219"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbLC?t=p-iHkEO0L-s2FCjCmc",
+     "price": 115,
+     "full": 180,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16257398469-127530553582"
     }
    ],
    "history": [
@@ -911,7 +1007,7 @@
      110
     ]
    ],
-   "rev": 1797772178447,
+   "rev": 1797772178448,
    "added": "2026-12-17",
    "updated": "2026-12-20"
   },
@@ -939,6 +1035,18 @@
      "count": 0,
      "sold": 10000,
      "ref": "1685058422.51606244141"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbp8?t=p-iHf1oEj-s2EudJ8r",
+     "price": 246,
+     "full": 499,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16180519361-127263174009"
     }
    ],
    "history": [
@@ -948,10 +1056,10 @@
     ],
     [
      "2026-12-20",
-     385
+     246
     ]
    ],
-   "rev": 1797772183336,
+   "rev": 1797772183337,
    "added": "2026-12-17",
    "updated": "2026-12-20"
   },
@@ -1059,6 +1167,18 @@
      "count": 0,
      "sold": 10000,
      "ref": "201488045.28571726678"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbKd?t=p-i6GSPJi-sQhMC8L",
+     "price": 289,
+     "full": 289,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5739988874-24460125941"
     }
    ],
    "history": [
@@ -1071,7 +1191,7 @@
      218
     ]
    ],
-   "rev": 1797772777152,
+   "rev": 1797772777153,
    "added": "2026-12-17",
    "updated": "2026-12-20"
   },
@@ -1099,6 +1219,18 @@
      "count": 0,
      "sold": 9000,
      "ref": "1569446975.28738884076"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbKH?t=p-i6KfUc9-sQyH7sS",
+     "price": 149,
+     "full": 209,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5802212845-24710115652"
     }
    ],
    "history": [
@@ -1111,7 +1243,7 @@
      149
     ]
    ],
-   "rev": 1797772783778,
+   "rev": 1797772783779,
    "added": "2026-12-17",
    "updated": "2026-12-20"
   },
@@ -1139,6 +1271,18 @@
      "count": 0,
      "sold": 6000,
      "ref": "12674685.6208740871"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbqf?t=p-i4vYXXO-s2FKcVlX",
+     "price": 1336,
+     "full": 1399,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L4515014554-127647168943"
     }
    ],
    "history": [
@@ -1151,7 +1295,7 @@
      1309
     ]
    ],
-   "rev": 1797772791353,
+   "rev": 1797772791354,
    "added": "2026-12-17",
    "updated": "2026-12-20"
   },
@@ -1283,17 +1427,33 @@
      "rating": 0,
      "count": 0,
      "sold": 8000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbqH?t=p-i5e0D93-sNvEm9F",
+     "price": 205,
+     "full": 264,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5171768133-21916827965"
     }
    ],
    "history": [
     [
      "2026-12-17",
      242
+    ],
+    [
+     "2026-12-20",
+     205
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-5vxk9o0wld",
@@ -1563,17 +1723,33 @@
      "rating": 0,
      "count": 0,
      "sold": 2000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbJg?t=p-i6FrNGI-sQhwHpo",
+     "price": 108,
+     "full": 399,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5731162838-24468727664"
     }
    ],
    "history": [
     [
      "2026-12-17",
      114
+    ],
+    [
+     "2026-12-20",
+     108
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-3g6660v74d",
@@ -1773,17 +1949,33 @@
      "rating": 0,
      "count": 0,
      "sold": 831
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbJv?t=p-i6EIU5z-sQZHiwh",
+     "price": 159,
+     "full": 308,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5708071291-24340849743"
     }
    ],
    "history": [
     [
      "2026-12-17",
      148
+    ],
+    [
+     "2026-12-20",
+     148
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-1cnjjzb2g",
@@ -1808,17 +2000,33 @@
      "rating": 0,
      "count": 0,
      "sold": 330
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbrl?t=p-i5aVzhW-s2EzXf6a",
+     "price": 698,
+     "full": 1780,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5120237606-127335710148"
     }
    ],
    "history": [
     [
      "2026-12-17",
      890
+    ],
+    [
+     "2026-12-20",
+     698
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-80f5g2vdbm",
@@ -1893,17 +2101,33 @@
      "rating": 0,
      "count": 0,
      "sold": 4000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbIY?t=p-i6MSbmf-sR5AxFt",
+     "price": 836,
+     "full": 1050,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5828694813-24812079205"
     }
    ],
    "history": [
     [
      "2026-12-17",
      1119
+    ],
+    [
+     "2026-12-20",
+     836
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-bwdveubhp",
@@ -1928,17 +2152,33 @@
      "rating": 0,
      "count": 0,
      "sold": 4000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbIn?t=p-i4FgVBV-sGK3BTK",
+     "price": 858,
+     "full": 948,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L3896306021-14954411118"
     }
    ],
    "history": [
     [
      "2026-12-17",
      1148
+    ],
+    [
+     "2026-12-20",
+     858
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-50btgyau12",
@@ -2068,17 +2308,33 @@
      "rating": 0,
      "count": 0,
      "sold": 9000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbse?t=p-i6K1MHu-sQuwyyR",
+     "price": 204,
+     "full": 234,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5792647718-24660985859"
     }
    ],
    "history": [
     [
      "2026-12-17",
      222
+    ],
+    [
+     "2026-12-20",
+     204
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-2bhijn7ord",
@@ -2103,17 +2359,33 @@
      "rating": 0,
      "count": 0,
      "sold": 7000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbH0?t=p-i6ZmVcr-sSPjiDi",
+     "price": 346,
+     "full": 370,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L6025530069-26032022442"
     }
    ],
    "history": [
     [
      "2026-12-17",
      370
+    ],
+    [
+     "2026-12-20",
+     346
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-40iwukie32",
@@ -2138,17 +2410,33 @@
      "rating": 0,
      "count": 0,
      "sold": 6000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbtM?t=p-i6KHl5b-sQwgozE",
+     "price": 339,
+     "full": 700,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5796556303-24686686892"
     }
    ],
    "history": [
     [
      "2026-12-17",
      371
+    ],
+    [
+     "2026-12-20",
+     339
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-2laivhkf1v",
@@ -2173,17 +2461,33 @@
      "rating": 0,
      "count": 0,
      "sold": 3000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbtD?t=p-i5eq6cV-sO1R6OL",
+     "price": 108,
+     "full": 300,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5184136107-22008423733"
     }
    ],
    "history": [
     [
      "2026-12-17",
      72
+    ],
+    [
+     "2026-12-20",
+     72
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-7pvf3oh7cx",
@@ -2278,17 +2582,33 @@
      "rating": 0,
      "count": 0,
      "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbGX?t=p-i29tRcf-s6uPHOa",
+     "price": 115,
+     "full": 158,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L1978466913-6330296880"
     }
    ],
    "history": [
     [
      "2026-12-17",
      106
+    ],
+    [
+     "2026-12-20",
+     106
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-70my4jblyb",
@@ -2313,17 +2633,33 @@
      "rating": 0,
      "count": 0,
      "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbGP?t=p-i68VWZC-sQ77rFo",
+     "price": 180,
+     "full": 399,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5622521038-23924760992"
     }
    ],
    "history": [
     [
      "2026-12-17",
      122
+    ],
+    [
+     "2026-12-20",
+     122
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-70my4jou3x",
@@ -2348,17 +2684,33 @@
      "rating": 0,
      "count": 0,
      "sold": 3000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbGF?t=p-i5Xy14W-sNPLwcF",
+     "price": 119,
+     "full": 132,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5082587052-21445693747"
     }
    ],
    "history": [
     [
      "2026-12-17",
      125
+    ],
+    [
+     "2026-12-20",
+     119
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-7vioffz6if",
@@ -2383,17 +2735,33 @@
      "rating": 0,
      "count": 0,
      "sold": 4000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbuc?t=p-i5eloDF-sO0ijPb",
+     "price": 104,
+     "full": 327,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5183112037-21997848967"
     }
    ],
    "history": [
     [
      "2026-12-17",
      115
+    ],
+    [
+     "2026-12-20",
+     104
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-5vxkhakfaq",
@@ -2488,17 +2856,33 @@
      "rating": 0,
      "count": 0,
      "sold": 4000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbus?t=p-i6AdBos-sQJaHU3",
+     "price": 70,
+     "full": 138,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5653900582-24108851035"
     }
    ],
    "history": [
     [
      "2026-12-17",
      68
+    ],
+    [
+     "2026-12-20",
+     68
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-9kksqeygqd",
@@ -2523,17 +2907,33 @@
      "rating": 0,
      "count": 0,
      "sold": 3000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbFf?t=p-i5s5MSq-sOwX8O3",
+     "price": 359,
+     "full": 450,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5379864300-22852112523"
     }
    ],
    "history": [
     [
      "2026-12-17",
      308
+    ],
+    [
+     "2026-12-20",
+     308
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-6l6rh9pt4l",
@@ -2628,17 +3028,33 @@
      "rating": 0,
      "count": 0,
      "sold": 20000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbFq?t=p-i6IndQp-sQpfsWt",
+     "price": 170,
+     "full": 219,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5774600691-24583027831"
     }
    ],
    "history": [
     [
      "2026-12-17",
      150
+    ],
+    [
+     "2026-12-20",
+     150
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-6l6rhbevtx",
@@ -2698,17 +3114,33 @@
      "rating": 0,
      "count": 0,
      "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbv2?t=p-i1FixHz-sHNRddu",
+     "price": 79,
+     "full": 119,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L1148492215-15920701118"
     }
    ],
    "history": [
     [
      "2026-12-17",
      69
+    ],
+    [
+     "2026-12-20",
+     69
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-50bth1ht3a",
@@ -2733,17 +3165,33 @@
      "rating": 0,
      "count": 0,
      "sold": 5000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbvJ?t=p-i6FFCT7-sQd3dDs",
+     "price": 3119,
+     "full": 4490,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5722064885-24396596496"
     }
    ],
    "history": [
     [
      "2026-12-17",
      3290
+    ],
+    [
+     "2026-12-20",
+     3119
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-40iwvbygdr",
@@ -2768,17 +3216,33 @@
      "rating": 0,
      "count": 0,
      "sold": 3000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbEV?t=p-i6MhySA-sR6NUgf",
+     "price": 1463,
+     "full": 1890,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5832356874-24829843989"
     }
    ],
    "history": [
     [
      "2026-12-17",
      1590
+    ],
+    [
+     "2026-12-20",
+     1463
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-8pocg4wdo8",
@@ -2838,17 +3302,33 @@
      "rating": 0,
      "count": 0,
      "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbEs?t=p-i5izZ4d-sOJRDn3",
+     "price": 790,
+     "full": 1149,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5245495779-22274426221"
     }
    ],
    "history": [
     [
      "2026-12-17",
      671
+    ],
+    [
+     "2026-12-20",
+     671
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-80f5gyan7t",
@@ -2873,17 +3353,33 @@
      "rating": 0,
      "count": 0,
      "sold": 790
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbwX?t=p-i5qo9ks-sPAddud",
+     "price": 824,
+     "full": 999,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5360987534-23060532379"
     }
    ],
    "history": [
     [
      "2026-12-17",
      899
+    ],
+    [
+     "2026-12-20",
+     824
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-9fnjfdsf32",
@@ -2958,17 +3454,33 @@
      "rating": 0,
      "count": 0,
      "sold": 38
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbwJ?t=p-i6XMyHS-sS7ckUh",
+     "price": 739,
+     "full": 1199,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5989891018-25764388839"
     }
    ],
    "history": [
     [
      "2026-12-17",
      881
+    ],
+    [
+     "2026-12-20",
+     739
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-1gl1jtg9qk",
@@ -2993,17 +3505,33 @@
      "rating": 0,
      "count": 0,
      "sold": 2000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbD5?t=p-i6QfRhA-sRSw0q5",
+     "price": 759,
+     "full": 1500,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5890859640-25163150125"
     }
    ],
    "history": [
     [
      "2026-12-17",
      652
+    ],
+    [
+     "2026-12-20",
+     652
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-a009enrkax",
@@ -3063,17 +3591,33 @@
      "rating": 0,
      "count": 0,
      "sold": 280
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbDJ?t=p-iHevN2m-s2EtE75G",
+     "price": 593,
+     "full": 799,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16178984864-127242393122"
     }
    ],
    "history": [
     [
      "2026-12-17",
      599
+    ],
+    [
+     "2026-12-20",
+     593
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-907csqnht2",
@@ -3133,17 +3677,33 @@
      "rating": 0,
      "count": 0,
      "sold": 99
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbxe?t=p-iHty1NO-s2FnxRzZ",
+     "price": 4507,
+     "full": 5259,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16401261598-128080673069"
     }
    ],
    "history": [
     [
      "2026-12-17",
      4899
+    ],
+    [
+     "2026-12-20",
+     4507
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-115kvktihp",
@@ -3302,17 +3862,33 @@
      "rating": 0,
      "count": 0,
      "sold": 1000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbxs?t=p-i5dmrHc-sPH30fF",
+     "price": 337,
+     "full": 555,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5168585832-23155236053"
     }
    ],
    "history": [
     [
      "2026-12-17",
      279
+    ],
+    [
+     "2026-12-20",
+     279
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-bwdwg1lks",
@@ -3392,17 +3968,33 @@
      "rating": 0,
      "count": 0,
      "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbC5?t=p-i6K1m6W-sQv01vH",
+     "price": 842,
+     "full": 1590,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5792746956-24661712179"
     }
    ],
    "history": [
     [
      "2026-12-17",
      695
+    ],
+    [
+     "2026-12-20",
+     695
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-5auttt3r4e",
@@ -3526,17 +4118,33 @@
      "rating": 0,
      "count": 0,
      "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbCs?t=p-i18bakU-s2FRAa66",
+     "price": 1214,
+     "full": 2290,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L1043302922-127743946762"
     }
    ],
    "history": [
     [
      "2026-12-17",
      1589
+    ],
+    [
+     "2026-12-20",
+     1214
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-70my4se8nu",
@@ -3596,17 +4204,33 @@
      "rating": 0,
      "count": 0,
      "sold": 856
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbyl?t=p-i4SaSyK-sHPVnAg",
+     "price": 635,
+     "full": 790,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L4086959916-15951243730"
     }
    ],
    "history": [
     [
      "2026-12-17",
      690
+    ],
+    [
+     "2026-12-20",
+     635
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-gsuxgfhoj",
@@ -3686,17 +4310,33 @@
      "rating": 0,
      "count": 0,
      "sold": 6000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbB0?t=p-iHaluRC-s2EeHBeN",
+     "price": 4750,
+     "full": 4750,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16117624606-127021480619"
     }
    ],
    "history": [
     [
      "2026-12-17",
      5120
+    ],
+    [
+     "2026-12-20",
+     4750
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-8pocgherdy",
@@ -3721,17 +4361,33 @@
      "rating": 0,
      "count": 0,
      "sold": 2000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbBq?t=p-i5qYzDj-sOr8tmr",
+     "price": 1840,
+     "full": 2500,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5357372119-22772454849"
     }
    ],
    "history": [
     [
      "2026-12-17",
      2200
+    ],
+    [
+     "2026-12-20",
+     1840
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-2vu8if3wfy",
@@ -3791,17 +4447,33 @@
      "rating": 0,
      "count": 0,
      "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbz1?t=p-iHl203i-s2FGuN3f",
+     "price": 782,
+     "full": 850,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16269222822-127592320031"
     }
    ],
    "history": [
     [
      "2026-12-17",
      976
+    ],
+    [
+     "2026-12-20",
+     782
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-4vfd6mhred",
@@ -3919,17 +4591,33 @@
      "rating": 0,
      "count": 0,
      "sold": 3000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktbzN?t=p-inrTw-s10Bg5",
+     "price": 181,
+     "full": 260,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L11883660-14821229"
     }
    ],
    "history": [
     [
      "2026-12-17",
      218
+    ],
+    [
+     "2026-12-20",
+     181
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-5frauwtheh",
@@ -3954,17 +4642,33 @@
      "rating": 0,
      "count": 0,
      "sold": 9000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYVf?t=p-iHgaFts-s2F0hb3F",
+     "price": 304,
+     "full": 350,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16203505188-127352854181"
     }
    ],
    "history": [
     [
      "2026-12-17",
      333
+    ],
+    [
+     "2026-12-20",
+     304
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-50bthjesup",
@@ -4129,17 +4833,33 @@
      "rating": 0,
      "count": 0,
      "sold": 1000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktY7x?t=p-iHduC0a-s2Eq7bQu",
+     "price": 791,
+     "full": 1390,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16163927780-127196512480"
     }
    ],
    "history": [
     [
      "2026-12-17",
      1032
+    ],
+    [
+     "2026-12-20",
+     791
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-9kksrix5mh",
@@ -4234,17 +4954,33 @@
      "rating": 0,
      "count": 0,
      "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYi5?t=p-iHjXYDV-s2FBtm49",
+     "price": 815,
+     "full": 1299,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16247189621-127518296153"
     }
    ],
    "history": [
     [
      "2026-12-17",
      899
+    ],
+    [
+     "2026-12-20",
+     815
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-8ayvtbivag",
@@ -4269,17 +5005,33 @@
      "rating": 0,
      "count": 0,
      "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYiJ?t=p-iHgHyux-s2Eyjpvr",
+     "price": 178,
+     "full": 318,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16199150003-127323835367"
     }
    ],
    "history": [
     [
      "2026-12-17",
      168
+    ],
+    [
+     "2026-12-20",
+     168
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-8fum47kx3a",
@@ -4304,17 +5056,33 @@
      "rating": 0,
      "count": 0,
      "sold": 9000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYRW?t=p-i5k6ctV-sOPUQG9",
+     "price": 369,
+     "full": 420,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5261955097-22363847153"
     }
    ],
    "history": [
     [
      "2026-12-17",
      349
+    ],
+    [
+     "2026-12-20",
+     349
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-7viofycalz",
@@ -4444,17 +5212,33 @@
      "rating": 0,
      "count": 0,
      "sold": 2000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYR8?t=p-i3S4NpL-sCugH2S",
+     "price": 552,
+     "full": 600,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L3163180811-11831144076"
     }
    ],
    "history": [
     [
      "2026-12-17",
      600
+    ],
+    [
+     "2026-12-20",
+     552
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-20xs7twajx",
@@ -4558,17 +5342,33 @@
      "rating": 0,
      "count": 0,
      "sold": 20000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYRw?t=p-i1QCcCU-s3Vp8bC",
+     "price": 383,
+     "full": 416,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L1303324350-3218652698"
     }
    ],
    "history": [
     [
      "2026-12-17",
      315
+    ],
+    [
+     "2026-12-20",
+     315
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-6q37spoond",
@@ -4801,17 +5601,33 @@
      "rating": 0,
      "count": 0,
      "sold": 2000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktY8V?t=p-i5Mt08z-sMbd4Na",
+     "price": 69,
+     "full": 69,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L4918852149-20710958366"
     }
    ],
    "history": [
     [
      "2026-12-17",
      67
+    ],
+    [
+     "2026-12-20",
+     67
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-6vqhughemq",
@@ -4836,17 +5652,33 @@
      "rating": 0,
      "count": 0,
      "sold": 826
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktY8F?t=p-i2Bxnm8-sAed09i",
+     "price": 79,
+     "full": 79,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L2009058052-9761677154"
     }
    ],
    "history": [
     [
      "2026-12-17",
      67
+    ],
+    [
+     "2026-12-20",
+     67
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-30qpjqtcbl",
@@ -4871,17 +5703,33 @@
      "rating": 0,
      "count": 0,
      "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYjN?t=p-iR1uuj-sK4RpKb",
+     "price": 309,
+     "full": 354,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L399418181-18388394161"
     }
    ],
    "history": [
     [
      "2026-12-17",
      319
+    ],
+    [
+     "2026-12-20",
+     309
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-5fraukbk5s",
@@ -4941,17 +5789,33 @@
      "rating": 0,
      "count": 0,
      "sold": 2000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYQ1?t=p-i6Lx90v-sR3KfJ9",
+     "price": 165,
+     "full": 165,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5821196053-24784840823"
     }
    ],
    "history": [
     [
      "2026-12-17",
      147
+    ],
+    [
+     "2026-12-20",
+     147
     ]
    ],
-   "rev": 0,
+   "rev": 1,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-2qwz7ztee0",
@@ -5104,17 +5968,33 @@
      "rating": 0,
      "count": 0,
      "sold": 0
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYQR?t=p-i6S4gk6-sRbylz0",
+     "price": 121,
+     "full": 259,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5911652018-25296795026"
     }
    ],
    "history": [
     [
      "2026-12-17",
      129
+    ],
+    [
+     "2026-12-20",
+     121
     ]
    ],
-   "rev": 1797523447975,
+   "rev": 1797523447976,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "srichand-perfect",
@@ -5204,6 +6084,18 @@
      "count": 0,
      "sold": 6627,
      "ref": "L5563736690-23665748009"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktY9a?t=p-iHbOVsY-s2EgciGX",
+     "price": 260,
+     "full": 602,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16126824994-127056163553"
     }
    ],
    "history": [
@@ -5216,7 +6108,7 @@
      249
     ]
    ],
-   "rev": 1797770379717,
+   "rev": 1797770379718,
    "added": "2026-12-18",
    "updated": "2026-12-20"
   },
@@ -5280,6 +6172,18 @@
      "count": 0,
      "sold": 8948,
      "ref": "L2456259401-8593647574"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktY9q?t=p-iIum2x-sUWSdc",
+     "price": 569,
+     "full": 890,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L279505111-451026664"
     }
    ],
    "history": [
@@ -5292,7 +6196,7 @@
      565
     ]
    ],
-   "rev": 1797770395482,
+   "rev": 1797770395483,
    "added": "2026-12-18",
    "updated": "2026-12-20"
   },
@@ -5394,6 +6298,18 @@
      "count": 0,
      "sold": 11796,
      "ref": "L4871606720-24357193309"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYkS?t=p-i6cUlHw-sSjyiOU",
+     "price": 380,
+     "full": 450,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L6065629380-26331124750"
     }
    ],
    "history": [
@@ -5406,7 +6322,7 @@
      320
     ]
    ],
-   "rev": 1797771587537,
+   "rev": 1797771587538,
    "added": "2026-12-18",
    "updated": "2026-12-20"
   },
@@ -5508,6 +6424,18 @@
      "count": 0,
      "sold": 4458,
      "ref": "L5284323094-22493712228"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYP8?t=p-iHWgDVi-s2Dvbgw0",
+     "price": 872,
+     "full": 890,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16057162610-126361432316"
     }
    ],
    "history": [
@@ -5520,7 +6448,7 @@
      740
     ]
    ],
-   "rev": 1797772171258,
+   "rev": 1797772171259,
    "added": "2026-12-18",
    "updated": "2026-12-20"
   },
@@ -5706,17 +6634,33 @@
      "rating": 0,
      "count": 0,
      "sold": 5
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYll?t=p-i1xgeUr-sLJ0rCx",
+     "price": 29,
+     "full": 79,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L1798102105-19519744391"
     }
    ],
    "history": [
     [
      "2026-12-18",
      42
+    ],
+    [
+     "2026-12-20",
+     29
     ]
    ],
-   "rev": 1797583341699,
+   "rev": 1797583341700,
    "added": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-8funbfnbrk",
@@ -5776,17 +6720,33 @@
      "rating": 0,
      "count": 0,
      "sold": 20000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYOY?t=p-i2ruKVm-sAJ8Npj",
+     "price": 119,
+     "full": 239,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L2628836690-9444076947"
     }
    ],
    "history": [
     [
      "2026-12-18",
      129
+    ],
+    [
+     "2026-12-20",
+     119
     ]
    ],
-   "rev": 1797583341699,
+   "rev": 1797583341700,
    "added": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-4llo1icwia",
@@ -5916,17 +6876,33 @@
      "rating": 0,
      "count": 0,
      "sold": 5000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYsM?t=p-i68cLgU-sQ7lTUl",
+     "price": 128,
+     "full": 299,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5624147502-23934202783"
     }
    ],
    "history": [
     [
      "2026-12-18",
      139
+    ],
+    [
+     "2026-12-20",
+     128
     ]
    ],
-   "rev": 1797583341699,
+   "rev": 1797583341700,
    "added": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-5qabo5rguz",
@@ -5951,17 +6927,33 @@
      "rating": 0,
      "count": 0,
      "sold": 1000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYCl?t=p-i5HWJph-s2FiArpO",
+     "price": 165,
+     "full": 299,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L4839564609-127995212630"
     }
    ],
    "history": [
     [
      "2026-12-18",
      179
+    ],
+    [
+     "2026-12-20",
+     165
     ]
    ],
-   "rev": 1797583341699,
+   "rev": 1797583341700,
    "added": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-9ar3mdxk0v",
@@ -5986,17 +6978,33 @@
      "rating": 0,
      "count": 0,
      "sold": 6000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYyb?t=p-i6V9Yss-s2FitZEy",
+     "price": 245,
+     "full": 490,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5957142458-128005865940"
     }
    ],
    "history": [
     [
      "2026-12-18",
      236
+    ],
+    [
+     "2026-12-20",
+     236
     ]
    ],
-   "rev": 1797583341699,
+   "rev": 1797583341700,
    "added": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-7fcfztfpg3",
@@ -7308,15 +8316,27 @@
      "rating": 0,
      "count": 0,
      "sold": 959
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYy9?t=p-i5FHeo0-sLhSQUK",
+     "price": 549,
+     "full": 1099,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L4806517636-19880946928"
     }
    ],
    "history": [
     [
      "2026-12-20",
-     554
+     549
     ]
    ],
-   "rev": 1,
+   "rev": 2,
    "added": "2026-12-20",
    "updated": "2026-12-20"
   },
@@ -7343,15 +8363,27 @@
      "rating": 0,
      "count": 0,
      "sold": 572
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYyv?t=p-iHnMICk-s2FR9Gtd",
+     "price": 228,
+     "full": 599,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16303611806-127743634625"
     }
    ],
    "history": [
     [
      "2026-12-20",
-     275
+     228
     ]
    ],
-   "rev": 1,
+   "rev": 2,
    "added": "2026-12-20",
    "updated": "2026-12-20"
   },
@@ -7378,15 +8410,27 @@
      "rating": 0,
      "count": 0,
      "sold": 376
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYBf?t=p-i5bmfRH-sNhOS0j",
+     "price": 260,
+     "full": 589,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5138987631-21712265133"
     }
    ],
    "history": [
     [
      "2026-12-20",
-     292
+     260
     ]
    ],
-   "rev": 1,
+   "rev": 2,
    "added": "2026-12-20",
    "updated": "2026-12-20"
   },
@@ -7460,15 +8504,27 @@
      "rating": 0,
      "count": 0,
      "sold": 4000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYBq?t=p-iHrTfrF-s2Ff55vJ",
+     "price": 335,
+     "full": 490,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16364476369-127949507837"
     }
    ],
    "history": [
     [
      "2026-12-20",
-     445
+     335
     ]
    ],
-   "rev": 1,
+   "rev": 2,
    "added": "2026-12-20",
    "updated": "2026-12-20"
   },
@@ -7962,15 +9018,27 @@
      "rating": 0,
      "count": 0,
      "sold": 5000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYzZ?t=p-i5yTXdl-sPhicgs",
+     "price": 405,
+     "full": 1000,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5474285149-23549338410"
     }
    ],
    "history": [
     [
      "2026-12-20",
-     446
+     405
     ]
    ],
-   "rev": 1,
+   "rev": 2,
    "added": "2026-12-20",
    "updated": "2026-12-20"
   },
@@ -8032,15 +9100,27 @@
      "rating": 0,
      "count": 0,
      "sold": 4000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYzn?t=p-iHmLXF2-s2FM1ETB",
+     "price": 246,
+     "full": 500,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L16288654944-127667836993"
     }
    ],
    "history": [
     [
      "2026-12-20",
-     299
+     246
     ]
    ],
-   "rev": 1,
+   "rev": 2,
    "added": "2026-12-20",
    "updated": "2026-12-20"
   },
@@ -8067,18 +9147,30 @@
      "rating": 0,
      "count": 0,
      "sold": 3000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktYAX?t=p-i6XMkWP-sS7ckVs",
+     "price": 135,
+     "full": 300,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5989838129-25764388912"
     }
    ],
    "history": [
     [
      "2026-12-20",
-     149
+     135
     ]
    ],
-   "rev": 1,
+   "rev": 2,
    "added": "2026-12-20",
    "updated": "2026-12-20"
   }
  ],
- "exported": "2026-12-20T13:19:52.905Z"
+ "exported": "2026-12-20T13:20:46.351Z"
 }
