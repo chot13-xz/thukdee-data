@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797770485024,
+  "version": 1797770634498,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -7618,7 +7618,334 @@
    "rev": 1,
    "added": "2026-12-20",
    "updated": "2026-12-20"
+  },
+  {
+   "id": "gj-pb5000",
+   "cat": "phone",
+   "name": "พาวเวอร์แบงค์จิ๋ว GOOJODOQ 5000mAh สายในตัว",
+   "brand": "GOOJODOQ",
+   "img": "https://down-bs-th.img.susercontent.com/cn-11134207-7ras8-mc30vi4zlwexf9.webp",
+   "about": "แบตสำรองขนาดพกพา หนักราว 100 กรัม มีสายและหัวชาร์จในตัว",
+   "pros": [],
+   "cons": [
+    "รุ่นย่อยและสีต่างกันตามร้าน เช็กรุ่นในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/LpiijBnFd",
+     "price": 139,
+     "full": 139,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktaH5?t=p-i6Kaq8J-sQxxgKW",
+     "price": 132,
+     "full": 300,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5801103923-24705481528"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     132
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "gj-gfs007",
+   "cat": "appliance",
+   "name": "พัดลมพกพา GOOJODOQ GFS007 Mini แบต 4000mAh",
+   "brand": "GOOJODOQ",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztg-mvzg5ckztqtef3.webp",
+   "about": "พัดลมเจ็ทขนาดเล็ก ชาร์จ USB-C มีจอแสดงแบต",
+   "pros": [],
+   "cons": [
+    "รุ่นย่อยและสีต่างกันตามร้าน เช็กรุ่นในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/80F9qrH48T",
+     "price": 309,
+     "full": 309,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktaH8?t=p-i68V3Hx-sQ78DQb",
+     "price": 267,
+     "full": 400,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5622408493-23924846229"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     267
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "gj-stylus",
+   "cat": "phone",
+   "name": "ปากกาสไตลัสแม่เหล็ก GOOJODOQ สำหรับ iPad วางมือได้",
+   "brand": "GOOJODOQ",
+   "img": "https://down-bs-th.img.susercontent.com/cn-11134207-820l4-mw6v59c236z102.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "รุ่นย่อยและสีต่างกันตามร้าน เช็กรุ่นในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/60U5T9GxlG",
+     "price": 289,
+     "full": 289,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0ktaHl?t=p-i5zd59t-sPR2vlD",
+     "price": 260,
+     "full": 350,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "L5491335281-23302980563"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     260
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "gj-gfs008",
+   "cat": "appliance",
+   "name": "พัดลมตั้งโต๊ะไร้สาย GOOJODOQ GFS008",
+   "brand": "GOOJODOQ",
+   "img": "https://down-bs-th.img.susercontent.com/cn-11134207-820l4-mw6vkb0lph5900.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "รุ่นย่อยและสีต่างกันตามร้าน เช็กรุ่นในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/20xwhn9qeV",
+     "price": 489,
+     "full": 489,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/80F9qorTXH",
+     "price": 453,
+     "full": 453,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     453
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "gj-gfs001",
+   "cat": "appliance",
+   "name": "พัดลมมือถือ GOOJODOQ GFS001 แรงลมสูง",
+   "brand": "GOOJODOQ",
+   "img": "https://down-bs-th.img.susercontent.com/cn-11134207-820l4-mw6uykaa3l6z42.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "รุ่นย่อยและสีต่างกันตามร้าน เช็กรุ่นในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7fcJSCxQ1w",
+     "price": 446,
+     "full": 446,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     446
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "gj-fb058",
+   "cat": "phone",
+   "name": "สมาร์ทวอทช์ GOOJODOQ FB058 กันน้ำ IP68",
+   "brand": "GOOJODOQ",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztp-mq4mz650hudo80.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "รุ่นย่อยและสีต่างกันตามร้าน เช็กรุ่นในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9fNNpstJLZ",
+     "price": 555,
+     "full": 555,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     555
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "gj-clip",
+   "cat": "audio",
+   "name": "หูฟังไร้สายแบบคลิปหู GOOJODOQ บลูทูธ 5.3",
+   "brand": "GOOJODOQ",
+   "img": "https://down-bs-th.img.susercontent.com/cn-11134207-820l4-mw7xdymiwlq8d3.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "รุ่นย่อยและสีต่างกันตามร้าน เช็กรุ่นในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/30qTtdNZUT",
+     "price": 299,
+     "full": 299,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     299
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
+  },
+  {
+   "id": "gj-j237",
+   "cat": "audio",
+   "name": "หูฟังบลูทูธ GOOJODOQ J237 บลูทูธ 5.3",
+   "brand": "GOOJODOQ",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-82274-mhuavhr2lyisac.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "รุ่นย่อยและสีต่างกันตามร้าน เช็กรุ่นในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2qX3hKbPBq",
+     "price": 149,
+     "full": 149,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000
+    }
+   ],
+   "history": [
+    [
+     "2026-12-20",
+     149
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-20",
+   "updated": "2026-12-20"
   }
  ],
- "exported": "2026-12-20T12:41:25.025Z"
+ "exported": "2026-12-20T12:43:54.498Z"
 }
