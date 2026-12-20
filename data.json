@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797770984396,
+  "version": 1797771589765,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -687,7 +687,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/AAJZhoHwVU",
-     "price": 1068,
+     "price": 1198,
      "full": 1198,
      "mall": false,
      "shop": "ร้านบน Shopee",
@@ -701,11 +701,15 @@
     [
      "2026-12-17",
      1068
+    ],
+    [
+     "2026-12-20",
+     1198
     ]
    ],
-   "rev": 1797522377670,
+   "rev": 1797771567431,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-a009vvvuiz",
@@ -723,9 +727,9 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/A009VVVuiz",
-     "price": 209,
+     "price": 299,
      "full": 299,
-     "mall": false,
+     "mall": true,
      "shop": "ร้านบน Shopee",
      "rating": 0,
      "count": 0,
@@ -737,11 +741,15 @@
     [
      "2026-12-17",
      209
+    ],
+    [
+     "2026-12-20",
+     299
     ]
    ],
-   "rev": 1797522972579,
+   "rev": 1797771589751,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-4qi3m15slh",
@@ -773,11 +781,15 @@
     [
      "2026-12-17",
      399
+    ],
+    [
+     "2026-12-20",
+     399
     ]
    ],
-   "rev": 1797522978636,
+   "rev": 1797771581922,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-4qi3m2ifeu",
@@ -809,11 +821,15 @@
     [
      "2026-12-17",
      185
+    ],
+    [
+     "2026-12-20",
+     185
     ]
    ],
-   "rev": 1797522975550,
+   "rev": 1797771586860,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-2bhib8hkoz",
@@ -5293,24 +5309,29 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0jDodC?t=p-i2LuPxC-s7qEjO4",
-     "price": 328,
-     "full": 328,
+     "price": 302,
+     "full": 345,
      "mall": true,
      "shop": "LazMall",
      "rating": 0,
      "count": 0,
-     "sold": 14723
+     "sold": 14723,
+     "ref": "L2156014858-7184810360"
     }
    ],
    "history": [
     [
      "2026-12-18",
      328
+    ],
+    [
+     "2026-12-20",
+     302
     ]
    ],
-   "rev": 1797582692337,
+   "rev": 1797771578665,
    "added": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "lz-breeze-capsule",
@@ -5326,24 +5347,29 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0jDL2k?t=p-i5JglRw-sQaOIeb",
-     "price": 348,
-     "full": 348,
+     "price": 320,
+     "full": 465,
      "mall": true,
      "shop": "LazMall",
      "rating": 0,
      "count": 0,
-     "sold": 11796
+     "sold": 11796,
+     "ref": "L4871606720-24357193309"
     }
    ],
    "history": [
     [
      "2026-12-18",
      348
+    ],
+    [
+     "2026-12-20",
+     320
     ]
    ],
-   "rev": 1797582692337,
+   "rev": 1797771587537,
    "added": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "lz-royalcanin-hairball",
@@ -5359,24 +5385,29 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0jDp2o?t=p-iGcyAg-sPbGP9",
-     "price": 388,
+     "price": 357,
      "full": 388,
      "mall": true,
      "shop": "LazMall",
      "rating": 0,
      "count": 0,
-     "sold": 6241
+     "sold": 6241,
+     "ref": "L245709142-378289599"
     }
    ],
    "history": [
     [
      "2026-12-18",
      388
+    ],
+    [
+     "2026-12-20",
+     357
     ]
    ],
-   "rev": 1797582692337,
+   "rev": 1797771586422,
    "added": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "lz-meo-20kg",
@@ -5392,24 +5423,29 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0jDKW0?t=p-iw3wnU-s1tPHwQ",
-     "price": 2015,
-     "full": 2015,
+     "price": 1915,
+     "full": 2230,
      "mall": true,
      "shop": "LazMall",
      "rating": 0,
      "count": 0,
-     "sold": 4265
+     "sold": 4265,
+     "ref": "L857968492-1734858482"
     }
    ],
    "history": [
     [
      "2026-12-18",
      2015
+    ],
+    [
+     "2026-12-20",
+     1915
     ]
    ],
-   "rev": 1797582692337,
+   "rev": 1797771589342,
    "added": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "lz-mamypoko-softtouch",
@@ -7970,5 +8006,5 @@
    "updated": "2026-12-20"
   }
  ],
- "exported": "2026-12-20T12:49:44.396Z"
+ "exported": "2026-12-20T12:59:49.765Z"
 }
