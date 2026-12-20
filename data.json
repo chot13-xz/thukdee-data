@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797769734476,
+  "version": 1797770395520,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -255,23 +255,28 @@
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/W94By3YuZ",
      "price": 459,
-     "full": 998,
+     "full": 1000,
      "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
      "count": 0,
-     "sold": 1000
+     "sold": 1000,
+     "ref": "813485708.53306370316"
     }
    ],
    "history": [
     [
      "2026-12-17",
      459
+    ],
+    [
+     "2026-12-20",
+     459
     ]
    ],
-   "rev": 0,
+   "rev": 1797770377354,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-6fjhxitqh7",
@@ -289,24 +294,29 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/6fjhXItQH7",
-     "price": 175,
-     "full": 343,
+     "price": 249,
+     "full": 340,
      "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
      "count": 0,
-     "sold": 789
+     "sold": 789,
+     "ref": "492970814.20790305804"
     }
    ],
    "history": [
     [
      "2026-12-17",
      175
+    ],
+    [
+     "2026-12-20",
+     249
     ]
    ],
-   "rev": 0,
+   "rev": 1797770380238,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-6anqwocmte",
@@ -324,24 +334,29 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/6AnQwOCmtE",
-     "price": 460,
-     "full": 1586,
+     "price": 437,
+     "full": 437,
      "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
      "count": 0,
-     "sold": 666
+     "sold": 666,
+     "ref": "65302368.27271186164"
     }
    ],
    "history": [
     [
      "2026-12-17",
      460
+    ],
+    [
+     "2026-12-20",
+     437
     ]
    ],
-   "rev": 0,
+   "rev": 1797770388337,
    "added": "2026-12-17",
-   "updated": "2026-12-17"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-5autkzbe7e",
@@ -357,9 +372,9 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/5AutkZbE7E",
-     "price": 220,
-     "full": 710,
-     "mall": false,
+     "price": 250,
+     "full": 530,
+     "mall": true,
      "shop": "ร้านบน Shopee",
      "rating": 0,
      "count": 0,
@@ -387,11 +402,15 @@
     [
      "2026-12-18",
      220
+    ],
+    [
+     "2026-12-20",
+     250
     ]
    ],
-   "rev": 1797585214128,
+   "rev": 1797770384430,
    "added": "2026-12-17",
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "s-8poc7jbduu",
@@ -4593,7 +4612,9 @@
      "shop": "ร้านบน Lazada",
      "rating": 0,
      "count": 0,
-     "sold": 754
+     "sold": 754,
+     "ref": "L663436631-1295070642",
+     "gone": true
     }
    ],
    "history": [
@@ -5001,24 +5022,29 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0jD84S?t=p-i64Ws4Y-sPpb493",
-     "price": 299,
-     "full": 299,
+     "price": 249,
+     "full": 500,
      "mall": true,
      "shop": "LazMall",
      "rating": 0,
      "count": 0,
-     "sold": 6627
+     "sold": 6627,
+     "ref": "L5563736690-23665748009"
     }
    ],
    "history": [
     [
      "2026-12-18",
      299
+    ],
+    [
+     "2026-12-20",
+     249
     ]
    ],
-   "rev": 1797582692337,
+   "rev": 1797770379717,
    "added": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "lz-jeep-ew130",
@@ -5034,24 +5060,29 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0jDjVx?t=p-i5zwLr5-sPSAP2a",
-     "price": 320,
-     "full": 320,
+     "price": 287,
+     "full": 500,
      "mall": true,
      "shop": "LazMall",
      "rating": 0,
      "count": 0,
-     "sold": 2075
+     "sold": 2075,
+     "ref": "L5495927695-23319537748"
     }
    ],
    "history": [
     [
      "2026-12-18",
      320
+    ],
+    [
+     "2026-12-20",
+     287
     ]
    ],
-   "rev": 1797582692337,
+   "rev": 1797770380734,
    "added": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "lz-nivea-630-spf50",
@@ -5067,24 +5098,29 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0jDmVB?t=p-i2gEDH7-s9Na4Iw",
-     "price": 499,
-     "full": 499,
+     "price": 565,
+     "full": 699,
      "mall": true,
      "shop": "LazMall",
      "rating": 0,
      "count": 0,
-     "sold": 8948
+     "sold": 8948,
+     "ref": "L2456259401-8593647574"
     }
    ],
    "history": [
     [
      "2026-12-18",
      499
+    ],
+    [
+     "2026-12-20",
+     565
     ]
    ],
-   "rev": 1797582692337,
+   "rev": 1797770395482,
    "added": "2026-12-18",
-   "updated": "2026-12-18"
+   "updated": "2026-12-20"
   },
   {
    "id": "lz-nivea-sun-serum",
@@ -6885,5 +6921,5 @@
    "updated": "2026-12-18"
   }
  ],
- "exported": "2026-12-20T12:28:54.476Z"
+ "exported": "2026-12-20T12:39:55.520Z"
 }
