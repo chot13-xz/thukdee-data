@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797869441916,
+  "version": 1797869799045,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -58,6 +58,870 @@
   ]
  },
  "products": [
+  {
+   "id": "sp-42156250118",
+   "cat": "appliance",
+   "name": "กาต้มน้ำไฟฟ้า Meier 1.8 ลิตร 1500 วัตต์ ตัดไฟอัตโนมัติ",
+   "brand": "Meier",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztk-mkiz8oiue6tcce",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/55798483/42156250118?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 129,
+     "full": 300,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000,
+     "ref": "55798483.42156250118"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     129
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-26331533812",
+   "cat": "appliance",
+   "name": "เครื่องดูดฝุ่นไร้สาย HAN RIVER 22000Pa",
+   "brand": "HAN RIVER",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-7rasc-m8uenytxm6vj15",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาในหน้าร้านเป็นรุ่นเริ่มต้น เช็กรุ่นและชุดอุปกรณ์ก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/316135716/26331533812?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 489,
+     "full": 1482,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "316135716.26331533812"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     489
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-57203220121",
+   "cat": "audio",
+   "name": "ไมค์โครโฟนไร้สาย K9 Wireless Microphone",
+   "brand": "K9",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztp-mtm6787d75dy49",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาต่ำ คุณภาพเสียงเหมาะกับใช้ทั่วไป เช็กชุดที่ได้ก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1585528076/57203220121?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 69,
+     "full": 197,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "1585528076.57203220121"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     69
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-43352286585",
+   "cat": "audio",
+   "name": "ไมค์หนีบปกเสื้อ HOCO L20 ไร้สาย",
+   "brand": "HOCO",
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-7rati-ma9f9tlgka0357",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ต้องเช็กว่าใช้กับ iPhone หรือ Type-C ให้ตรงรุ่น"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/218953880/43352286585?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 245,
+     "full": 437,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "218953880.43352286585"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     245
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-29761026752",
+   "cat": "baby",
+   "name": "Preferred ขวดนมเด็ก PPSU 5 ออนซ์ คอกว้าง",
+   "brand": "Preferred",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztj-mwv4mbbmntp94f",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายเป็นแพ็กหรือขนาดต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1356615416/29761026752?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 69,
+     "full": 197,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "1356615416.29761026752"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     69
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-48761989144",
+   "cat": "baby",
+   "name": "แก้วหัดดื่มเด็ก 300 มล. หลอดซิลิโคน",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/cn-11134207-820l4-mwsbnc2soqhc8c",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านมีสีและลายให้เลือกต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1571618822/48761989144?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 88,
+     "full": 244,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "1571618822.48761989144"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     88
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-29314751677",
+   "cat": "beauty",
+   "name": "เซราวี CeraVe SA Smoothing Cleanser ผลัดเซลล์ผิว",
+   "brand": "CeraVe",
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-8259p-mrbv3nbo3r400c",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ขนาดบรรจุต่างกันตามตัวเลือก ราคานี้คือขนาดเริ่มต้น"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/121205602/29314751677?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 276,
+     "full": 291,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 30000,
+     "ref": "121205602.29314751677"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     276
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-56359657804",
+   "cat": "beauty",
+   "name": "พอนด์ส โฟมล้างหน้า",
+   "brand": "Pond's",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztn-mnmfdshijdag40",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "มีหลายสูตรและขนาด เช็กตัวเลือกในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1272732/56359657804?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 79,
+     "full": 130,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "1272732.56359657804"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     79
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-53158407337",
+   "cat": "computer",
+   "name": "แผ่นรองเมาส์ทรงยาว 80x30 ซม.",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-81zvu-mmsr6jw5j8que3",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ลายและสีต่างกันตามตัวเลือก ราคานี้คือขนาดที่เริ่มต้น"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/903481774/53158407337?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 64,
+     "full": 400,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "903481774.53158407337"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     64
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-5086794702",
+   "cat": "computer",
+   "name": "SanDisk Cruzer Blade แฟลชไดรฟ์ USB 2.0 64GB",
+   "brand": "SanDisk",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztm-mfus73shep6y0e",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "เป็น USB 2.0 ความเร็วไม่สูง เหมาะกับเก็บเอกสารทั่วไป"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/25344508/5086794702?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 310,
+     "full": 554,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "25344508.5086794702"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     310
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-47364448969",
+   "cat": "fashion",
+   "name": "BANA ถุงเท้าข้อกลาง สีดำ ฟรีไซซ์ ผ้านุ่ม",
+   "brand": "BANA",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztq-mukbvovka9s323",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาเริ่มต้นเป็นแพ็กเล็กสุด เช็กจำนวนคู่ก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/891556150/47364448969?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 48,
+     "full": 282,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "891556150.47364448969"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     48
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-57069083630",
+   "cat": "fashion",
+   "name": "เสื้อแจ็คเก็ตกันหนาวแขนยาว มีฮู้ดและซิป",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81zto-mu79xe7hxaf9c5",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ไซซ์และสีต่างกันตามตัวเลือก เทียบตารางไซซ์ก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1936191002/57069083630?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 137,
+     "full": 199,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "1936191002.57069083630"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     137
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-11910690058",
+   "cat": "food",
+   "name": "เถ้าแก่น้อย สาหร่ายย่างบิ๊กโรล",
+   "brand": "เถ้าแก่น้อย",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-7ra0n-mdvey3c7o8u9a0",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "รสและขนาดต่างกันตามตัวเลือก เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/168872164/11910690058?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 60,
+     "full": 90,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "168872164.11910690058"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     60
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-5768459234",
+   "cat": "food",
+   "name": "ทาเบรุ สาหร่ายย่างกรอบสไตล์เกาหลี",
+   "brand": "ทาเบรุ",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-7ra0n-md9sqbd6rqse2d",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "จำนวนแพ็กต่างกันตามตัวเลือก เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/311317241/5768459234?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 39,
+     "full": 80,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "311317241.5768459234"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     39
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-44231917959",
+   "cat": "home",
+   "name": "ผ้าเช็ดตัวไมโครไฟเบอร์ ผืนใหญ่",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztj-mv9s5uoon37m6d",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "สีและขนาดต่างกันตามตัวเลือก เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1811980457/44231917959?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 58,
+     "full": 161,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000,
+     "ref": "1811980457.44231917959"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     58
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-25179180468",
+   "cat": "home",
+   "name": "Deli ถังขยะแบบเหยียบ ฝาปิดสนิท",
+   "brand": "Deli",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztk-meih66jow3ya7e",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ขนาดความจุต่างกันตามตัวเลือก ราคานี้คือขนาดเริ่มต้น"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/431630907/25179180468?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 265,
+     "full": 402,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 8000,
+     "ref": "431630907.25179180468"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     265
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-51166338808",
+   "cat": "pet",
+   "name": "Ketzuzu ขนมแมวเลีย 16 กรัม 5 รส (แพ็กซอง)",
+   "brand": "Ketzuzu",
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-825ay-ms40ky0w9ix29a",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคานี้คือตัวเลือกเริ่มต้น เช็กจำนวนซองก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1815630740/51166338808?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 129,
+     "full": 258,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "1815630740.51166338808"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     129
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-26866346280",
+   "cat": "pet",
+   "name": "Toro Toro Plus ขนมแมวเลีย โทโร่ พลัส",
+   "brand": "Toro Toro",
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-7reoy-m23u4qhbx4ao75",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "จำนวนซองและรสต่างกันตามตัวเลือก เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1095732389/26866346280?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 219,
+     "full": 592,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "1095732389.26866346280"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     219
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-45657036012",
+   "cat": "phone",
+   "name": "GDT ที่วางโทรศัพท์ตั้งโต๊ะ ปรับได้ 360 องศา",
+   "brand": "GDT",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztd-mln6str1fthcd4",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "สีต่างกันตามตัวเลือก เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1744489996/45657036012?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 120,
+     "full": 207,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "1744489996.45657036012"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     120
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-42175130918",
+   "cat": "phone",
+   "name": "GOOJODOQ ขาตั้งโทรศัพท์มือถือ Phone Holder",
+   "brand": "GOOJODOQ",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztc-mw1anf95em1cc3",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "สีต่างกันตามตัวเลือก เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1505570169/42175130918?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 149,
+     "full": 240,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "1505570169.42175130918"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     149
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-48515070993",
+   "cat": "sport",
+   "name": "แก้วเชค แก้วชงโปรตีน กระบอกเชค",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztn-mr8gonn4ej2ede",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ขนาดและสีต่างกันตามตัวเลือก เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1896727154/48515070993?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 49,
+     "full": 49,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000,
+     "ref": "1896727154.48515070993"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     49
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-27941017894",
+   "cat": "sport",
+   "name": "เชือกกระโดดลวดเหล็กหุ้ม PVC พร้อมตลับลูกปืน",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/sg-11134301-824jf-meqwqnxz1a133a",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ความยาวและสีต่างกันตามตัวเลือก เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1613056655/27941017894?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 120,
+     "full": 156,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "1613056655.27941017894"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     120
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-44700085182",
+   "cat": "toys",
+   "name": "จานบินมีไฟ ของเล่นเด็ก",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztd-mt9e31gnhkawa6",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "สีและแบบต่างกันตามตัวเลือก เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1127344795/44700085182?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 58,
+     "full": 149,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "1127344795.44700085182"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     58
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-28372997717",
+   "cat": "toys",
+   "name": "ชุดของเล่นรถแปลงร่างหุ่นยนต์กู้ภัย",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztp-mt9f0pbf6yo5ea",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ชุดและจำนวนชิ้นต่างกันตามตัวเลือก เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1127344795/28372997717?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 77,
+     "full": 203,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "1127344795.28372997717"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     77
+    ]
+   ],
+   "rev": 1797869763804,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
   {
    "id": "cn-uv",
    "cat": "beauty",
@@ -7591,7 +8455,7 @@
    "cat": "home",
    "name": "น้ำยาซักผ้าแคปซูล Breeze",
    "brand": "Breeze",
-   "img": "https://filebroker-cdn.lazada.co.th/kf/Sb21f1639dc694d87bf74dbd7bdb87300H.jpg",
+   "img": "",
    "about": "",
    "pros": [],
    "cons": [],
@@ -11631,5 +12495,5 @@
    "updated": "2026-12-21"
   }
  ],
- "exported": "2026-12-21T16:10:41.916Z"
+ "exported": "2026-12-21T16:16:39.045Z"
 }
