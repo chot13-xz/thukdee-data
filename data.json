@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797893616484,
+  "version": 1797894083682,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -3016,7 +3016,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/60U0kBepm2",
-     "price": 115,
+     "price": 99,
      "full": 115,
      "mall": true,
      "shop": "ร้านบน Shopee",
@@ -3068,7 +3068,7 @@
      95
     ]
    ],
-   "rev": 1797873041699,
+   "rev": 1797894069691,
    "added": "2026-12-17",
    "updated": "2026-12-22"
   },
@@ -14521,5 +14521,5 @@
    "updated": "2026-12-22"
   }
  ],
- "exported": "2026-12-21T22:53:36.484Z"
+ "exported": "2026-12-21T23:01:23.682Z"
 }
