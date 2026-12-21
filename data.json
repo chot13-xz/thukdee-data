@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797887580580,
+  "version": 1797888126026,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -12331,8 +12331,8 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/115PVfbljV",
-     "price": 504,
-     "full": 504,
+     "price": 454,
+     "full": 454,
      "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
@@ -12343,8 +12343,8 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/AAJeQW8IsM",
-     "price": 360,
-     "full": 360,
+     "price": 340,
+     "full": 340,
      "mall": false,
      "shop": "อีกร้านบน Shopee",
      "rating": 0,
@@ -12362,7 +12362,8 @@
      "rating": 0,
      "count": 0,
      "sold": 726,
-     "ref": "1937806938.54322164554"
+     "ref": "1937806938.54322164554",
+     "goneHits": 1
     },
     {
      "plat": "Lazada",
@@ -12388,10 +12389,10 @@
     ],
     [
      "2026-12-22",
-     360
+     340
     ]
    ],
-   "rev": 1797886800734,
+   "rev": 1797888080660,
    "added": "2026-12-20",
    "updated": "2026-12-22"
   },
@@ -12411,8 +12412,8 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/2BHMtKxXTd",
-     "price": 449,
-     "full": 449,
+     "price": 439,
+     "full": 439,
      "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
@@ -12437,11 +12438,15 @@
     [
      "2026-12-20",
      449
+    ],
+    [
+     "2026-12-22",
+     439
     ]
    ],
-   "rev": 1797883705975,
+   "rev": 1797888083485,
    "added": "2026-12-20",
-   "updated": "2026-12-20"
+   "updated": "2026-12-22"
   },
   {
    "id": "cn-vitc",
@@ -13059,7 +13064,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/5LEOfCGA4h",
-     "price": 529,
+     "price": 484,
      "full": 529,
      "mall": false,
      "shop": "อีกร้านบน Shopee",
@@ -13073,11 +13078,15 @@
     [
      "2026-12-20",
      269
+    ],
+    [
+     "2026-12-22",
+     269
     ]
    ],
-   "rev": 1797884897051,
+   "rev": 1797888067680,
    "added": "2026-12-20",
-   "updated": "2026-12-20"
+   "updated": "2026-12-22"
   },
   {
    "id": "mz-cleanser100",
@@ -13095,7 +13104,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/7VItFBOkug",
-     "price": 129,
+     "price": 113,
      "full": 129,
      "mall": false,
      "shop": "ร้านบน Shopee",
@@ -13109,11 +13118,15 @@
     [
      "2026-12-20",
      129
+    ],
+    [
+     "2026-12-22",
+     113
     ]
    ],
-   "rev": 1797884901766,
+   "rev": 1797888067683,
    "added": "2026-12-20",
-   "updated": "2026-12-20"
+   "updated": "2026-12-22"
   },
   {
    "id": "gj-pb5000",
@@ -13187,7 +13200,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/80F9qrH48T",
-     "price": 309,
+     "price": 299,
      "full": 309,
      "mall": false,
      "shop": "ร้านบน Shopee",
@@ -13223,7 +13236,7 @@
      270
     ]
    ],
-   "rev": 1797887384707,
+   "rev": 1797888067684,
    "added": "2026-12-20",
    "updated": "2026-12-22"
   },
@@ -14404,5 +14417,5 @@
    "updated": "2026-12-22"
   }
  ],
- "exported": "2026-12-21T21:13:00.580Z"
+ "exported": "2026-12-21T21:22:06.026Z"
 }
