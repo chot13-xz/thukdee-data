@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797870005038,
+  "version": 1797870552826,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -58,6 +58,798 @@
   ]
  },
  "products": [
+  {
+   "id": "sp-41129264587",
+   "cat": "fashion",
+   "name": "กางเกงในชาย boxer เซ็ต 4 ตัว ใส่สบาย",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-8261a-mluinj8djdhg7c",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/259987531/41129264587?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 139,
+     "full": 139,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "259987531.41129264587"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     139
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-27074549298",
+   "cat": "fashion",
+   "name": "กางเกงในชาย boxer พิมพ์ลาย ผ้านุ่ม ราคาประหยัด",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-7rbl8-m5e4bow43we87e",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1408206903/27074549298?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 21,
+     "full": 60,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "1408206903.27074549298"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     21
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-47559318588",
+   "cat": "fashion",
+   "name": "กางเกงยีนส์ชาย ทรงบาจี้ Baggy S-5XL",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztj-mncnrdchv11d49",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1633602727/47559318588?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 239,
+     "full": 498,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "1633602727.47559318588"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     239
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-28238270214",
+   "cat": "fashion",
+   "name": "รองเท้าผ้าใบหนังกลับผู้หญิง JSNB",
+   "brand": "JSNB",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztd-muagby01kd1c89",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1574305223/28238270214?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 159,
+     "full": 497,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "1574305223.28238270214"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     159
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-47821165222",
+   "cat": "fashion",
+   "name": "ถุงเท้ากันลื่นกีฬา เซ็ต 6 คู่",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztl-mvmsloxhd9tycb",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1936636392/47821165222?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 86,
+     "full": 159,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000,
+     "ref": "1936636392.47821165222"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     86
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-27571101953",
+   "cat": "fashion",
+   "name": "รองเท้าแตะแบบสวม XWbrand แฟชั่น",
+   "brand": "XWbrand",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-7rasf-m3yo34oxgpvofd",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1416125943/27571101953?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 102,
+     "full": 232,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 8000,
+     "ref": "1416125943.27571101953"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     102
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-28971235160",
+   "cat": "home",
+   "name": "สเปรย์ปรับอากาศอัตโนมัติ Sunshine ดับกลิ่นห้อง",
+   "brand": "Sunshine",
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-81zw9-milf5vptq2h4ca",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/993276908/28971235160?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 31,
+     "full": 35,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "993276908.28971235160"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     31
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-55618566415",
+   "cat": "home",
+   "name": "เจลดูดซับกลิ่นอับ ดับกลิ่นห้อง ตู้ รองเท้า",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-82598-mtp7mj6ay0aq14",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1623185392/55618566415?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 55,
+     "full": 69,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "1623185392.55618566415"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     55
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-28524741108",
+   "cat": "home",
+   "name": "สเปรย์ดับกลิ่นอับ ปรับอากาศ 6 กลิ่น",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-7rasc-m5jntkcx7646bc",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/537738938/28524741108?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 24,
+     "full": 24,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "537738938.28524741108"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     24
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-55409229670",
+   "cat": "home",
+   "name": "ชุดแปรงทำความสะอาดรถยนต์ HOME",
+   "brand": "HOME",
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-820m9-mnc7cy13ej9c15",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1791263871/55409229670?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 17,
+     "full": 121,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "1791263871.55409229670"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     17
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-29711082684",
+   "cat": "beauty",
+   "name": "แปรงสีฟันสามด้าน 360 องศา ผู้ใหญ่",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-7r992-m03efdywn84861",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1327050381/29711082684?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 29,
+     "full": 58,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "1327050381.29711082684"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     29
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-49261487995",
+   "cat": "phone",
+   "name": "Acer สายชาร์จ Type-C to C 60W ชาร์จเร็ว",
+   "brand": "Acer",
+   "img": "https://down-th.img.susercontent.com/file/cn-11134207-820l4-mpa8onzmfx8g58",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1718929847/49261487995?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 135,
+     "full": 250,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 8000,
+     "ref": "1718929847.49261487995"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     135
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-46356561500",
+   "cat": "phone",
+   "name": "Acer สายชาร์จ 20W USB-A to Type-C",
+   "brand": "Acer",
+   "img": "https://down-th.img.susercontent.com/file/cn-11134207-820l4-mp7nisg6kq9sbb",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1718929847/46356561500?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 105,
+     "full": 138,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "1718929847.46356561500"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     105
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-28587301834",
+   "cat": "food",
+   "name": "เค้กไข่ไต้หวัน 120g นุ่มอร่อย",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/th-11134253-81ztd-mwwzxfvgyyoub2",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/266129351/28587301834?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 38,
+     "full": 38,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000,
+     "ref": "266129351.28587301834"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     38
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-55256530590",
+   "cat": "food",
+   "name": "เยลลี่ Lechao คละแบบ ไข่ดาว ปลาฉลาม",
+   "brand": "Lechao",
+   "img": "https://down-th.img.susercontent.com/file/th-11134253-81ztg-mwx00te2tfytbe",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/266129351/55256530590?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 193,
+     "full": 199,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "266129351.55256530590"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     193
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-44654920797",
+   "cat": "baby",
+   "name": "แผ่นรองฉี่เด็ก ผ้ารองฉี่ หนา 5 ชั้น",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztg-mmckw8r73xmpef",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1712864063/44654920797?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 90,
+     "full": 170,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "1712864063.44654920797"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     90
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-54905018514",
+   "cat": "baby",
+   "name": "หมวกกันกระแทกเด็ก หมวกกันน็อคเด็ก",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztf-mjqxjvi3fchwaf",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1712864063/54905018514?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 72,
+     "full": 111,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "1712864063.54905018514"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     72
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-44665085854",
+   "cat": "pet",
+   "name": "PETBABAY ของเล่นแมวอัตโนมัติ ไม้ล่อแมว",
+   "brand": "PETBABAY",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztp-mr8m52ysy3283a",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/639932464/44665085854?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 15,
+     "full": 188,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "639932464.44665085854"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     15
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-24085611711",
+   "cat": "pet",
+   "name": "หญ้าแมวฟรีซดราย ขนมแมว 640 กรัม",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-7r990-lztykqjgh28129",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/639932464/24085611711?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 239,
+     "full": 498,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "639932464.24085611711"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     239
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-40518793451",
+   "cat": "toys",
+   "name": "ของเล่นกระบองเพชรเต้นรำ ชาร์จ USB",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-825al-mubyktjivvnq25",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1622111750/40518793451?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 119,
+     "full": 209,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "1622111750.40518793451"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     119
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-41168513774",
+   "cat": "toys",
+   "name": "กลองไม้เด็ก เครื่องดนตรีเด็ก",
+   "brand": "",
+   "img": "https://down-th.img.susercontent.com/file/th-11134207-81ztl-mua3thwv2f4573",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1622111750/41168513774?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 129,
+     "full": 226,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000,
+     "ref": "1622111750.41168513774"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     129
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
+  {
+   "id": "sp-49759261283",
+   "cat": "computer",
+   "name": "ที่ใส่บัตรพนักงาน PVC ใสสองด้าน",
+   "brand": "HOME",
+   "img": "https://down-th.img.susercontent.com/file/sg-11134201-820o2-mnc855pg7klca0",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายสีหรือรุ่นต่างกัน เช็กในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://shopee.co.th/universal-link/product/1791263871/49759261283?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
+     "price": 4,
+     "full": 10,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "1791263871.49759261283"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-21",
+     4
+    ]
+   ],
+   "rev": 1797870530205,
+   "added": "2026-12-21",
+   "updated": "2026-12-21"
+  },
   {
    "id": "sp-42156250118",
    "cat": "appliance",
@@ -12495,5 +13287,5 @@
    "updated": "2026-12-21"
   }
  ],
- "exported": "2026-12-21T16:20:05.038Z"
+ "exported": "2026-12-21T16:29:12.827Z"
 }
