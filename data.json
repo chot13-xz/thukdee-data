@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797925227282,
+  "version": 1797927449652,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -1946,7 +1946,6 @@
      "count": 0,
      "sold": 2000,
      "ref": "1937806938.54922181184",
-     "goneHits": 2,
      "gone": true
     },
     {
@@ -8384,7 +8383,6 @@
      "count": 0,
      "sold": 8000,
      "ref": "1770934058.58058331284",
-     "goneHits": 2,
      "gone": true
     },
     {
@@ -9534,7 +9532,6 @@
      "count": 0,
      "sold": 4000,
      "ref": "1937806938.57472205993",
-     "goneHits": 2,
      "gone": true
     },
     {
@@ -10081,7 +10078,7 @@
    "cat": "home",
    "name": "น้ำยาซักผ้าแคปซูล Breeze",
    "brand": "Breeze",
-   "img": "https://filebroker-cdn.lazada.co.th/kf/Sb21f1639dc694d87bf74dbd7bdb87300H.jpg",
+   "img": "",
    "about": "",
    "pros": [],
    "cons": [],
@@ -12462,7 +12459,6 @@
      "count": 0,
      "sold": 726,
      "ref": "1937806938.54322164554",
-     "goneHits": 2,
      "gone": true
     },
     {
@@ -12532,7 +12528,6 @@
      "count": 0,
      "sold": 4000,
      "ref": "1937806938.57672200723",
-     "goneHits": 2,
      "gone": true
     }
    ],
@@ -12666,7 +12661,6 @@
      "count": 0,
      "sold": 166,
      "ref": "1937806934.48971104994",
-     "goneHits": 2,
      "gone": true
     },
     {
@@ -12680,7 +12674,6 @@
      "count": 0,
      "sold": 72,
      "ref": "1937806938.52971638255",
-     "goneHits": 2,
      "gone": true
     }
    ],
@@ -14529,7 +14522,2731 @@
    "rev": 1797925220927,
    "added": "2026-12-20",
    "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-yerpall-serum",
+   "cat": "beauty",
+   "name": "เซรั่มสตรอว์เบอร์รี Yerpall Strawberry Serum 15 มล.",
+   "brand": "Yerpall",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztl-mtj7foee8e82a5.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/60U8MH4LEV",
+     "price": 386,
+     "full": 386,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 778,
+     "ref": "?.19982385714"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0O7AN1?t=p-i2jDMut-sRRa9Is",
+     "price": 250,
+     "full": 350,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 11494,
+     "ref": "L2500387143-25143163110"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OianM?t=p-i2Y5Y6q-sSk1OPP",
+     "price": 299,
+     "full": 390,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 8834,
+     "ref": "L2335983848-26331762911"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     250
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-hh-water-2",
+   "cat": "beauty",
+   "name": "กันแดด Her Hyness Hya+ Water Sunscreen SPF50+ 50 มล. แพ็กคู่",
+   "brand": "Her Hyness",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztn-mno4b86dxdkw75.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5frHxfVnqV",
+     "price": 2300,
+     "full": 2300,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.25268965190"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiZ4S?t=p-i4GblHP-sLsWn5p",
+     "price": 2340,
+     "full": 3380,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 47012,
+     "ref": "L3909952587-20044526829"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     2300
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-hh-tint",
+   "cat": "beauty",
+   "name": "กันแดดทินท์ Her Hyness Marshmallow Glowing Tinted SPF50+ 40 กรัม",
+   "brand": "Her Hyness",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztd-mvhuz1e04irm65.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8fUtXBYGhM",
+     "price": 490,
+     "full": 490,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "?.45805062784"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiZ4l?t=p-iHXwygm-s2ED0gJr",
+     "price": 490,
+     "full": 950,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 680,
+     "ref": "L16075933548-126618585863"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     490
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-jose-1",
+   "cat": "beauty",
+   "name": "บอดี้ออยล์ JOSE Premium Body Oil 150 มล. (เลือกกลิ่น)",
+   "brand": "JOSE",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztg-mstk6s6swrnqa6.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสี กลิ่น หรือรุ่นที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/907jvnxflj",
+     "price": 199,
+     "full": 199,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 100000,
+     "ref": "?.29434056601"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oi0TT?t=p-i6EHkz9-sSOT2G9",
+     "price": 192,
+     "full": 250,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 8651,
+     "ref": "L5707897887-26013271561"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OibW4?t=p-i6QJgCQ-sRQWaRD",
+     "price": 199,
+     "full": 390,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 6540,
+     "ref": "L5885672178-25127537767"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     192
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-jose-2",
+   "cat": "beauty",
+   "name": "บอดี้ออยล์ JOSE Premium Body Oil 150 มล. 1 แถม 1",
+   "brand": "JOSE",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81zte-mrfnil5odxqa86.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/70MfY8DKVe",
+     "price": 349,
+     "full": 349,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 100000,
+     "ref": "?.53503817726"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OibWP?t=p-i6YyXXB-sSKR9zU",
+     "price": 337,
+     "full": 500,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 4877,
+     "ref": "L6013621005-25953719280"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     337
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-jose-3",
+   "cat": "beauty",
+   "name": "บอดี้ออยล์ JOSE Premium Body Oil 150 มล. 2 แถม 1 (ได้ 3 ขวด)",
+   "brand": "JOSE",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztd-mt2nz2h6ss8x39.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3B9wz5euqY",
+     "price": 479,
+     "full": 479,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 90000,
+     "ref": "?.27684058179"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OibFn?t=p-i6ENigc-s2ECiO1x",
+     "price": 443,
+     "full": 500,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 5731,
+     "ref": "L5709319018-126614225657"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     443
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-venita-sun",
+   "cat": "beauty",
+   "name": "กันแดดสำหรับผิวเป็นสิว Venita Anti-Acne Care SPF50",
+   "brand": "Venita",
+   "img": "https://down-tx-th.img.susercontent.com/sg-11134201-22100-fd8sgw05uajv40.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/115SP7EFZf",
+     "price": 145,
+     "full": 145,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 30000,
+     "ref": "?.7715797249"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiYwc?t=p-i35PVxk-sLdCCaU",
+     "price": 139,
+     "full": 390,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 8652,
+     "ref": "L2828361244-19817974902"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiYwU?t=p-imq8je-s7hte3C",
+     "price": 135,
+     "full": 490,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 5277,
+     "ref": "L721690766-7061574270"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     135
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-vaseline-gluta",
+   "cat": "beauty",
+   "name": "โลชั่นวาสลีน กลูต้า-ไฮยา Dewy Radiance 300 มล.",
+   "brand": "Vaseline",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztg-mr8odzb8stfqeb.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6VQOxEXK0x",
+     "price": 129,
+     "full": 129,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 0,
+     "ref": "?.50415061810"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oi1Gs?t=p-i2O3AnZ-s80SSsw",
+     "price": 129,
+     "full": 259,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 4820,
+     "ref": "L2187654225-7335846878"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     129
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-skintific-5x",
+   "cat": "beauty",
+   "name": "มอยส์เจอไรเซอร์ SKINTIFIC 5X Ceramide 30 กรัม",
+   "brand": "SKINTIFIC",
+   "img": "https://down-tx-th.img.susercontent.com/cn-11134207-820l4-mv33f0po4geh0d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9fNQj47Wgi",
+     "price": 304,
+     "full": 304,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 676,
+     "ref": "?.40236628931"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oicf4?t=p-i5RDY03-sMvYpHz",
+     "price": 299,
+     "full": 679,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1224,
+     "ref": "L4982854195-21005473767"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     299
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-medi-pad",
+   "cat": "beauty",
+   "name": "โทนเนอร์แพด medicube Zero Pore Pad 2.0 (70 แผ่น)",
+   "brand": "medicube",
+   "img": "https://down-tx-th.img.susercontent.com/sg-11134207-7ra3q-m52o8xqfcfp08f.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1W1j04Nues",
+     "price": 774,
+     "full": 774,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 40,
+     "ref": "?.22184844373"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiXfV?t=p-i6XbMXO-sS9ZjvU",
+     "price": 655,
+     "full": 2988,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 258,
+     "ref": "L5993320854-25793224344"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oi2cz?t=p-iHe8ACa-s2ErAGBO",
+     "price": 713,
+     "full": 1085,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 250,
+     "ref": "L16167257428-127211922114"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     655
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-medi-capsule",
+   "cat": "beauty",
+   "name": "ครีม medicube PDRN Pink Collagen Capsule Cream 55 กรัม",
+   "brand": "medicube",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztm-mwz5j6yq11k08c.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7Ag5kUpliE",
+     "price": 745,
+     "full": 745,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.46309234657"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oid0c?t=p-iHi1gyX-s2F6l8ed",
+     "price": 1000,
+     "full": 1490,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 112,
+     "ref": "L16224820457-127442356351"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     745
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-anua-toner",
+   "cat": "beauty",
+   "name": "โทนเนอร์ Anua Heartleaf 77 Soothing Toner 250 มล.",
+   "brand": "Anua",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztp-mwrd70qwn4si4e.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9V40WnSBNN",
+     "price": 585,
+     "full": 585,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 40000,
+     "ref": "?.6242607130"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oidsp?t=p-i25KdfI-s6a0CnA",
+     "price": 519,
+     "full": 850,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 8243,
+     "ref": "L1911066380-6028794264"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oidsw?t=p-i3R8vYG-sRKXoBV",
+     "price": 675,
+     "full": 850,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 11786,
+     "ref": "L3149487424-25039170921"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     519
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-cosrx-snail",
+   "cat": "beauty",
+   "name": "เอสเซนส์ COSRX Advanced Snail 96 Mucin 100 มล.",
+   "brand": "COSRX",
+   "img": "https://down-tx-th.img.susercontent.com/sg-11134207-7repg-m8wrnq4siwh361.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/907jvtHVvn",
+     "price": 425,
+     "full": 425,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 60000,
+     "ref": "?.2078980984"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8AYcwMgp3p",
+     "price": 390,
+     "full": 390,
+     "mall": true,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "?.14584390972"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiWKC?t=p-i3HDbRy-sC1fik6",
+     "price": 379,
+     "full": 620,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2369,
+     "ref": "L3002838434-11018313762"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oi3Qy?t=p-i5JjpO7-sMHJ2ct",
+     "price": 499,
+     "full": 620,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 161,
+     "ref": "L4872336843-20410658347"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     379
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-boj-sun",
+   "cat": "beauty",
+   "name": "กันแดดข้าว Beauty of Joseon Relief Sun 50 มล.",
+   "brand": "Beauty of Joseon",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7r992-luejc9r6fyypdd.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6VQOxJYSrZ",
+     "price": 950,
+     "full": 950,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 170,
+     "ref": "?.25972425288"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oieis?t=p-i5YL4tw-sNQmJHk",
+     "price": 950,
+     "full": 950,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1059,
+     "ref": "L5088083316-21466753752"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     950
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-althea-345",
+   "cat": "beauty",
+   "name": "ครีม Dr.Althea 345 Relief Cream 50 มล.",
+   "brand": "Dr.Althea",
+   "img": "https://down-tx-th.img.susercontent.com/sg-11134207-8259b-mx0jvcfk4p3rbc.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5frHxnNxu1",
+     "price": 771,
+     "full": 771,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 80000,
+     "ref": "?.19289360544"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7pvmXmdVE5",
+     "price": 695,
+     "full": 695,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 201,
+     "ref": "?.54021340087"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiVSC?t=p-i6Da4uk-sQWfOEt",
+     "price": 759,
+     "full": 885,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1128,
+     "ref": "L5697488062-24302161011"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiVns?t=p-i6EYz7B-sQaP4Rc",
+     "price": 799,
+     "full": 885,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2233,
+     "ref": "L5712003777-24357377016"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     695
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-torriden-serum",
+   "cat": "beauty",
+   "name": "เซรั่ม Torriden Dive-In ไฮยา 50 มล.",
+   "brand": "Torriden",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81zth-mwsie5sknf2pc5.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4qIAyHaq5I",
+     "price": 425,
+     "full": 425,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 70000,
+     "ref": "?.27768142870"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oi4n1?t=p-i5nshKc-sOhEHWV",
+     "price": 459,
+     "full": 650,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 9309,
+     "ref": "L5317740906-22625974371"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     425
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-skin1004-tone",
+   "cat": "beauty",
+   "name": "แอมพูล SKIN1004 Centella Tone Brightening 100 มล.",
+   "brand": "SKIN1004",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81zth-mx0vqzkgpxy0b4.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5frHxpIpHW",
+     "price": 619,
+     "full": 619,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.14970843059"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oif6S?t=p-i5RqFIS-sMzBXPf",
+     "price": 712,
+     "full": 990,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 4553,
+     "ref": "L4992077092-21059028851"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     619
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-bioderma-2",
+   "cat": "beauty",
+   "name": "คลีนซิ่ง Bioderma Sensibio H2O 500 มล. แพ็กคู่",
+   "brand": "Bioderma",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztg-muswwporv0nd22.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8VBTL2vKY6",
+     "price": 1590,
+     "full": 1590,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 978,
+     "ref": "?.16915155393"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiUUZ?t=p-iNKJrL-sjSdZB",
+     "price": 1490,
+     "full": 2100,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 79515,
+     "ref": "L344698631-671760401"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiU55?t=p-in08Nv-sLGGlxG",
+     "price": 1490,
+     "full": 2100,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 31520,
+     "ref": "L724072699-19479208438"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     1490
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-eucerin-cc",
+   "cat": "beauty",
+   "name": "กันแดด Eucerin Sun Dry Touch CC Oil Control SPF50+ 50 มล.",
+   "brand": "Eucerin",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7ras8-m8x5dr4wbrihaa.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/60U8MSrFEI",
+     "price": 1500,
+     "full": 1500,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 12,
+     "ref": "?.28234591476"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oi5jB?t=p-iBQsyp-sEB5jV",
+     "price": 1425,
+     "full": 1500,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2989,
+     "ref": "L168947571-209512353"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     1425
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-bnb-peach",
+   "cat": "beauty",
+   "name": "ลิปทินท์ barenbliss Peach Makes Perfect (เลือกสี)",
+   "brand": "barenbliss",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7r98w-lwgodxja8re87e.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสี กลิ่น หรือรุ่นที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7KzVwvXbSY",
+     "price": 175,
+     "full": 175,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 100000,
+     "ref": "?.13089494091"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2gDgOMBMqF",
+     "price": 199,
+     "full": 199,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 553,
+     "ref": "?.27664870021"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oig8r?t=p-i43hgac-sLtPqyv",
+     "price": 199,
+     "full": 249,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 8185,
+     "ref": "L3719272158-20057649817"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OigjH?t=p-i55VqDK-sMRzSjy",
+     "price": 202,
+     "full": 249,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 203,
+     "ref": "L4662134722-20568531866"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     175
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-bnb-steel",
+   "cat": "beauty",
+   "name": "ลิปทินท์หัวเหล็ก barenbliss Steel Peach (เลือกสี)",
+   "brand": "barenbliss",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7rasg-mai547i5441g41.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสี กลิ่น หรือรุ่นที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1qeZOpbhu9",
+     "price": 175,
+     "full": 175,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 30000,
+     "ref": "?.28486197172"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiTZ9?t=p-i6FRFcV-sQeXFRh",
+     "price": 195,
+     "full": 249,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 518,
+     "ref": "L5724936935-24418431273"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     175
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-bnb-lily",
+   "cat": "beauty",
+   "name": "ลิปทินท์ barenbliss Lily Glow Tint รุ่นมีชาร์ม",
+   "brand": "barenbliss",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztd-mp9aavzjo5ce10.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/60U8MUe3x8",
+     "price": 199,
+     "full": 199,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "?.47111940003"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiTUD?t=p-iHfJgd5-s2ExkcnR",
+     "price": 179,
+     "full": 229,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 149,
+     "ref": "L16184780023-127309246865"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     179
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-ingu-crystal",
+   "cat": "beauty",
+   "name": "เซรั่ม INGU Brightening Crystal Serum",
+   "brand": "INGU",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztd-mu8lol4w01l4d5.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3B9wzIEYlK",
+     "price": 839,
+     "full": 839,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 100000,
+     "ref": "?.28217530402"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oi640?t=p-i5xNhDc-s2FVwAPR",
+     "price": 839,
+     "full": 839,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 10816,
+     "ref": "L5458115664-127814393105"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     839
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-plantnery-toner",
+   "cat": "beauty",
+   "name": "โทนเนอร์ทีทรี Plantnery Tea Tree 250 มล.",
+   "brand": "Plantnery",
+   "img": "https://down-tx-th.img.susercontent.com/sg-11134201-7rfgi-m33bnrnutgjfe2.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1LiInvlwB3",
+     "price": 169,
+     "full": 169,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 55,
+     "ref": "?.19790306714"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oi6CT?t=p-i18i4r5-sR0KLaS",
+     "price": 169,
+     "full": 290,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 77966,
+     "ref": "L1044848619-24740436008"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     169
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-hongthai-jar",
+   "cat": "beauty",
+   "name": "ยาดมสมุนไพร หงส์ไทย กระปุกเขียว",
+   "brand": "หงส์ไทย",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7quky-lh8ix10g9b781c.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2qX6ah6UIn",
+     "price": 30,
+     "full": 30,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 8000,
+     "ref": "?.19712271949"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oihnv?t=p-i5GsEKV-sLy7vCv",
+     "price": 30,
+     "full": 30,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2138,
+     "ref": "L4830010335-20127257837"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     30
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-poysian-6",
+   "cat": "beauty",
+   "name": "ยาดมโป๊ยเซียน แพ็ก 6 หลอด",
+   "brand": "โป๊ยเซียน",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7r991-lyvjwxvx0gq1ee.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/Lplc6c8oc",
+     "price": 149,
+     "full": 149,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.29007737878"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiSoG?t=p-i5UXX3a-sNDmtpH",
+     "price": 131,
+     "full": 190,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 969,
+     "ref": "L5031946138-21274801847"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oi7i9?t=p-i5p0A7F-sOkKzeq",
+     "price": 144,
+     "full": 144,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 137,
+     "ref": "L5334296185-22671903000"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     131
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-lis-cool",
+   "cat": "beauty",
+   "name": "น้ำยาบ้วนปาก Listerine Cool Mint 750 มล. แพ็กคู่",
+   "brand": "Listerine",
+   "img": "https://down-tx-th.img.susercontent.com/sg-11134201-825b4-mx0r30q5925917.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AUwXinOwTC",
+     "price": 267,
+     "full": 267,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 100000,
+     "ref": "?.2201786849"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiiX5?t=p-iWogxP-sx5HuJ",
+     "price": 199,
+     "full": 249,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 6996,
+     "ref": "L484924283-873064303"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiiXk?t=p-i67LPTG-sQ1yTVc",
+     "price": 200,
+     "full": 229,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 675,
+     "ref": "L5605334146-23848643084"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     199
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-lis-zero",
+   "cat": "beauty",
+   "name": "น้ำยาบ้วนปาก Listerine Cool Mint Zero 750 มล. แพ็กคู่",
+   "brand": "Listerine",
+   "img": "https://down-tx-th.img.susercontent.com/sg-11134201-825ag-mx0r2gq8rtvm5e.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/A00H7safzx",
+     "price": 249,
+     "full": 249,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 70000,
+     "ref": "?.2201786950"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiR2t?t=p-iQ2CiP-soZNuF",
+     "price": 199,
+     "full": 249,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 5770,
+     "ref": "L384710273-747250179"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiR2z?t=p-i3acHZk-sDJniY4",
+     "price": 249,
+     "full": 262,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1261,
+     "ref": "L3289470620-12202326520"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     199
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-lis-total",
+   "cat": "beauty",
+   "name": "น้ำยาบ้วนปาก Listerine Total Care 750 มล. แพ็กคู่",
+   "brand": "Listerine",
+   "img": "https://down-tx-th.img.susercontent.com/sg-11134201-825az-mx0r33p8l3bp2f.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AUwXingkO6",
+     "price": 310,
+     "full": 310,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 60000,
+     "ref": "?.2201786708"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiRiK?t=p-i1kU91D-s4m3eb7",
+     "price": 289,
+     "full": 289,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2793,
+     "ref": "L1603028799-4374666501"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     289
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-lis-bright",
+   "cat": "beauty",
+   "name": "น้ำยาบ้วนปาก Listerine Healthy Bright 750 มล. แพ็กคู่",
+   "brand": "Listerine",
+   "img": "https://down-tx-th.img.susercontent.com/sg-11134201-825b9-mx0r34gei87rbc.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/60U8MX7EC5",
+     "price": 289,
+     "full": 289,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 30000,
+     "ref": "?.2201786644"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oi8XT?t=p-i1kUVFb-s4m3TDR",
+     "price": 289,
+     "full": 289,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1268,
+     "ref": "L1603114259-4374622749"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     289
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-downy-24",
+   "cat": "home",
+   "name": "น้ำยาปรับผ้านุ่ม Downy 20 มล. แพ็ก 24 ซอง",
+   "brand": "Downy",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-23020-6bgyp320d5mv88.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4qIAyOhIBW",
+     "price": 92,
+     "full": 92,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 40000,
+     "ref": "?.21140102889"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oij0G?t=p-i2Ouazw-s83zA53",
+     "price": 92,
+     "full": 92,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 6412,
+     "ref": "L2200386320-7387968425"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     92
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-fineline-1250",
+   "cat": "home",
+   "name": "น้ำยาซักผ้า Fineline สูตรเข้มข้น 1250 มล.",
+   "brand": "Fineline",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7ra0k-mciziisnjn8m8a.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1W1j0HJUDr",
+     "price": 115,
+     "full": 115,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000,
+     "ref": "?.25236335670"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiQY7?t=p-i5WBitX-sR3C5Qt",
+     "price": 125,
+     "full": 199,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1934,
+     "ref": "L5056301099-24782796295"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     115
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-dnee-gallon",
+   "cat": "baby",
+   "name": "น้ำยาซักผ้าเด็ก D-nee แกลลอน 2800 มล.",
+   "brand": "D-nee",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7r98x-lqpnrqk8ozruc1.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/50bbAiVjfR",
+     "price": 340,
+     "full": 340,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.25409151964"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oi91A?t=p-i2RDmFN-s89jsgg",
+     "price": 329,
+     "full": 399,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 4493,
+     "ref": "L2234510465-7472984662"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     329
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-amino-6",
+   "cat": "food",
+   "name": "เจลพลังงาน aminoVITAL Red Shot 45 กรัม แพ็ก 6",
+   "brand": "aminoVITAL",
+   "img": "https://down-tx-th.img.susercontent.com/sg-11134201-825as-mwzz9gecsgt37b.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/907jw4hnej",
+     "price": 360,
+     "full": 360,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.26161237506"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OikYP?t=p-ikyx8j-sOUwz4g",
+     "price": 360,
+     "full": 360,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2956,
+     "ref": "L694238473-22444535846"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     360
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-kohkae-225",
+   "cat": "food",
+   "name": "ถั่วโก๋แก่ รสกะทิ กระป๋อง 225 กรัม",
+   "brand": "โก๋แก่",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7rasj-m4il0hj27sqb87.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6L6ylBIYY8",
+     "price": 65,
+     "full": 65,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.902741052"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiPYw?t=p-iHqZkT-sRbocb",
+     "price": 65,
+     "full": 65,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 6533,
+     "ref": "L263728189-407973801"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     65
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-sam-carb5",
+   "cat": "food",
+   "name": "มาม่าเกาหลี Samyang Buldak Carbonara แพ็ก 5 ซอง",
+   "brand": "Samyang",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-81zti-msviipflxxc1b7.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/20xzbDzaaP",
+     "price": 189,
+     "full": 189,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 30000,
+     "ref": "?.46056737412"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiPyK?t=p-iHY2Zl1-s2EEBfRJ",
+     "price": 198,
+     "full": 260,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 3222,
+     "ref": "L16077267679-126635980425"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiPyF?t=p-ipLRdT-s1af5i2",
+     "price": 219,
+     "full": 250,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 3433,
+     "ref": "L758704259-1457874326"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     189
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-sam-cream5",
+   "cat": "food",
+   "name": "มาม่าเกาหลี Samyang Buldak Cream Carbonara แพ็ก 5 ซอง",
+   "brand": "Samyang",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-81ztj-mqcbm4whfj7v52.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2VuGC964XS",
+     "price": 189,
+     "full": 189,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.44963540733"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiPyA?t=p-iHi1vAg-s2F6xnh9",
+     "price": 198,
+     "full": 260,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 445,
+     "ref": "L16224875026-127445374047"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OilyB?t=p-i2ju93o-s9iEzeP",
+     "price": 219,
+     "full": 250,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1711,
+     "ref": "L2510581984-8898927853"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     189
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-sam-topokki",
+   "cat": "food",
+   "name": "ต๊อกบกกี Samyang Buldak Carbonara แบบถ้วย",
+   "brand": "Samyang",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-81ztm-mskumf9qdb7md3.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7VIw9Kv9M9",
+     "price": 115,
+     "full": 115,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000,
+     "ref": "?.6647654141"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OilBd?t=p-i1dTtw1-s4Jlcpn",
+     "price": 105,
+     "full": 115,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 4291,
+     "ref": "L1499536465-3956632411"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     105
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-sam-sauce",
+   "cat": "food",
+   "name": "ซอส Samyang Buldak Carbonara",
+   "brand": "Samyang",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-7rase-ma9e90ehtou7ce.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3LTNBgK18v",
+     "price": 118,
+     "full": 118,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.6186618423"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiO9i?t=p-i2XSuoF-s8aG7Q4",
+     "price": 135,
+     "full": 148,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2876,
+     "ref": "L2326776315-7864852524"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     118
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-kawami-100",
+   "cat": "food",
+   "name": "ผงมัทฉะ KAWAMI 100% ขนาด 100 กรัม",
+   "brand": "KAWAMI",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-7r990-lrzj9qh8a4e575.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2BHPnXudEG",
+     "price": 269,
+     "full": 269,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 40000,
+     "ref": "?.16607957782"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OimIi?t=p-ivfGaz-s1sqGoR",
+     "price": 273,
+     "full": 282,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 27607,
+     "ref": "L852086397-1726512663"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OimFC?t=p-i4hzaPg-sIkMfBd",
+     "price": 282,
+     "full": 282,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 5446,
+     "ref": "L4314591760-17175503973"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     269
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-kawami-uji",
+   "cat": "food",
+   "name": "ผงมัทฉะ KAWAMI Uji 100% ขนาด 100 กรัม",
+   "brand": "KAWAMI",
+   "img": "https://down-ws-th.img.susercontent.com/22c5fe3093cb732133c6f2399b09a98e.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/gSc0n98q1",
+     "price": 269,
+     "full": 269,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 30000,
+     "ref": "?.13378183799"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OimAH?t=p-i2X3oA5-s8Ybbh8",
+     "price": 282,
+     "full": 282,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 6959,
+     "ref": "L2320792561-7840421118"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiNuJ?t=p-i4hznvZ-sIkNeXK",
+     "price": 282,
+     "full": 282,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 4968,
+     "ref": "L4314643709-17175739802"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     269
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-ovaltine-24",
+   "cat": "food",
+   "name": "โอวัลติน 3in1 ซองเล็ก 18 กรัม 24 ซอง",
+   "brand": "Ovaltine",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7rasl-m51grvhlecnx26.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/LplcBUgt4",
+     "price": 184,
+     "full": 184,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 56,
+     "ref": "?.25635713146"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oinvj?t=p-i345lcr-sBApu0Q",
+     "price": 130,
+     "full": 130,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 4927,
+     "ref": "L2808878557-10237594530"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     130
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-gaabor-2l",
+   "cat": "appliance",
+   "name": "หม้อทอดไร้น้ำมัน Gaabor 2 ลิตร AF20M-YE01A",
+   "brand": "Gaabor",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-81zth-mo0t7lx74t8h3e.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสี กลิ่น หรือรุ่นที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3g6DaJiXKU",
+     "price": 629,
+     "full": 629,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 30000,
+     "ref": "?.23844178221"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiMwq?t=p-i570q9L-sL3UyWY",
+     "price": 748,
+     "full": 1690,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 6221,
+     "ref": "L4684298979-19290500978"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     629
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-gaabor-5l",
+   "cat": "appliance",
+   "name": "หม้อทอดไร้น้ำมัน Gaabor 5 ลิตร AF-45T01A/45M01A",
+   "brand": "Gaabor",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-81ztm-mo0taljpei2pdf.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสี กลิ่น หรือรุ่นที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/80FCkHcQ9A",
+     "price": 1027,
+     "full": 1027,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.13533854068"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OioqX?t=p-i4TPtqV-sOlt9y1",
+     "price": 1049,
+     "full": 3999,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1262,
+     "ref": "L4099217947-22694822117"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     1027
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-tapo-c200",
+   "cat": "computer",
+   "name": "กล้องวงจรปิดไวไฟ TP-Link Tapo C200",
+   "brand": "TP-Link",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-7r98s-lqaeyqwt8mxmd9.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสี กลิ่น หรือรุ่นที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/LplcCVWYu",
+     "price": 808,
+     "full": 808,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "?.2792193292"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9fNQjM4aP3",
+     "price": 679,
+     "full": 679,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.5010115988"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiLt8?t=p-ighkRD-s1JjP0b",
+     "price": 795,
+     "full": 819,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 10004,
+     "ref": "L631032727-1207704113"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     679
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-eloop-e57",
+   "cat": "phone",
+   "name": "พาวเวอร์แบงค์ Eloop E57 10000mAh มีสายในตัว",
+   "brand": "Eloop",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-81zti-mqilvofrqygxdf.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสี กลิ่น หรือรุ่นที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3B9wzPxEe0",
+     "price": 999,
+     "full": 999,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.22757686279"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2BHPnaBQGo",
+     "price": 969,
+     "full": 969,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 785,
+     "ref": "?.23829586714"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OipDU?t=p-i5GM9BA-sLsVtAf",
+     "price": 959,
+     "full": 1999,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 33,
+     "ref": "L4822364040-20044311865"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     959
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-jbl-go4",
+   "cat": "audio",
+   "name": "ลำโพงบลูทูธ JBL Go 4",
+   "brand": "JBL",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-81ztd-mvsyuaajak8wbd.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสี กลิ่น หรือรุ่นที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3LTNBjRbaQ",
+     "price": 1349,
+     "full": 1349,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 47,
+     "ref": "?.52521943906"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oiqlx?t=p-i5fFyC8-sO412f9",
+     "price": 1790,
+     "full": 2190,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 4350,
+     "ref": "L5190300248-22046541879"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiqCL?t=p-i5c5eQT-sNiYEyn",
+     "price": 1490,
+     "full": 2190,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 804,
+     "ref": "L5143511969-21729374657"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     1349
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-casio-f91w",
+   "cat": "fashion",
+   "name": "นาฬิกา CASIO F-91W-1 สายยาง",
+   "brand": "CASIO",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-81zte-mphkhy3a677v5f.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสี กลิ่น หรือรุ่นที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/40j3yxuPo6",
+     "price": 810,
+     "full": 810,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.50962241664"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OireQ?t=p-iyjQMf-s1yTmpa",
+     "price": 635,
+     "full": 720,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 7363,
+     "ref": "L897406269-1809812214"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     635
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-masaru-cd204",
+   "cat": "home",
+   "name": "สว่านไขควงไร้สาย MASARU MSR-CD204",
+   "brand": "MASARU",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-81zte-moduda34t24p89.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6AnYYxBoCu",
+     "price": 749,
+     "full": 749,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.28328142043"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiIOI?t=p-i5teUwG-sR2zRus",
+     "price": 739,
+     "full": 1498,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 3800,
+     "ref": "L5403014692-24779784458"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Ois81?t=p-i60oVZP-sR3ID42",
+     "price": 739,
+     "full": 999,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 5446,
+     "ref": "L5508834751-24784255598"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     739
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-crocs-classic",
+   "cat": "fashion",
+   "name": "รองเท้า Crocs Classic Clog ผู้ใหญ่ (เลือกสี)",
+   "brand": "Crocs",
+   "img": "https://down-ws-th.img.susercontent.com/br-11134201-820le-mve7eriy5h4z5d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสี กลิ่น หรือรุ่นที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7KzVx6YWQP",
+     "price": 2190,
+     "full": 2190,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "?.18995890070"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Oiz7E?t=p-i4lhgBL-sJ0t9MQ",
+     "price": 2190,
+     "full": 2190,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1572,
+     "ref": "L4369429375-17419667834"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     2190
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "tt-sandisk-128",
+   "cat": "computer",
+   "name": "เมมโมรี่การ์ด SanDisk Ultra microSD 128GB",
+   "brand": "SanDisk",
+   "img": "https://down-ws-th.img.susercontent.com/th-11134207-81ztm-msxmpq76w5xla0.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสี กลิ่น หรือรุ่นที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/60U8Mf445B",
+     "price": 1099,
+     "full": 1099,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 24,
+     "ref": "?.10029848603"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OiAiS?t=p-i3LZOXz-sCGitPR",
+     "price": 910,
+     "full": 910,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2165,
+     "ref": "L3067137395-11240714789"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     910
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
   }
  ],
- "exported": "2026-12-22T07:40:27.282Z"
+ "exported": "2026-12-22T08:17:29.653Z"
 }
