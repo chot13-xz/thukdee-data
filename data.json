@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797931270319,
+  "version": 1797931826303,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -13956,7 +13956,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kt2Rq?t=p-i2EfPkr-sMT7zS8",
-     "price": 336,
+     "price": 322,
      "full": 399,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -13980,7 +13980,7 @@
      322
     ]
    ],
-   "rev": 1797889265694,
+   "rev": 1797931635709,
    "added": "2026-12-20",
    "updated": "2026-12-22"
   },
@@ -14012,7 +14012,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kt28y?t=p-i3Cj8as-sBkk0or",
-     "price": 99,
+     "price": 91,
      "full": 99,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -14036,7 +14036,7 @@
      90
     ]
    ],
-   "rev": 1797924611295,
+   "rev": 1797931635719,
    "added": "2026-12-20",
    "updated": "2026-12-22"
   },
@@ -17249,5 +17249,5 @@
    "updated": "2026-12-22"
   }
  ],
- "exported": "2026-12-22T09:21:10.319Z"
+ "exported": "2026-12-22T09:30:26.303Z"
 }
