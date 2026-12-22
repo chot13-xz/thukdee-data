@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797942645026,
+  "version": 1797943276015,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -6711,7 +6711,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktbxe?t=p-iHty1NO-s2FnxRzZ",
-     "price": 4899,
+     "price": 4850,
      "full": 5259,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -6751,7 +6751,7 @@
      4458
     ]
    ],
-   "rev": 1797900438118,
+   "rev": 1797943038866,
    "added": "2026-12-17",
    "updated": "2026-12-22"
   },
@@ -7089,7 +7089,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktbC5?t=p-i6K1m6W-sQv01vH",
-     "price": 998,
+     "price": 816,
      "full": 1590,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -7117,7 +7117,7 @@
      695
     ]
    ],
-   "rev": 1797937062705,
+   "rev": 1797943217718,
    "added": "2026-12-17",
    "updated": "2026-12-22"
   },
@@ -9749,7 +9749,7 @@
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/BWDxV1Smq",
      "price": 279,
-     "full": 350,
+     "full": 279,
      "mall": true,
      "shop": "ร้านบน Shopee",
      "rating": 0,
@@ -9768,7 +9768,7 @@
      279
     ]
    ],
-   "rev": 1797900364305,
+   "rev": 1797943229051,
    "added": "2026-12-17",
    "updated": "2026-12-22"
   },
@@ -18989,5 +18989,5 @@
    "updated": "2026-12-22"
   }
  ],
- "exported": "2026-12-22T12:30:45.026Z"
+ "exported": "2026-12-22T12:41:16.015Z"
 }
