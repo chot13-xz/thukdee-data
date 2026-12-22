@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797906001569,
+  "version": 1797922685758,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -1960,7 +1960,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kHAup?t=p-iHls6Ck-s2FJXe9P",
-     "price": 174,
+     "price": 182,
      "full": 498,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -1988,7 +1988,7 @@
      167
     ]
    ],
-   "rev": 1797900176488,
+   "rev": 1797922631727,
    "added": "2026-12-17",
    "updated": "2026-12-22"
   },
@@ -2338,7 +2338,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktbM9?t=p-i61ODeK-sPb2p5X",
-     "price": 373,
+     "price": 389,
      "full": 799,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -2366,7 +2366,7 @@
      373
     ]
    ],
-   "rev": 1797899939514,
+   "rev": 1797922631707,
    "added": "2026-12-17",
    "updated": "2026-12-22"
   },
@@ -2952,7 +2952,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktbLK?t=p-i6IYpZ9-s2EE6Ara",
-     "price": 191,
+     "price": 199,
      "full": 490,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -2996,7 +2996,7 @@
      166
     ]
    ],
-   "rev": 1797900008795,
+   "rev": 1797922631714,
    "added": "2026-12-17",
    "updated": "2026-12-22"
   },
@@ -4432,7 +4432,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktbrl?t=p-i5aVzhW-s2EzXf6a",
-     "price": 729,
+     "price": 759,
      "full": 1780,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -4472,7 +4472,7 @@
      698
     ]
    ],
-   "rev": 1797900126257,
+   "rev": 1797922631717,
    "added": "2026-12-17",
    "updated": "2026-12-22"
   },
@@ -4844,7 +4844,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktbse?t=p-i6K1MHu-sQuwyyR",
-     "price": 215,
+     "price": 222,
      "full": 234,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -4872,7 +4872,7 @@
      206
     ]
    ],
-   "rev": 1797900171181,
+   "rev": 1797922631724,
    "added": "2026-12-17",
    "updated": "2026-12-22"
   },
@@ -14527,5 +14527,5 @@
    "updated": "2026-12-22"
   }
  ],
- "exported": "2026-12-22T02:20:01.569Z"
+ "exported": "2026-12-22T06:58:05.758Z"
 }
