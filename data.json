@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1797933530489,
+  "version": 1797934242269,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -1946,8 +1946,7 @@
      "count": 0,
      "sold": 2000,
      "ref": "1937806938.54922181184",
-     "gone": true,
-     "goneHits": 1
+     "gone": true
     },
     {
      "plat": "Lazada",
@@ -10079,7 +10078,7 @@
    "cat": "home",
    "name": "น้ำยาซักผ้าแคปซูล Breeze",
    "brand": "Breeze",
-   "img": "https://filebroker-cdn.lazada.co.th/kf/Sb21f1639dc694d87bf74dbd7bdb87300H.jpg",
+   "img": "",
    "about": "",
    "pros": [],
    "cons": [],
@@ -17247,7 +17246,1747 @@
    "rev": 1797929487658,
    "added": "2026-12-22",
    "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-shoku-pump",
+   "cat": "beauty",
+   "name": "ครีมอาบน้ำ Shokubutsu Monogatari 500 มล. ขวดปั๊ม (เลือกสูตร)",
+   "brand": "Shokubutsu",
+   "img": "https://down-bs-th.img.susercontent.com/b779aea0aa826d455817619d6bb1aea6.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสูตรหรือขนาดที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4qIB67lEry",
+     "price": 109,
+     "full": 109,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000,
+     "ref": "?.2417110928"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6VQP5Brt20",
+     "price": 65,
+     "full": 65,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 8000,
+     "ref": "?.13488625921"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkC6l?t=p-i2hOKjN-s9ULUJp",
+     "price": 69,
+     "full": 200,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 5461,
+     "ref": "L2473447677-8693607005"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     65
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-shoku-cherry3",
+   "cat": "beauty",
+   "name": "ครีมอาบน้ำ Shokubutsu Cherry ถุงเติม 500 มล. แพ็ก 3",
+   "brand": "Shokubutsu",
+   "img": "https://down-bs-th.img.susercontent.com/83077b3a63bafe81448dc1cac8e47630.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4LLuVD94X6",
+     "price": 297,
+     "full": 297,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 7000,
+     "ref": "?.861543647"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkC6r?t=p-iHGsbT-sQdZ6n",
+     "price": 236,
+     "full": 354,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2182,
+     "ref": "L255220859-393614489"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     236
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-protex-refill2",
+   "cat": "beauty",
+   "name": "ครีมอาบน้ำ Protex ถุงเติม 400 มล. แพ็กคู่",
+   "brand": "Protex",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztm-ms22z6m4zj7q7c.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7pvmfeRAFk",
+     "price": 113,
+     "full": 113,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 808,
+     "ref": "?.29962817854"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkChT?t=p-iQ5xKT-sohYEd",
+     "price": 115,
+     "full": 250,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 8316,
+     "ref": "L385604441-749196507"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     113
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-parrot-4",
+   "cat": "beauty",
+   "name": "สบู่นกแก้ว พฤกษา 105 กรัม แพ็ก 4 ก้อน",
+   "brand": "Parrot",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-7rce0-lskyehv9uskza7.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/A00HFdjJYR",
+     "price": 72,
+     "full": 72,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.20787415941"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/BWLXZg3p5",
+     "price": 66,
+     "full": 66,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000,
+     "ref": "?.10712308954"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCS9?t=p-i4pobXT-s2EtVhxb",
+     "price": 61,
+     "full": 64,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2642,
+     "ref": "L4430185167-127246586451"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCSJ?t=p-i5zvHAR-sPS2cxC",
+     "price": 69,
+     "full": 79,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1783,
+     "ref": "L5495671347-23317684606"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     61
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-palmolive-500",
+   "cat": "beauty",
+   "name": "ครีมอาบน้ำ Palmolive Naturals 500 มล. (เลือกสูตร)",
+   "brand": "Palmolive",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r98t-lwjf9x1czu8ff2.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสูตรหรือขนาดที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5VXrtO7wnQ",
+     "price": 69,
+     "full": 69,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 175,
+     "ref": "?.26302918048"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkC7v?t=p-iHbvMk1-s2EiRqph",
+     "price": 119,
+     "full": 119,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1121,
+     "ref": "L16134654693-127083127549"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     69
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-biore-sakura",
+   "cat": "beauty",
+   "name": "ครีมอาบน้ำ Biore ซากุระ 550 มล. ขวดปั๊ม",
+   "brand": "Biore",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r98s-lykoaz1x8bl5e0.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AAJhRybknh",
+     "price": 112,
+     "full": 112,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000,
+     "ref": "?.10330490342"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCiC?t=p-i5zKnGh-sPPeYcR",
+     "price": 87,
+     "full": 112,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 4772,
+     "ref": "L5486976607-23282395399"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCR0?t=p-i6466Bx-sPnyKnw",
+     "price": 112,
+     "full": 112,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 11,
+     "ref": "L5557356109-23641740920"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     87
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-biore-moist",
+   "cat": "beauty",
+   "name": "ครีมอาบน้ำ Biore Rich Moist 550 มล. ขวดปั๊ม",
+   "brand": "Biore",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r98p-lyko7y3oif7lce.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4fyktsIpO0",
+     "price": 112,
+     "full": 112,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000,
+     "ref": "?.11530491528"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCRW?t=p-i5zLAb7-sPPeZCN",
+     "price": 87,
+     "full": 112,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 803,
+     "ref": "L5487066285-23282397627"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     87
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-benice-peach",
+   "cat": "beauty",
+   "name": "เจลอาบน้ำ BeNice Love Me Peach 450 มล.",
+   "brand": "BeNice",
+   "img": "https://down-bs-th.img.susercontent.com/4ed3acee2ce6a7e4aec72d06892b8def.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AUwXqbjqIu",
+     "price": 138,
+     "full": 138,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 404,
+     "ref": "?.6137972981"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkC87?t=p-i4Epm4r-sGFU62s",
+     "price": 169,
+     "full": 178,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1658,
+     "ref": "L3883739573-14886943434"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     138
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-tros-pro",
+   "cat": "beauty",
+   "name": "เจลอาบน้ำผู้ชาย TROS Pro 450 มล. (เลือกสูตร)",
+   "brand": "TROS",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zth-mlhi5tml55hfe4.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสูตรหรือขนาดที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4B2UIyh59a",
+     "price": 184,
+     "full": 184,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.22847180703"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCjM?t=p-i6YUyFy-sSHpdpi",
+     "price": 154,
+     "full": 219,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 233,
+     "ref": "L6006573886-25915224858"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCjF?t=p-iHa7W3q-s2EYg3gs",
+     "price": 199,
+     "full": 300,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 273,
+     "ref": "L16107997782-126938750206"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     154
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-tros-pump",
+   "cat": "beauty",
+   "name": "ครีมอาบน้ำผู้ชาย TROS 450 มล. (เลือกสูตร)",
+   "brand": "TROS",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztf-mswky5s51lhe6f.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสูตรหรือขนาดที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/70MfgBfv9i",
+     "price": 144,
+     "full": 144,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 308,
+     "ref": "?.18811618933"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCjz?t=p-iHbsgOM-s2Ej8d64",
+     "price": 138,
+     "full": 138,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1658,
+     "ref": "L16134015246-127093322852"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCQc?t=p-i3iXKSy-s2EiKrOG",
+     "price": 138,
+     "full": 138,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1354,
+     "ref": "L3406500780-127081461396"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     138
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-tros-refill",
+   "cat": "beauty",
+   "name": "ครีมอาบน้ำผู้ชาย TROS ถุงเติม 400 มล. (เลือกสูตร)",
+   "brand": "TROS",
+   "img": "https://down-bs-th.img.susercontent.com/953e84e018f9b20b75712b2216a8c237.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสูตรหรือขนาดที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AAJhS0b5Dy",
+     "price": 101,
+     "full": 101,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 258,
+     "ref": "?.10183589699"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCQT?t=p-iHbuV7P-s2EjD9Xk",
+     "price": 102,
+     "full": 102,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 8440,
+     "ref": "L16134448567-127094400888"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     101
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-sunsilk-2",
+   "cat": "beauty",
+   "name": "แชมพู Sunsilk 325 มล. แพ็กคู่ (เลือกสูตร)",
+   "brand": "Sunsilk",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zth-muluxpuf0r2ded.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสูตรหรือขนาดที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6VQP5HFe9p",
+     "price": 235,
+     "full": 235,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 788,
+     "ref": "?.50209533403"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCQt?t=p-iHZ0YrM-s2ELsIEN",
+     "price": 199,
+     "full": 330,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1658,
+     "ref": "L16091563908-126749573667"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCQA?t=p-i6axWsG-sSaFI97",
+     "price": 175,
+     "full": 189,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 6751,
+     "ref": "L6042932812-26187312069"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     175
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-clear-2",
+   "cat": "beauty",
+   "name": "แชมพูขจัดรังแค Clear 350 มล. แพ็กคู่ (เลือกสูตร)",
+   "brand": "Clear",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztk-mjxroe91xdkw2d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสูตรหรือขนาดที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6VQP5HgwFQ",
+     "price": 242,
+     "full": 242,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.24577199510"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkC9R?t=p-iHZ1WWL-s2ELvWOG",
+     "price": 249,
+     "full": 378,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1506,
+     "ref": "L16091793245-126750343080"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkC9l?t=p-i5RWi4o-sMxGr1s",
+     "price": 198,
+     "full": 259,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 8440,
+     "ref": "L4987421162-21030743224"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     198
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-dove-set",
+   "cat": "beauty",
+   "name": "แชมพู Dove 360 มล. + ครีมนวด 330 มล. (เลือกสูตร)",
+   "brand": "Dove",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zti-mje29d7dwqo72d.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสูตรหรือขนาดที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6VQP5I7onA",
+     "price": 249,
+     "full": 249,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "?.28105420923"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkC9u?t=p-iHZGz6h-s2EP0B2A",
+     "price": 249,
+     "full": 398,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2752,
+     "ref": "L16095478051-126795781634"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     249
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-tresemme-set",
+   "cat": "beauty",
+   "name": "แชมพูและครีมนวด TRESemmé (เลือกสูตรและขนาด)",
+   "brand": "TRESemmé",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7rasj-m5dsw2f952if57.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสูตรหรือขนาดที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3g6Di5iS7m",
+     "price": 269,
+     "full": 269,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 100000,
+     "ref": "?.24733529233"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCkf?t=p-iHZ17rL-s2EMOD69",
+     "price": 269,
+     "full": 398,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 7574,
+     "ref": "L16091698447-126757180433"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     269
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-rejoice-set",
+   "cat": "beauty",
+   "name": "แชมพู Rejoice 340 มล. + ครีมนวด 325 มล. ผมนุ่มลื่น",
+   "brand": "Rejoice",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztd-mvo8a74fwg0a97.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2gDgWGCJXN",
+     "price": 190,
+     "full": 190,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 40000,
+     "ref": "?.10075825427"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCkF?t=p-i55k3Lx-sKxOZms",
+     "price": 170,
+     "full": 189,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2308,
+     "ref": "L4665521821-19200317906"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCkz?t=p-i2x8lQz-sAfCb8K",
+     "price": 179,
+     "full": 199,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 4907,
+     "ref": "L2706158453-9770160776"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     170
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-rejoice-900",
+   "cat": "beauty",
+   "name": "แชมพู Rejoice Rich Smooth 900 มล.",
+   "brand": "Rejoice",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztk-mos3pl04gqvj5f.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1CvLMVGW1",
+     "price": 201,
+     "full": 201,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 30000,
+     "ref": "?.10247366688"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCPf?t=p-i55intQ-sKxFAZ4",
+     "price": 212,
+     "full": 259,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2283,
+     "ref": "L4665224064-19198075998"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     201
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-darlie-white2",
+   "cat": "beauty",
+   "name": "ยาสีฟัน Darlie All Shiny White 140 กรัม แพ็กคู่ (เลือกสูตร)",
+   "brand": "Darlie",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zte-mv2vzj8htudja0.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสูตรหรือขนาดที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/BWLXfvEeq",
+     "price": 115,
+     "full": 115,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000,
+     "ref": "?.25913036159"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCPu?t=p-i5WtBDF-sNMLqB9",
+     "price": 135,
+     "full": 139,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1227,
+     "ref": "L5066658057-21401339995"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkClc?t=p-i2eJ8ef-s99bZSz",
+     "price": 135,
+     "full": 139,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2959,
+     "ref": "L2427880609-8387136985"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     115
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-systema-od3",
+   "cat": "beauty",
+   "name": "แปรงสีฟันสำหรับคนจัดฟัน Systema OD แพ็ก 3",
+   "brand": "Systema",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztf-mfxqi7nfxkaw8b.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5frI5n0tyl",
+     "price": 216,
+     "full": 216,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.408778171"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCO2?t=p-i5CKfnz-sLRNr5D",
+     "price": 159,
+     "full": 240,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 3473,
+     "ref": "L4762907455-19643436143"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     159
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-twin-ever",
+   "cat": "beauty",
+   "name": "ยาสีฟันดอกบัวคู่ Everfresh 150 กรัม",
+   "brand": "ดอกบัวคู่",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r98v-lxw8xar7buls22.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7VIwHAJQXp",
+     "price": 75,
+     "full": 75,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.3735449577"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCmb?t=p-i2vZ98J-sAYBF58",
+     "price": 79,
+     "full": 79,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 434,
+     "ref": "L2682893407-9666403330"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     75
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-twin-salt2",
+   "cat": "beauty",
+   "name": "ยาสีฟันดอกบัวคู่ เกลือสมุนไพร 150 กรัม แพ็กคู่",
+   "brand": "ดอกบัวคู่",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zte-mkkt5qlzgdmq78.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8VBTT0PJVF",
+     "price": 170,
+     "full": 170,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 734,
+     "ref": "?.24686616508"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCmO?t=p-i5ccoWx-sNlFWxD",
+     "price": 199,
+     "full": 199,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 542,
+     "ref": "L5151415635-21769244527"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     170
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-kirei-450x3",
+   "cat": "beauty",
+   "name": "โฟมล้างมือ Kirei Kirei ถุงเติม 450 มล. แพ็ก 3",
+   "brand": "Kirei Kirei",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztc-medqrp7kne9xa3.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/30qWuu9LMX",
+     "price": 190,
+     "full": 190,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 100000,
+     "ref": "?.23572769778"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCNn?t=p-i5BYBjm-sLNrfiA",
+     "price": 175,
+     "full": 207,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 27855,
+     "ref": "L4751352130-19591436926"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     175
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-kirei-450",
+   "cat": "beauty",
+   "name": "โฟมล้างมือ Kirei Kirei ถุงเติม 450 มล.",
+   "brand": "Kirei Kirei",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7qul4-lits38sjgo0h2f.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6AnYgj6IHy",
+     "price": 69,
+     "full": 69,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 60000,
+     "ref": "?.18590475710"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCNu?t=p-i5qzQtk-sOssqXZ",
+     "price": 58,
+     "full": 69,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1095,
+     "ref": "L5363675040-22798181793"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     58
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-dettol-hand6",
+   "cat": "beauty",
+   "name": "สบู่ล้างมือ Dettol ถุงเติม 200 มล. แพ็ก 6",
+   "brand": "Dettol",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r98y-lmeewbw5otxq46.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/907k3wMne0",
+     "price": 291,
+     "full": 291,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000,
+     "ref": "?.13442094095"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCnt?t=p-isCawu-s1lQYEu",
+     "price": 269,
+     "full": 306,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 5508,
+     "ref": "L800924116-1616948772"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     269
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-dettol-hand3",
+   "cat": "beauty",
+   "name": "สบู่ล้างมือ Dettol ขวดปั๊ม 225 มล. แพ็ก 3",
+   "brand": "Dettol",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r98x-lmef1sglq26m08.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1gL9KT11Si",
+     "price": 289,
+     "full": 289,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 7000,
+     "ref": "?.13842068667"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCMh?t=p-iOE01B-slVzWu",
+     "price": 267,
+     "full": 297,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 4545,
+     "ref": "L357968729-702112484"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     267
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-nivea-cool2",
+   "cat": "beauty",
+   "name": "โรลออนผู้ชาย Nivea Men Cool Kick 50 มล. แพ็กคู่",
+   "brand": "Nivea",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134201-7ra0q-mcawees70f77d9.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5VXrtW9SXq",
+     "price": 191,
+     "full": 191,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 70000,
+     "ref": "?.2718382091"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCog?t=p-iERE3b-sLpxNE",
+     "price": 207,
+     "full": 218,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 97772,
+     "ref": "L213357599-322686020"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     191
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-nivea-bw2",
+   "cat": "beauty",
+   "name": "โรลออนผู้ชาย Nivea Men Black & White 50 มล. แพ็กคู่",
+   "brand": "Nivea",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztn-mlyh5wgc1c74d2.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6VQP5MIqqm",
+     "price": 191,
+     "full": 191,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 70000,
+     "ref": "?.2754124949"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCo9?t=p-iERE3j-sLpxNM",
+     "price": 207,
+     "full": 218,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 79433,
+     "ref": "L213357607-322686028"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCoo?t=p-iNmkw-sTPN5",
+     "price": 169,
+     "full": 189,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1630,
+     "ref": "L5668966-7009043"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     169
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-nivea-bright2",
+   "cat": "beauty",
+   "name": "โรลออน Nivea Extra Bright 50 มล. แพ็กคู่",
+   "brand": "Nivea",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztd-mp8yh30qld7297.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/W9BwKscK1",
+     "price": 167,
+     "full": 167,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 100000,
+     "ref": "?.2754088312"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCov?t=p-iERE3Z-sLpxNC",
+     "price": 207,
+     "full": 218,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 118788,
+     "ref": "L213357597-322686018"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     167
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-lactacyd-150",
+   "cat": "beauty",
+   "name": "ผลิตภัณฑ์จุดซ่อนเร้น Lactacyd 150 มล. (เลือกสูตร)",
+   "brand": "Lactacyd",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztg-msalrzw57nk24e.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "ราคาขึ้นกับสูตรหรือขนาดที่เลือก เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/50bbIcAoyc",
+     "price": 125,
+     "full": 125,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 303,
+     "ref": "?.52363381311"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCLg?t=p-i4iLqFk-sImK9mt",
+     "price": 99,
+     "full": 99,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 2086,
+     "ref": "L4319895864-17204459291"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCL8?t=p-i9YJjR-sAysWF",
+     "price": 139,
+     "full": 139,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 5673,
+     "ref": "L141166029-162272615"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     99
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-sofy-night12",
+   "cat": "beauty",
+   "name": "ผ้าอนามัย Sofy กลางคืน 29 ซม. 12 ห่อ แถม 1",
+   "brand": "Sofy",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r98r-lxut2i3b7sfk67.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8AYd4Rl1dN",
+     "price": 139,
+     "full": 139,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.27155623172"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6L6yt5E0Gc",
+     "price": 139,
+     "full": 139,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 62,
+     "ref": "?.16786228700"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCp6?t=p-i5ZDuPV-sNU7d4w",
+     "price": 149,
+     "full": 179,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 4096,
+     "ref": "L5101151029-21516163734"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     139
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-duck-900x2",
+   "cat": "home",
+   "name": "น้ำยาล้างห้องน้ำ เป็ดโปร 900 มล. แพ็กคู่",
+   "brand": "เป็ดโปร",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-8262z-mkmabnndtekl17.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8poJrgrhx1",
+     "price": 82,
+     "full": 82,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "?.3822993751"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCpu?t=p-i2BohUW-s7325rw",
+     "price": 89,
+     "full": 95,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 26639,
+     "ref": "L2006888944-6457758052"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     82
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-duck-900",
+   "cat": "home",
+   "name": "น้ำยาล้างห้องน้ำ เป็ดโปร 900 มล.",
+   "brand": "เป็ดโปร",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-82632-mkmabpul36df1b.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1qeZWpYEjE",
+     "price": 56,
+     "full": 56,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.1565071184"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCpA?t=p-i2BgOGr-s72Uxwe",
+     "price": 55,
+     "full": 56,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 3661,
+     "ref": "L2004908437-6449862768"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     55
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
+  },
+  {
+   "id": "bt-duck-3500",
+   "cat": "home",
+   "name": "น้ำยาล้างห้องน้ำ เป็ดโปร แกลลอน 3500 มล.",
+   "brand": "เป็ดโปร",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-82612-mkm3k0dcbevac4.webp",
+   "about": "",
+   "pros": [],
+   "cons": [
+    "บางร้านขายหลายขนาดหรือหลายแพ็ก เช็กขนาดในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6L6yt6PpvQ",
+     "price": 173,
+     "full": 173,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "?.1565119612"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0OkCKd?t=p-i2BpRav-s7333He",
+     "price": 195,
+     "full": 199,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 10675,
+     "ref": "L2007066165-6457986442"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-22",
+     173
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-22",
+   "updated": "2026-12-22"
   }
  ],
- "exported": "2026-12-22T09:58:50.489Z"
+ "exported": "2026-12-22T10:10:42.269Z"
 }
