@@ -1,11 +1,11 @@
 {
  "site": {
-  "version": 1798048100071,
+  "version": 1798430743509,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
   "showDemo": false,
-  "updated": "2026-12-24",
+  "updated": "2026-12-28",
   "coupons": [
    {
     "plat": "Lazada",
@@ -13610,7 +13610,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktYy9?t=p-i5FHeo0-sLhSQUK",
-     "price": 549,
+     "price": 759,
      "full": 1099,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -13648,11 +13648,15 @@
     [
      "2026-12-23",
      438
+    ],
+    [
+     "2026-12-28",
+     438
     ]
    ],
-   "rev": 1798037109450,
+   "rev": 1798430727617,
    "added": "2026-12-20",
-   "updated": "2026-12-23"
+   "updated": "2026-12-28"
   },
   {
    "id": "cn-bodyuv",
@@ -13682,7 +13686,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktYyv?t=p-iHnMICk-s2FR9Gtd",
-     "price": 228,
+     "price": 238,
      "full": 599,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -13735,11 +13739,15 @@
     [
      "2026-12-23",
      228
+    ],
+    [
+     "2026-12-28",
+     238
     ]
    ],
-   "rev": 1798034805316,
+   "rev": 1798430731357,
    "added": "2026-12-20",
-   "updated": "2026-12-23"
+   "updated": "2026-12-28"
   },
   {
    "id": "cn-wbody",
@@ -13769,7 +13777,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktYBf?t=p-i5bmfRH-sNhOS0j",
-     "price": 263,
+     "price": 283,
      "full": 589,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -13819,11 +13827,15 @@
     [
      "2026-12-23",
      258
+    ],
+    [
+     "2026-12-28",
+     282
     ]
    ],
-   "rev": 1798037109472,
+   "rev": 1798430732120,
    "added": "2026-12-20",
-   "updated": "2026-12-23"
+   "updated": "2026-12-28"
   },
   {
    "id": "mz-tint",
@@ -13913,7 +13925,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktYBq?t=p-iHrTfrF-s2Ff55vJ",
-     "price": 335,
+     "price": 349,
      "full": 490,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -13951,11 +13963,15 @@
     [
      "2026-12-23",
      335
+    ],
+    [
+     "2026-12-28",
+     340
     ]
    ],
-   "rev": 1798034802411,
+   "rev": 1798430743495,
    "added": "2026-12-20",
-   "updated": "2026-12-23"
+   "updated": "2026-12-28"
   },
   {
    "id": "mz-uvwater",
@@ -18741,8 +18757,8 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/6VQP5Brt20",
-     "price": 65,
-     "full": 65,
+     "price": 69,
+     "full": 69,
      "mall": false,
      "shop": "อีกร้านบน Shopee",
      "rating": 0,
@@ -18775,11 +18791,15 @@
     [
      "2026-12-24",
      65
+    ],
+    [
+     "2026-12-28",
+     69
     ]
    ],
-   "rev": 1798047476408,
+   "rev": 1798430716497,
    "added": "2026-12-22",
-   "updated": "2026-12-24"
+   "updated": "2026-12-28"
   },
   {
    "id": "bt-shoku-cherry3",
@@ -18909,8 +18929,8 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/A00HFdjJYR",
-     "price": 72,
-     "full": 89,
+     "price": 30,
+     "full": 30,
      "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
@@ -18921,8 +18941,8 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/BWLXZg3p5",
-     "price": 66,
-     "full": 66,
+     "price": 30,
+     "full": 30,
      "mall": false,
      "shop": "อีกร้านบน Shopee",
      "rating": 0,
@@ -18963,11 +18983,15 @@
     [
      "2026-12-23",
      61
+    ],
+    [
+     "2026-12-28",
+     30
     ]
    ],
-   "rev": 1798038305439,
+   "rev": 1798430740911,
    "added": "2026-12-22",
-   "updated": "2026-12-23"
+   "updated": "2026-12-28"
   },
   {
    "id": "bt-palmolive-500",
@@ -20523,11 +20547,15 @@
     [
      "2026-12-23",
      77
+    ],
+    [
+     "2026-12-28",
+     82
     ]
    ],
-   "rev": 1798044907442,
+   "rev": 1798430716497,
    "added": "2026-12-22",
-   "updated": "2026-12-23"
+   "updated": "2026-12-28"
   },
   {
    "id": "bt-duck-900",
@@ -20634,5 +20662,5 @@
    "updated": "2026-12-23"
   }
  ],
- "exported": "2026-12-23T17:48:20.071Z"
+ "exported": "2026-12-28T04:05:43.509Z"
 }
