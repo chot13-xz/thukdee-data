@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798436334792,
+  "version": 1798436888007,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -1330,8 +1330,8 @@
     {
      "plat": "Shopee",
      "url": "https://shopee.co.th/universal-link/product/1272732/56359657804?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
-     "price": 79,
-     "full": 129,
+     "price": 30,
+     "full": 30,
      "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
@@ -1348,11 +1348,15 @@
     [
      "2026-12-22",
      79
+    ],
+    [
+     "2026-12-28",
+     30
     ]
    ],
-   "rev": 1797938434134,
+   "rev": 1798436884836,
    "added": "2026-12-21",
-   "updated": "2026-12-22"
+   "updated": "2026-12-28"
   },
   {
    "id": "sp-53158407337",
@@ -1370,8 +1374,8 @@
     {
      "plat": "Shopee",
      "url": "https://shopee.co.th/universal-link/product/903481774/53158407337?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
-     "price": 64,
-     "full": 64,
+     "price": 60,
+     "full": 60,
      "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
@@ -1388,11 +1392,15 @@
     [
      "2026-12-22",
      64
+    ],
+    [
+     "2026-12-28",
+     60
     ]
    ],
-   "rev": 1797938430530,
+   "rev": 1798436874991,
    "added": "2026-12-21",
-   "updated": "2026-12-22"
+   "updated": "2026-12-28"
   },
   {
    "id": "sp-5086794702",
@@ -5633,7 +5641,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktbtD?t=p-i5eq6cV-sO1R6OL",
-     "price": 108,
+     "price": 117,
      "full": 300,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -5679,11 +5687,15 @@
     [
      "2026-12-24",
      72
+    ],
+    [
+     "2026-12-28",
+     72
     ]
    ],
-   "rev": 1798048091358,
+   "rev": 1798436867840,
    "added": "2026-12-17",
-   "updated": "2026-12-24"
+   "updated": "2026-12-28"
   },
   {
    "id": "s-7pvf3oh7cx",
@@ -8617,7 +8629,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktbz1?t=p-iHl203i-s2FGuN3f",
-     "price": 850,
+     "price": 820,
      "full": 850,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -8666,10 +8678,10 @@
     ],
     [
      "2026-12-28",
-     850
+     820
     ]
    ],
-   "rev": 1798432066502,
+   "rev": 1798436866940,
    "added": "2026-12-17",
    "updated": "2026-12-28"
   },
@@ -10796,11 +10808,15 @@
     [
      "2026-12-22",
      26
+    ],
+    [
+     "2026-12-28",
+     28
     ]
    ],
-   "rev": 1797940200712,
+   "rev": 1798436857460,
    "added": "2026-12-17",
-   "updated": "2026-12-22"
+   "updated": "2026-12-28"
   },
   {
    "id": "mistine-aqua",
@@ -14474,7 +14490,7 @@
      477
     ]
    ],
-   "rev": 1798431472045,
+   "rev": 1798436887982,
    "added": "2026-12-20",
    "updated": "2026-12-28"
   },
@@ -15678,7 +15694,7 @@
      92
     ]
    ],
-   "rev": 1798431461971,
+   "rev": 1798436870068,
    "added": "2026-12-20",
    "updated": "2026-12-28"
   },
@@ -21523,5 +21539,5 @@
    "updated": "2026-12-28"
   }
  ],
- "exported": "2026-12-28T05:38:54.792Z"
+ "exported": "2026-12-28T05:48:08.007Z"
 }
