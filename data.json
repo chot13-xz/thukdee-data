@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798466303751,
+  "version": 1798466869227,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -16361,8 +16361,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kt2N2?t=p-i5KJtVW-sMO3xDU",
-     "price": 139,
-     "full": 218,
+     "price": 169,
+     "full": 198,
      "mall": false,
      "shop": "ร้านบน Lazada",
      "rating": 0,
@@ -16393,7 +16393,7 @@
      139
     ]
    ],
-   "rev": 1798431283703,
+   "rev": 1798466859002,
    "added": "2026-12-20",
    "updated": "2026-12-28"
   },
@@ -21894,5 +21894,5 @@
    "updated": "2026-12-28"
   }
  ],
- "exported": "2026-12-28T13:58:23.751Z"
+ "exported": "2026-12-28T14:07:49.227Z"
 }
