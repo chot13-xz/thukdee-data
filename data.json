@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798451311630,
+  "version": 1798451862605,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -119,7 +119,7 @@
      "plat": "Shopee",
      "url": "https://shopee.co.th/universal-link/product/1408206903/27074549298?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
      "price": 21,
-     "full": 60,
+     "full": 21,
      "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
@@ -140,11 +140,15 @@
     [
      "2026-12-23",
      21
+    ],
+    [
+     "2026-12-28",
+     21
     ]
    ],
-   "rev": 1798037307390,
+   "rev": 1798451862153,
    "added": "2026-12-21",
-   "updated": "2026-12-23"
+   "updated": "2026-12-28"
   },
   {
    "id": "sp-47559318588",
@@ -1258,8 +1262,8 @@
     {
      "plat": "Shopee",
      "url": "https://shopee.co.th/universal-link/product/1356615416/29761026752?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
-     "price": 69,
-     "full": 199,
+     "price": 30,
+     "full": 30,
      "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
@@ -1280,11 +1284,15 @@
     [
      "2026-12-23",
      69
+    ],
+    [
+     "2026-12-28",
+     30
     ]
    ],
-   "rev": 1798036711186,
+   "rev": 1798451855812,
    "added": "2026-12-21",
-   "updated": "2026-12-23"
+   "updated": "2026-12-28"
   },
   {
    "id": "sp-48761989144",
@@ -17203,7 +17211,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/907jvtHVvn",
-     "price": 379,
+     "price": 425,
      "full": 425,
      "mall": true,
      "shop": "ร้านบน Shopee",
@@ -17263,7 +17271,7 @@
      379
     ]
    ],
-   "rev": 1798431895667,
+   "rev": 1798451846486,
    "added": "2026-12-22",
    "updated": "2026-12-28"
   },
@@ -18895,7 +18903,7 @@
      99
     ]
    ],
-   "rev": 1798445286933,
+   "rev": 1798451856925,
    "added": "2026-12-22",
    "updated": "2026-12-28"
   },
@@ -21744,5 +21752,5 @@
    "updated": "2026-12-28"
   }
  ],
- "exported": "2026-12-28T09:48:31.630Z"
+ "exported": "2026-12-28T09:57:42.605Z"
 }
