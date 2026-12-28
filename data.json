@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798458486432,
+  "version": 1798459082050,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -1842,8 +1842,8 @@
     {
      "plat": "Shopee",
      "url": "https://shopee.co.th/universal-link/product/1815630740/51166338808?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
-     "price": 129,
-     "full": 129,
+     "price": 141,
+     "full": 141,
      "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
@@ -1864,11 +1864,15 @@
     [
      "2026-12-23",
      129
+    ],
+    [
+     "2026-12-28",
+     141
     ]
    ],
-   "rev": 1798043302820,
+   "rev": 1798459065533,
    "added": "2026-12-21",
-   "updated": "2026-12-23"
+   "updated": "2026-12-28"
   },
   {
    "id": "sp-26866346280",
@@ -2022,8 +2026,8 @@
     {
      "plat": "Shopee",
      "url": "https://shopee.co.th/universal-link/product/1896727154/48515070993?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
-     "price": 49,
-     "full": 49,
+     "price": 30,
+     "full": 30,
      "mall": true,
      "shop": "ร้านบน Shopee",
      "rating": 0,
@@ -2044,11 +2048,15 @@
     [
      "2026-12-23",
      49
+    ],
+    [
+     "2026-12-28",
+     30
     ]
    ],
-   "rev": 1798043296447,
+   "rev": 1798459058323,
    "added": "2026-12-21",
-   "updated": "2026-12-23"
+   "updated": "2026-12-28"
   },
   {
    "id": "sp-27941017894",
@@ -2154,8 +2162,8 @@
     {
      "plat": "Shopee",
      "url": "https://shopee.co.th/universal-link/product/1127344795/28372997717?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
-     "price": 77,
-     "full": 77,
+     "price": 30,
+     "full": 30,
      "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
@@ -2176,11 +2184,15 @@
     [
      "2026-12-23",
      77
+    ],
+    [
+     "2026-12-28",
+     30
     ]
    ],
-   "rev": 1798043890874,
+   "rev": 1798459072727,
    "added": "2026-12-21",
-   "updated": "2026-12-23"
+   "updated": "2026-12-28"
   },
   {
    "id": "cn-uv",
@@ -6922,7 +6934,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/40iwVBYGdR",
-     "price": 1599,
+     "price": 1590,
      "full": 2607,
      "mall": false,
      "shop": "ร้านบน Shopee",
@@ -6946,7 +6958,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/40j1Ad0Yy5",
-     "price": 1599,
+     "price": 1590,
      "full": 1599,
      "mall": false,
      "shop": "อีกร้านบน Shopee",
@@ -6986,7 +6998,7 @@
      1590
     ]
    ],
-   "rev": 1798434885480,
+   "rev": 1798459052555,
    "added": "2026-12-17",
    "updated": "2026-12-28"
   },
@@ -11404,7 +11416,7 @@
      554
     ]
    ],
-   "rev": 1798458486407,
+   "rev": 1798459062520,
    "added": "2026-12-18",
    "updated": "2026-12-28"
   },
@@ -11516,7 +11528,7 @@
      300
     ]
    ],
-   "rev": 1798435485512,
+   "rev": 1798459065872,
    "added": "2026-12-18",
    "updated": "2026-12-28"
   },
@@ -11668,7 +11680,7 @@
      340
     ]
    ],
-   "rev": 1798435485514,
+   "rev": 1798459073038,
    "added": "2026-12-18",
    "updated": "2026-12-28"
   },
@@ -18851,7 +18863,7 @@
      172
     ]
    ],
-   "rev": 1798456069773,
+   "rev": 1798459082027,
    "added": "2026-12-22",
    "updated": "2026-12-28"
   },
@@ -21820,5 +21832,5 @@
    "updated": "2026-12-28"
   }
  ],
- "exported": "2026-12-28T11:48:06.432Z"
+ "exported": "2026-12-28T11:58:02.050Z"
 }
