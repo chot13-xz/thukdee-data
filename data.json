@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798554781415,
+  "version": 1798555031889,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -11894,7 +11894,7 @@
    "cat": "home",
    "name": "น้ำยาซักผ้าแคปซูล Breeze",
    "brand": "Breeze",
-   "img": "https://filebroker-cdn.lazada.co.th/kf/S676e0e7db0c84daa81592909ce05c6f9o.jpg",
+   "img": "",
    "about": "",
    "pros": [],
    "cons": [],
@@ -22606,7 +22606,502 @@
    "rev": 1798482474017,
    "added": "2026-12-22",
    "updated": "2026-12-29"
+  },
+  {
+   "id": "pt-gaabor-n15a",
+   "cat": "appliance",
+   "name": "หม้อไฟฟ้าอเนกประสงค์ Gaabor 1.5 ลิตร 600W หุงข้าวได้ GR-N15A",
+   "brand": "Gaabor",
+   "img": "https://down-zl-th.img.susercontent.com/th-11134207-81ztg-mlq63m5xdxj9dc.webp",
+   "about": "",
+   "pros": [
+    "หุงข้าว ต้ม สุกี้ ชาบูในหม้อเดียว",
+    "600 วัตต์ เหมาะกับ 1-2 คน"
+   ],
+   "cons": [
+    "บางร้านมีหลายขนาดหรือหลายสี ราคาอาจต่างกัน เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1W1uaW8Y3H",
+     "price": 306,
+     "full": 306,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.17902456748"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Jld8w?t=p-i3ZXWrw-sOksPxV",
+     "price": 367,
+     "full": 999,
+     "mall": true,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 22104,
+     "ref": "L3273561432-22679868925"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0JlWSp?t=p-i6O2lOC-sRD03FD",
+     "price": 259,
+     "full": 538,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 507,
+     "ref": "L5852087880-24927691307"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-29",
+     259
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "pt-gaabor-n18a",
+   "cat": "appliance",
+   "name": "หม้อไฟฟ้าอเนกประสงค์ Gaabor 1.8 ลิตร เคลือบกันติด GR-N18A",
+   "brand": "Gaabor",
+   "img": "https://down-zl-th.img.susercontent.com/th-11134207-81ztq-mwlkisbnv8k045.webp",
+   "about": "",
+   "pros": [
+    "เหมาะกับ 2-3 คน",
+    "เคลือบกันติด ทำความสะอาดง่าย"
+   ],
+   "cons": [
+    "บางร้านมีหลายขนาดหรือหลายสี ราคาอาจต่างกัน เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8KsEj4v2uK",
+     "price": 278,
+     "full": 278,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.25091695666"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0JlW7D?t=p-i5vXqDl-sPAeNe4",
+     "price": 399,
+     "full": 999,
+     "mall": true,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 275,
+     "ref": "L5430980877-23060708176"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-29",
+     278
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "pt-gaabor-s25d",
+   "cat": "appliance",
+   "name": "หม้อหุงข้าวดิจิทัลอเนกประสงค์ Gaabor 1 ลิตร 400W หุง ตุ๋น ต้ม นึ่ง GR-S25D",
+   "brand": "Gaabor",
+   "img": "https://down-zl-th.img.susercontent.com/th-11134207-81ztn-mwlknsukc83s75.webp",
+   "about": "",
+   "pros": [
+    "หุงข้าว ตุ๋น ต้ม นึ่งได้ในเครื่องเดียว",
+    "ใช้กำลังไฟแค่ 400 วัตต์"
+   ],
+   "cons": [
+    "บางร้านมีหลายขนาดหรือหลายสี ราคาอาจต่างกัน เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5AvCxJJmAU",
+     "price": 801,
+     "full": 801,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.27807215092"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Jl37g?t=p-i5lXH7k-sOXtBHC",
+     "price": 749,
+     "full": 990,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 82,
+     "ref": "L5283082604-22487958446"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-29",
+     749
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "pt-smarthome-sfp451",
+   "cat": "appliance",
+   "name": "หม้อไฟฟ้าอเนกประสงค์ Smarthome 1.5 ลิตร 450W SFP451",
+   "brand": "Smarthome",
+   "img": "https://down-zl-th.img.susercontent.com/sg-11134275-824h5-mpngcpbns17345.webp",
+   "about": "",
+   "pros": [
+    "ใช้กำลังไฟแค่ 450 วัตต์",
+    "รับประกัน 3 ปี"
+   ],
+   "cons": [
+    "บางร้านมีหลายขนาดหรือหลายสี ราคาอาจต่างกัน เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3qPpMs1clp",
+     "price": 199,
+     "full": 199,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 102,
+     "ref": "?.50812512003"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0JlVQE?t=p-i5xiyxo-sPHNyVc",
+     "price": 227,
+     "full": 990,
+     "mall": true,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 5864,
+     "ref": "L5463188764-23160232656"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0JlVkb?t=p-i6D8Bow-sQUSG9W",
+     "price": 229,
+     "full": 999,
+     "mall": false,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 591,
+     "ref": "L5690841426-24269478990"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-29",
+     199
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "pt-smarthome-sfp800",
+   "cat": "appliance",
+   "name": "หม้อไฟฟ้าอเนกประสงค์ Smarthome 2.2 ลิตร พร้อมซึ้งนึ่ง SFP800",
+   "brand": "Smarthome",
+   "img": "https://down-zl-th.img.susercontent.com/th-11134207-81ztk-mswd0yxl4zy8d3.webp",
+   "about": "",
+   "pros": [
+    "ต้ม ผัด ทอด นึ่งได้ มีซึ้งนึ่งให้",
+    "รับประกัน 3 ปี"
+   ],
+   "cons": [
+    "บางร้านมีหลายขนาดหรือหลายสี ราคาอาจต่างกัน เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8poVK4IxLO",
+     "price": 499,
+     "full": 499,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.12215661777"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0JlfPH?t=p-i31OyVv-sAzEoeS",
+     "price": 365,
+     "full": 690,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1723,
+     "ref": "L2769127323-10066216116"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-29",
+     365
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "pt-simplus-002",
+   "cat": "appliance",
+   "name": "หม้อไฟฟ้าอเนกประสงค์ Simplus 1.5 ลิตร 630W DZGH002",
+   "brand": "Simplus",
+   "img": "https://down-zl-th.img.susercontent.com/th-11134207-81ztn-mx9dkhi1nlz866.webp",
+   "about": "",
+   "pros": [
+    "ต้ม นึ่ง ทอด ปรับไฟได้ 2 ระดับ",
+    "เคลือบเซรามิกกันติด"
+   ],
+   "cons": [
+    "บางร้านมีหลายขนาดหรือหลายสี ราคาอาจต่างกัน เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/qmDnJogyK",
+     "price": 597,
+     "full": 597,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 100000,
+     "ref": "?.9580096975"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0JljT2?t=p-i6YNhlK-sSFvPO6",
+     "price": 649,
+     "full": 909,
+     "mall": true,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 88,
+     "ref": "L6004842186-25887046626"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-29",
+     597
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "pt-simplus-009",
+   "cat": "appliance",
+   "name": "หม้อไฟฟ้าอเนกประสงค์ Simplus 2 ลิตร สำหรับ 2-4 คน DZGH009",
+   "brand": "Simplus",
+   "img": "https://down-zl-th.img.susercontent.com/sg-11134201-8259e-mwzav19ih1jmf9.webp",
+   "about": "",
+   "pros": [
+    "เหมาะกับ 2-4 คน",
+    "ปรับไฟได้ 2 ระดับ"
+   ],
+   "cons": [
+    "บางร้านมีหลายขนาดหรือหลายสี ราคาอาจต่างกัน เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4B2flRtX5x",
+     "price": 615,
+     "full": 615,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.22510282420"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0JlhP0?t=p-i5Q5skk-sMoenZi",
+     "price": 669,
+     "full": 1899,
+     "mall": true,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 61,
+     "ref": "L4966251010-20903462794"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-29",
+     615
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "pt-simplus-013",
+   "cat": "appliance",
+   "name": "หม้อไฟฟ้าอเนกประสงค์ Simplus 1.8 ลิตร 600W พร้อมชั้นนึ่ง DZGH013",
+   "brand": "Simplus",
+   "img": "https://down-zl-th.img.susercontent.com/sg-11134201-825b1-mwzawk3c623k85.webp",
+   "about": "",
+   "pros": [
+    "นึ่งและต้มพร้อมกันได้",
+    "เคลือบกันติด ปรับไฟได้ 2 ระดับ"
+   ],
+   "cons": [
+    "บางร้านมีหลายขนาดหรือหลายสี ราคาอาจต่างกัน เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/50bmkyhd5D",
+     "price": 790,
+     "full": 790,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 50000,
+     "ref": "?.11119572498"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0JlTkj?t=p-i5K96eD-sMM2Qzw",
+     "price": 699,
+     "full": 999,
+     "mall": true,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 135,
+     "ref": "L4878361389-20480582136"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-29",
+     699
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "pt-kashiwa-355",
+   "cat": "appliance",
+   "name": "หม้อไฟฟ้าอเนกประสงค์ Kashiwa 4 ลิตร พร้อมซึ้งนึ่ง KW-355",
+   "brand": "Kashiwa",
+   "img": "https://down-zl-th.img.susercontent.com/th-11134207-81ztn-mx3tjhn186j66c.webp",
+   "about": "",
+   "pros": [
+    "ความจุ 4 ลิตร เหมาะกับหลายคน",
+    "ต้ม สุกี้ ชาบู มีซึ้งนึ่งให้"
+   ],
+   "cons": [
+    "บางร้านมีหลายขนาดหรือหลายสี ราคาอาจต่างกัน เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8poVK2JQ7Y",
+     "price": 661,
+     "full": 661,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.18559211518"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/W9NOj1aUc",
+     "price": 545,
+     "full": 545,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.23574983387"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0Jl7iz?t=p-i4cIYct-sIDYhWw",
+     "price": 714,
+     "full": 1090,
+     "mall": true,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 989,
+     "ref": "L4230455107-16690753830"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-29",
+     545
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-29",
+   "updated": "2026-12-29"
   }
  ],
- "exported": "2026-12-29T14:33:01.415Z"
+ "exported": "2026-12-29T14:37:11.890Z"
 }
