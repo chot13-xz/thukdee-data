@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798556018430,
+  "version": 1798556431528,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -23101,7 +23101,285 @@
    "rev": 1798555348761,
    "added": "2026-12-29",
    "updated": "2026-12-29"
+  },
+  {
+   "id": "pt-camel-35",
+   "cat": "appliance",
+   "name": "กระทะไฟฟ้าอเนกประสงค์ Camel 3.5 ลิตร 1350W ทอด ผัด ต้ม นึ่ง 6 เมนู",
+   "brand": "Camel",
+   "img": "https://down-zl-th.img.susercontent.com/th-11134207-81ztg-mfnllukcu80962.webp",
+   "about": "",
+   "pros": [
+    "ทอด ผัด ต้ม ตุ๋น นึ่งได้",
+    "ไฟแรง 1350 วัตต์ เหมาะกับงานทอดและผัด",
+    "เหมาะกับ 4-5 คน"
+   ],
+   "cons": [
+    "บางร้านมีหลายขนาดหรือหลายสี ราคาอาจต่างกัน เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/115e0rqyzV",
+     "price": 488,
+     "full": 488,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.43973274463"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3BA8aoxuUR",
+     "price": 533,
+     "full": 533,
+     "mall": true,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.40323482753"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0JNQKP?t=p-i6RoLfs-sRdpZfs",
+     "price": 519,
+     "full": 1499,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 437,
+     "ref": "L5907757784-25324155432"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0JNkQ9?t=p-i6RUEsZ-sRY8fuq",
+     "price": 539,
+     "full": 1198,
+     "mall": true,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 146,
+     "ref": "L5902965103-25240049640"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-29",
+     488
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "pt-camel-steam2",
+   "cat": "appliance",
+   "name": "หม้อไฟฟ้าอเนกประสงค์ Camel พร้อมชั้นนึ่ง 1000W ทอด ต้ม นึ่ง ปรับไฟ 3 ระดับ",
+   "brand": "Camel",
+   "img": "https://down-zl-th.img.susercontent.com/th-11134207-81ztm-mvfw34sjh0jp51.webp",
+   "about": "",
+   "pros": [
+    "ใช้เป็นกระทะทอด ต้ม และนึ่งได้",
+    "ปรับไฟได้ 3 ระดับ"
+   ],
+   "cons": [
+    "บางร้านมีหลายขนาดหรือหลายสี ราคาอาจต่างกัน เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/BWX1JyxVZ",
+     "price": 301,
+     "full": 301,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000,
+     "ref": "?.22289819611"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5qAtliwLsA",
+     "price": 340,
+     "full": 340,
+     "mall": true,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.25883024801"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0JN8YO?t=p-i60bEQy-sPVqwYR",
+     "price": 329,
+     "full": 899,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1381,
+     "ref": "L5505670616-23374005359"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-29",
+     301
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "pt-camel-16",
+   "cat": "appliance",
+   "name": "หม้อไฟฟ้าอเนกประสงค์ Camel 1.6 ลิตร 300W หุงข้าวได้ 10 ฟังก์ชัน ตั้งเวลาได้",
+   "brand": "Camel",
+   "img": "https://down-zl-th.img.susercontent.com/th-11134207-81zte-mf96u3650hzfbe.webp",
+   "about": "",
+   "pros": [
+    "หุงข้าว ตุ๋น นึ่ง ต้มได้",
+    "ใช้กำลังไฟแค่ 300 วัตต์",
+    "ตั้งเวลาล่วงหน้าได้ 24 ชั่วโมง"
+   ],
+   "cons": [
+    "บางร้านมีหลายขนาดหรือหลายสี ราคาอาจต่างกัน เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4B2fmeghKP",
+     "price": 410,
+     "full": 410,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.43104143162"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1LiUPRhaJZ",
+     "price": 419,
+     "full": 419,
+     "mall": true,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000,
+     "ref": "?.27537410589"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0JNRMn?t=p-i6JgyZs-sQtQJMf",
+     "price": 439,
+     "full": 898,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 330,
+     "ref": "L5787790016-24638423081"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0JNRM4?t=p-i6CgTlA-sQSi9kE",
+     "price": 449,
+     "full": 1000,
+     "mall": true,
+     "shop": "อีกร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 747,
+     "ref": "L5684237200-24243714934"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-29",
+     410
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-29",
+   "updated": "2026-12-29"
+  },
+  {
+   "id": "pt-camel-1l",
+   "cat": "appliance",
+   "name": "หม้อไฟฟ้ามินิ Camel 1 ลิตร หุงข้าว ต้มมาม่า ชาบู",
+   "brand": "Camel",
+   "img": "https://down-zl-th.img.susercontent.com/th-11134207-81ztk-miponewpzdhe2b.webp",
+   "about": "",
+   "pros": [
+    "เล็ก พกพาง่าย เหมาะกับอยู่หอคนเดียว",
+    "หุงข้าวและต้มได้"
+   ],
+   "cons": [
+    "บางร้านมีหลายขนาดหรือหลายสี ราคาอาจต่างกัน เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3LTYn99ese",
+     "price": 263,
+     "full": 263,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.16492157894"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3VmyzRwAVY",
+     "price": 289,
+     "full": 289,
+     "mall": true,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.51403774878"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0JN8Me?t=p-i4yjYZF-sKHnAKV",
+     "price": 269,
+     "full": 599,
+     "mall": false,
+     "shop": "ร้านบน Lazada",
+     "rating": 0,
+     "count": 0,
+     "sold": 1279,
+     "ref": "L4561969129-18585572135"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-29",
+     263
+    ]
+   ],
+   "rev": 1,
+   "added": "2026-12-29",
+   "updated": "2026-12-29"
   }
  ],
- "exported": "2026-12-29T14:53:38.430Z"
+ "exported": "2026-12-29T15:00:31.528Z"
 }
