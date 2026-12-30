@@ -1,11 +1,11 @@
 {
  "site": {
-  "version": 1798649052716,
+  "version": 1798650322243,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
   "showDemo": false,
-  "updated": "2026-12-30",
+  "updated": "2026-12-31",
   "coupons": [
    {
     "plat": "Lazada",
@@ -7126,7 +7126,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/6AnR4r2LVn",
-     "price": 1090,
+     "price": 168,
      "full": 1090,
      "mall": false,
      "shop": "ร้านบน Shopee",
@@ -7148,11 +7148,15 @@
     [
      "2026-12-23",
      1090
+    ],
+    [
+     "2026-12-31",
+     168
     ]
    ],
-   "rev": 1798045097764,
+   "rev": 1798650322242,
    "added": "2026-12-17",
-   "updated": "2026-12-23"
+   "updated": "2026-12-31"
   },
   {
    "id": "s-8ayvsxqknk",
@@ -24762,5 +24766,5 @@
    "updated": "2026-12-30"
   }
  ],
- "exported": "2026-12-30T16:44:12.716Z"
+ "exported": "2026-12-30T17:05:22.243Z"
 }
