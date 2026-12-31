@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798744742668,
+  "version": 1798745390032,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -19325,7 +19325,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OibWP?t=p-i6YyXXB-sSKR9zU",
-     "price": 337,
+     "price": 325,
      "full": 500,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -19359,11 +19359,15 @@
     [
      "2026-12-31",
      337
+    ],
+    [
+     "2027-01-01",
+     325
     ]
    ],
-   "rev": 1798731721442,
+   "rev": 1798745349267,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-jose-3",
@@ -21629,7 +21633,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OiPyK?t=p-iHY2Zl1-s2EEBfRJ",
-     "price": 172,
+     "price": 253,
      "full": 275,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -21685,7 +21689,7 @@
      172
     ]
    ],
-   "rev": 1798744139969,
+   "rev": 1798745351472,
    "added": "2026-12-22",
    "updated": "2027-01-01"
   },
@@ -22905,7 +22909,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkC6l?t=p-i2hOKjN-s9ULUJp",
-     "price": 67,
+     "price": 69,
      "full": 200,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -22943,11 +22947,15 @@
     [
      "2026-12-31",
      65
+    ],
+    [
+     "2027-01-01",
+     65
     ]
    ],
-   "rev": 1798731720342,
+   "rev": 1798745345790,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-shoku-cherry3",
@@ -26291,7 +26299,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQav8?t=p-i5nDQiX-sOejVpx",
-     "price": 168,
+     "price": 160,
      "full": 399,
      "mall": false,
      "shop": "Cleaning Tools · ถัง+ผ้า 5 ผืน",
@@ -26306,11 +26314,15 @@
     [
      "2026-12-31",
      99
+    ],
+    [
+     "2027-01-01",
+     99
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798745338195,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-mop-sj",
@@ -26463,7 +26475,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQawV?t=p-i5icXbx-sOHYFup",
-     "price": 28,
+     "price": 18,
      "full": 72,
      "mall": false,
      "shop": "Hoptech Store TH · เกือบทุกสี",
@@ -26503,11 +26515,15 @@
     [
      "2026-12-31",
      28
+    ],
+    [
+     "2027-01-01",
+     18
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798745338136,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-hanger-ss",
@@ -26567,8 +26583,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQaxt?t=p-i4kK0gW-sIuqGq8",
-     "price": 54,
-     "full": 54,
+     "price": 67,
+     "full": 159,
      "mall": false,
      "shop": "(HT STORE) เอชที สโตร์ ขายส่ง · 40 ซม.",
      "rating": 4.9,
@@ -26580,7 +26596,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQaCy?t=p-i5EV73c-sLcLLSi",
-     "price": 65,
+     "price": 72,
      "full": 112,
      "mall": false,
      "shop": "Oumichu-2 · 40 ซม.",
@@ -26595,11 +26611,15 @@
     [
      "2026-12-31",
      45
+    ],
+    [
+     "2027-01-01",
+     45
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798745338151,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-stove-in1300",
@@ -26657,7 +26677,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQayc?t=p-i30b7c2-sDhNGhX",
-     "price": 459,
+     "price": 422,
      "full": 1290,
      "mall": false,
      "shop": "SMARTHOME Store Mall",
@@ -26669,7 +26689,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQaBi?t=p-i3uuM6I-sEdStij",
-     "price": 459,
+     "price": 422,
      "full": 1590,
      "mall": true,
      "shop": "Smarthome Online Store",
@@ -26683,11 +26703,15 @@
     [
      "2026-12-31",
      459
+    ],
+    [
+     "2027-01-01",
+     422
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798745338163,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-stove-eg1302",
@@ -26770,7 +26794,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQazD?t=p-i2076ss-s62WTHq",
-     "price": 467,
+     "price": 434,
      "full": 489,
      "mall": false,
      "shop": "t.electric2",
@@ -26784,11 +26808,15 @@
     [
      "2026-12-31",
      467
+    ],
+    [
+     "2027-01-01",
+     434
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798745338170,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-seed-chiatai",
@@ -27216,7 +27244,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZ4w?t=p-iHcDd7j-s2EkUpTn",
-     "price": 255,
+     "price": 235,
      "full": 280,
      "mall": true,
      "shop": "Paseo ของใช้ในบ้าน",
@@ -27230,11 +27258,15 @@
     [
      "2026-12-31",
      232
+    ],
+    [
+     "2027-01-01",
+     232
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798745338177,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-tissue-botare",
@@ -27255,7 +27287,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZVK?t=p-i6GhIxV-sS7ZyVq",
-     "price": 126,
+     "price": 129,
      "full": 199,
      "mall": true,
      "shop": "botare-TH · 5 ห่อ",
@@ -27270,11 +27302,15 @@
     [
      "2026-12-31",
      126
+    ],
+    [
+     "2027-01-01",
+     129
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798745338180,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-soap-lux",
@@ -27331,11 +27367,15 @@
     [
      "2026-12-31",
      42
+    ],
+    [
+     "2027-01-01",
+     42
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798745338181,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-soap-flore",
@@ -27417,7 +27457,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZ6y?t=p-i4bjMsH-sMnaHHc",
-     "price": 76,
+     "price": 85,
      "full": 199,
      "mall": false,
      "shop": "FJ-PS · จาน 8\" 6 ใบ",
@@ -27456,11 +27496,15 @@
     [
      "2026-12-31",
      76
+    ],
+    [
+     "2027-01-01",
+     85
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798745338188,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-spoon-korea",
@@ -28043,11 +28087,15 @@
     [
      "2026-12-31",
      22
+    ],
+    [
+     "2027-01-01",
+     22
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798745338195,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-det-hygiene",
@@ -28116,7 +28164,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZKJ?t=p-i3A7Ii8-s2DvTLso",
-     "price": 95,
+     "price": 87,
      "full": 185,
      "mall": true,
      "shop": "Lion",
@@ -28130,11 +28178,15 @@
     [
      "2026-12-31",
      95
+    ],
+    [
+     "2027-01-01",
+     87
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798745338202,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-det-breeze-s",
@@ -28204,7 +28256,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZqv?t=p-i5xtsLy-sPIR5WI",
-     "price": 89,
+     "price": 99,
      "full": 299,
      "mall": false,
      "shop": "New speed · 4 ชั้น",
@@ -28219,11 +28271,15 @@
     [
      "2026-12-31",
      54
+    ],
+    [
+     "2027-01-01",
+     54
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798745338210,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-shoe-steel",
@@ -28322,7 +28378,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZsk?t=p-i3Gwdry-sC05MaG",
-     "price": 35,
+     "price": 29,
      "full": 99,
      "mall": false,
      "shop": "GoodieCup Living · อันเล็ก",
@@ -28337,11 +28393,15 @@
     [
      "2026-12-31",
      35
+    ],
+    [
+     "2027-01-01",
+     29
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798745338217,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-bath-rack",
@@ -29128,5 +29188,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2026-12-31T19:19:02.668Z"
+ "exported": "2026-12-31T19:29:50.032Z"
 }
