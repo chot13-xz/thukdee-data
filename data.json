@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798733946912,
+  "version": 1798734548502,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -26226,8 +26226,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZdm?t=p-i3epqJu-sKMg1DB",
-     "price": 43,
-     "full": 43,
+     "price": 26,
+     "full": 26,
      "mall": false,
      "shop": "We garden shop · 1 กก.",
      "rating": 5,
@@ -26256,7 +26256,7 @@
      25
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798734542213,
    "added": "2026-12-31",
    "updated": "2026-12-31"
   },
@@ -26517,7 +26517,7 @@
      31
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798734548462,
    "added": "2026-12-31",
    "updated": "2026-12-31"
   },
@@ -28071,7 +28071,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQ0Uf?t=p-i2opirl-sJnubUD",
-     "price": 95,
+     "price": 100,
      "full": 199,
      "mall": false,
      "shop": "go ahead-shop · เสื้อ+กางเกง L",
@@ -28114,7 +28114,7 @@
      95
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798734535155,
    "added": "2026-12-31",
    "updated": "2026-12-31"
   },
@@ -28136,7 +28136,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQ0S0?t=p-i5Jp7Ax-s2EPP8eI",
-     "price": 138,
+     "price": 135,
      "full": 399,
      "mall": false,
      "shop": "DreamHome88 · 20 เมตร",
@@ -28150,10 +28150,10 @@
    "history": [
     [
      "2026-12-31",
-     138
+     135
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798734535160,
    "added": "2026-12-31",
    "updated": "2026-12-31"
   },
@@ -28176,8 +28176,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQ0ir?t=p-i5YYRX1-sNRVwj6",
-     "price": 80,
-     "full": 80,
+     "price": 155,
+     "full": 420,
      "mall": false,
      "shop": "LK THAI · 10 เมตร",
      "rating": 4.9,
@@ -28219,10 +28219,10 @@
      68
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798734535168,
    "added": "2026-12-31",
    "updated": "2026-12-31"
   }
  ],
- "exported": "2026-12-31T16:19:06.912Z"
+ "exported": "2026-12-31T16:29:08.502Z"
 }
