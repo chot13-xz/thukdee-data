@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798748942561,
+  "version": 1798750731931,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -2438,7 +2438,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kHAup?t=p-iHls6Ck-s2FJXe9P",
-     "price": 167,
+     "price": 169,
      "full": 498,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -2494,7 +2494,7 @@
      167
     ]
    ],
-   "rev": 1798738156219,
+   "rev": 1798750731453,
    "added": "2026-12-17",
    "updated": "2027-01-01"
   },
@@ -22301,7 +22301,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OioqX?t=p-i4TPtqV-sOlt9y1",
-     "price": 1180,
+     "price": 1299,
      "full": 3999,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -22341,7 +22341,7 @@
      1027
     ]
    ],
-   "rev": 1798736934239,
+   "rev": 1798750731597,
    "added": "2026-12-22",
    "updated": "2027-01-01"
   },
@@ -28642,7 +28642,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZuo?t=p-i2Lj0sf-sD67Xgl",
-     "price": 113,
+     "price": 108,
      "full": 282,
      "mall": false,
      "shop": "Home Best Furniture · ทุกลาย",
@@ -28663,7 +28663,7 @@
      85
     ]
    ],
-   "rev": 1798745931192,
+   "rev": 1798750726285,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -29340,5 +29340,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2026-12-31T20:29:02.561Z"
+ "exported": "2026-12-31T20:58:51.931Z"
 }
