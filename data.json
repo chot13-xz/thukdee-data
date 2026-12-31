@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798737559865,
+  "version": 1798738156247,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -2494,7 +2494,7 @@
      167
     ]
    ],
-   "rev": 1798736934232,
+   "rev": 1798738156219,
    "added": "2026-12-17",
    "updated": "2027-01-01"
   },
@@ -2966,11 +2966,15 @@
     [
      "2026-12-28",
      389
+    ],
+    [
+     "2027-01-01",
+     389
     ]
    ],
-   "rev": 1798433088637,
+   "rev": 1798738144177,
    "added": "2026-12-17",
-   "updated": "2026-12-28"
+   "updated": "2027-01-01"
   },
   {
    "id": "s-5autkzbe7e",
@@ -19615,11 +19619,15 @@
     [
      "2026-12-31",
      695
+    ],
+    [
+     "2027-01-01",
+     695
     ]
    ],
-   "rev": 1798731109203,
+   "rev": 1798738144177,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-torriden-serum",
@@ -21217,7 +21225,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OilBd?t=p-i1dTtw1-s4Jlcpn",
-     "price": 89,
+     "price": 97,
      "full": 115,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -21251,11 +21259,15 @@
     [
      "2026-12-30",
      89
+    ],
+    [
+     "2027-01-01",
+     97
     ]
    ],
-   "rev": 1798605951374,
+   "rev": 1798738154339,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-sam-sauce",
@@ -22117,7 +22129,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0Oiz7E?t=p-i4lhgBL-sJ0t9MQ",
-     "price": 2040,
+     "price": 1897,
      "full": 2190,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -22151,11 +22163,15 @@
     [
      "2026-12-30",
      2040
+    ],
+    [
+     "2027-01-01",
+     1897
     ]
    ],
-   "rev": 1798606572360,
+   "rev": 1798738144138,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-sandisk-128",
@@ -24786,7 +24802,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0Jl37g?t=p-i5lXH7k-sOXtBHC",
-     "price": 749,
+     "price": 698,
      "full": 990,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -24804,11 +24820,15 @@
     [
      "2026-12-30",
      749
+    ],
+    [
+     "2027-01-01",
+     698
     ]
    ],
-   "rev": 1798595169919,
+   "rev": 1798738144146,
    "added": "2026-12-29",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "pt-smarthome-sfp451",
@@ -24841,7 +24861,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0JlVQE?t=p-i5xiyxo-sPHNyVc",
-     "price": 227,
+     "price": 211,
      "full": 990,
      "mall": true,
      "shop": "ร้านบน Lazada",
@@ -24853,7 +24873,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0JlVkb?t=p-i6D8Bow-sQUSG9W",
-     "price": 229,
+     "price": 211,
      "full": 999,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -24871,11 +24891,15 @@
     [
      "2026-12-30",
      199
+    ],
+    [
+     "2027-01-01",
+     199
     ]
    ],
-   "rev": 1798595173786,
+   "rev": 1798738144156,
    "added": "2026-12-29",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "pt-smarthome-sfp800",
@@ -24908,7 +24932,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0JlfPH?t=p-i31OyVv-sAzEoeS",
-     "price": 365,
+     "price": 368,
      "full": 690,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -24926,11 +24950,15 @@
     [
      "2026-12-30",
      365
+    ],
+    [
+     "2027-01-01",
+     368
     ]
    ],
-   "rev": 1798608782491,
+   "rev": 1798738144164,
    "added": "2026-12-29",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "pt-simplus-002",
@@ -25220,7 +25248,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0JNkQ9?t=p-i6RUEsZ-sRY8fuq",
-     "price": 519,
+     "price": 483,
      "full": 1198,
      "mall": true,
      "shop": "อีกร้านบน Lazada",
@@ -25238,11 +25266,15 @@
     [
      "2026-12-30",
      479
+    ],
+    [
+     "2027-01-01",
+     479
     ]
    ],
-   "rev": 1798644296777,
+   "rev": 1798738144171,
    "added": "2026-12-29",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "pt-camel-steam2",
@@ -25367,7 +25399,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0JNRM4?t=p-i6CgTlA-sQSi9kE",
-     "price": 449,
+     "price": 418,
      "full": 1000,
      "mall": true,
      "shop": "อีกร้านบน Lazada",
@@ -25385,11 +25417,15 @@
     [
      "2026-12-30",
      409
+    ],
+    [
+     "2027-01-01",
+     418
     ]
    ],
-   "rev": 1798644312625,
+   "rev": 1798738144177,
    "added": "2026-12-29",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "pt-camel-1l",
@@ -28341,8 +28377,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQ0Rx?t=p-i5aR2po-sPRUy2K",
-     "price": 79,
-     "full": 79,
+     "price": 159,
+     "full": 358,
      "mall": false,
      "shop": "SATAS TOOL · 10 เมตร",
      "rating": 4.9,
@@ -28354,8 +28390,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQ0jq?t=p-i6K6Jem-sQvJUgD",
-     "price": 68,
-     "full": 68,
+     "price": 138,
+     "full": 296,
      "mall": false,
      "shop": "HomeSweetHome5599 · 10 เมตร",
      "rating": 4.9,
@@ -28375,10 +28411,10 @@
      68
     ]
    ],
-   "rev": 1798736934228,
+   "rev": 1798738152876,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   }
  ],
- "exported": "2026-12-31T17:19:19.865Z"
+ "exported": "2026-12-31T17:29:16.247Z"
 }
