@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798744146216,
+  "version": 1798744742668,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -9604,7 +9604,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0jD25p?t=p-i3mlvE6-sE2DZge",
-     "price": 599,
+     "price": 557,
      "full": 800,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -9654,11 +9654,15 @@
     [
      "2026-12-31",
      599
+    ],
+    [
+     "2027-01-01",
+     557
     ]
    ],
-   "rev": 1798731126506,
+   "rev": 1798744740396,
    "added": "2026-12-17",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "s-9kksrcplgd",
@@ -13005,7 +13009,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0jDNYP?t=p-imqTzy-s1VaDTV",
-     "price": 409,
+     "price": 571,
      "full": 698,
      "mall": true,
      "shop": "LazMall",
@@ -13051,11 +13055,15 @@
     [
      "2026-12-31",
      409
+    ],
+    [
+     "2027-01-01",
+     571
     ]
    ],
-   "rev": 1798730936131,
+   "rev": 1798744731291,
    "added": "2026-12-18",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "lz-soganics-refill",
@@ -14007,11 +14015,15 @@
     [
      "2026-12-31",
      119
+    ],
+    [
+     "2027-01-01",
+     119
     ]
    ],
-   "rev": 1798731123253,
+   "rev": 1798744733750,
    "added": "2026-12-18",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "s-4llo1icwia",
@@ -17861,7 +17873,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kt2hl?t=p-i2GrarQ-s7T7YXv",
-     "price": 131,
+     "price": 163,
      "full": 163,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -17903,11 +17915,15 @@
     [
      "2026-12-31",
      131
+    ],
+    [
+     "2027-01-01",
+     163
     ]
    ],
-   "rev": 1798731539117,
+   "rev": 1798744727136,
    "added": "2026-12-20",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "h-kleenex-bu",
@@ -17979,11 +17995,15 @@
     [
      "2026-12-31",
      245
+    ],
+    [
+     "2027-01-01",
+     245
     ]
    ],
-   "rev": 1798731128717,
+   "rev": 1798744742629,
    "added": "2026-12-20",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "h-attack-2100",
@@ -18013,7 +18033,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kt2iI?t=p-i66G2Gg-sPxp8qy",
-     "price": 577,
+     "price": 657,
      "full": 720,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -18055,11 +18075,15 @@
     [
      "2026-12-31",
      577
+    ],
+    [
+     "2027-01-01",
+     657
     ]
    ],
-   "rev": 1798731539117,
+   "rev": 1798744727144,
    "added": "2026-12-20",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "h-vixol-900",
@@ -18127,11 +18151,15 @@
     [
      "2026-12-31",
      49
+    ],
+    [
+     "2027-01-01",
+     49
     ]
    ],
-   "rev": 1798731539117,
+   "rev": 1798744727144,
    "added": "2026-12-20",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "h-glade-auto",
@@ -18161,7 +18189,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kt2Rq?t=p-i2EfPkr-sMT7zS8",
-     "price": 325,
+     "price": 338,
      "full": 399,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -18203,11 +18231,15 @@
     [
      "2026-12-31",
      324
+    ],
+    [
+     "2027-01-01",
+     324
     ]
    ],
-   "rev": 1798731539117,
+   "rev": 1798744727151,
    "added": "2026-12-20",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "h-ars-gold7",
@@ -18325,7 +18357,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kt2QW?t=p-i58j6f4-sLC365u",
-     "price": 286,
+     "price": 285,
      "full": 359,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -18367,11 +18399,15 @@
     [
      "2026-12-31",
      286
+    ],
+    [
+     "2027-01-01",
+     285
     ]
    ],
-   "rev": 1798729927974,
+   "rev": 1798744727154,
    "added": "2026-12-20",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "h-dove-500",
@@ -18443,11 +18479,15 @@
     [
      "2026-12-31",
      155
+    ],
+    [
+     "2027-01-01",
+     155
     ]
    ],
-   "rev": 1798731539117,
+   "rev": 1798744727154,
    "added": "2026-12-20",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "h-lux-450",
@@ -18489,7 +18529,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kt2Pq?t=p-iQ3PBw-sENIfjv",
-     "price": 159,
+     "price": 199,
      "full": 278,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -18531,11 +18571,15 @@
     [
      "2026-12-31",
      159
+    ],
+    [
+     "2027-01-01",
+     161
     ]
    ],
-   "rev": 1798731539117,
+   "rev": 1798744727161,
    "added": "2026-12-20",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "h-benice-400",
@@ -18565,7 +18609,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kt2Ou?t=p-i4HcigA-sQl3cIO",
-     "price": 62,
+     "price": 65,
      "full": 65,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -18603,11 +18647,15 @@
     [
      "2026-12-31",
      62
+    ],
+    [
+     "2027-01-01",
+     65
     ]
    ],
-   "rev": 1798731539117,
+   "rev": 1798744727164,
    "added": "2026-12-20",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "h-rexona-45",
@@ -18637,7 +18685,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kt2N2?t=p-i5KJtVW-sMO3xDU",
-     "price": 139,
+     "price": 179,
      "full": 218,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -18679,11 +18727,15 @@
     [
      "2026-12-31",
      139
+    ],
+    [
+     "2027-01-01",
+     169
     ]
    ],
-   "rev": 1798731539117,
+   "rev": 1798744727166,
    "added": "2026-12-20",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "h-laurier-25",
@@ -18713,7 +18765,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kt2oO?t=p-i5zdLiE-sPR8Tu7",
-     "price": 49,
+     "price": 57,
      "full": 58,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -18755,11 +18807,15 @@
     [
      "2026-12-31",
      49
+    ],
+    [
+     "2027-01-01",
+     49
     ]
    ],
-   "rev": 1798731539117,
+   "rev": 1798744727168,
    "added": "2026-12-20",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "h-babimild-refill",
@@ -18881,7 +18937,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktdGh?t=p-i55k8u6-sKxMy20",
-     "price": 209,
+     "price": 199,
      "full": 219,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -18923,11 +18979,15 @@
     [
      "2026-12-31",
      209
+    ],
+    [
+     "2027-01-01",
+     199
     ]
    ],
-   "rev": 1798729927645,
+   "rev": 1798744727171,
    "added": "2026-12-20",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-yerpall-serum",
@@ -19041,7 +19101,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OiZ4S?t=p-i4GblHP-sLsWn5p",
-     "price": 1640,
+     "price": 1555,
      "full": 3380,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -19075,11 +19135,15 @@
     [
      "2026-12-31",
      1640
+    ],
+    [
+     "2027-01-01",
+     1555
     ]
    ],
-   "rev": 1798731539140,
+   "rev": 1798744727174,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-hh-tint",
@@ -19177,7 +19241,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0Oi0TT?t=p-i6EHkz9-sSOT2G9",
-     "price": 192,
+     "price": 185,
      "full": 250,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -19189,7 +19253,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OibW4?t=p-i6QJgCQ-sRQWaRD",
-     "price": 187,
+     "price": 185,
      "full": 390,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -19223,11 +19287,15 @@
     [
      "2026-12-31",
      187
+    ],
+    [
+     "2027-01-01",
+     185
     ]
    ],
-   "rev": 1798729183184,
+   "rev": 1798744727181,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-jose-2",
@@ -19325,7 +19393,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OibFn?t=p-i6ENigc-s2ECiO1x",
-     "price": 443,
+     "price": 441,
      "full": 500,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -19359,11 +19427,15 @@
     [
      "2026-12-31",
      443
+    ],
+    [
+     "2027-01-01",
+     441
     ]
    ],
-   "rev": 1798731539140,
+   "rev": 1798744727184,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-venita-sun",
@@ -21657,7 +21729,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OilyB?t=p-i2ju93o-s9iEzeP",
-     "price": 219,
+     "price": 212,
      "full": 250,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -21701,7 +21773,7 @@
      172
     ]
    ],
-   "rev": 1798740537834,
+   "rev": 1798744727177,
    "added": "2026-12-22",
    "updated": "2027-01-01"
   },
@@ -23061,7 +23133,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCS9?t=p-i4pobXT-s2EtVhxb",
-     "price": 61,
+     "price": 64,
      "full": 64,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -23097,7 +23169,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZUY?t=p-i2Uxm8Y-s8OonaI",
-     "price": 85,
+     "price": 78,
      "full": 88,
      "mall": true,
      "shop": "Big C",
@@ -23139,11 +23211,15 @@
     [
      "2026-12-31",
      59
+    ],
+    [
+     "2027-01-01",
+     59
     ]
    ],
-   "rev": 1798732379736,
+   "rev": 1798744727189,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-palmolive-500",
@@ -29052,5 +29128,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2026-12-31T19:09:06.216Z"
+ "exported": "2026-12-31T19:19:02.668Z"
 }
