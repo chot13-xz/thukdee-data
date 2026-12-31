@@ -1,11 +1,11 @@
 {
  "site": {
-  "version": 1798736355269,
+  "version": 1798736944531,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
   "showDemo": false,
-  "updated": "2026-12-31",
+  "updated": "2027-01-01",
   "coupons": [
    {
     "plat": "Lazada",
@@ -2438,7 +2438,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kHAup?t=p-iHls6Ck-s2FJXe9P",
-     "price": 182,
+     "price": 167,
      "full": 498,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -2488,11 +2488,15 @@
     [
      "2026-12-31",
      182
+    ],
+    [
+     "2027-01-01",
+     167
     ]
    ],
-   "rev": 1798731539117,
+   "rev": 1798736934232,
    "added": "2026-12-17",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "s-a009vmv553",
@@ -20089,7 +20093,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OiTUD?t=p-iHfJgd5-s2ExkcnR",
-     "price": 189,
+     "price": 199,
      "full": 229,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -20119,11 +20123,15 @@
     [
      "2026-12-30",
      179
+    ],
+    [
+     "2027-01-01",
+     189
     ]
    ],
-   "rev": 1798608169476,
+   "rev": 1798736934242,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-ingu-crystal",
@@ -20153,7 +20161,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0Oi640?t=p-i5xNhDc-s2FVwAPR",
-     "price": 789,
+     "price": 780,
      "full": 839,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -20187,11 +20195,15 @@
     [
      "2026-12-31",
      789
+    ],
+    [
+     "2027-01-01",
+     780
     ]
    ],
-   "rev": 1798729183184,
+   "rev": 1798736934245,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-plantnery-toner",
@@ -20221,7 +20233,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0Oi6CT?t=p-i18i4r5-sR0KLaS",
-     "price": 169,
+     "price": 155,
      "full": 290,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -20251,11 +20263,15 @@
     [
      "2026-12-30",
      169
+    ],
+    [
+     "2027-01-01",
+     155
     ]
    ],
-   "rev": 1798592756718,
+   "rev": 1798736934247,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-hongthai-jar",
@@ -20315,11 +20331,15 @@
     [
      "2026-12-30",
      30
+    ],
+    [
+     "2027-01-01",
+     30
     ]
    ],
-   "rev": 1798593347978,
+   "rev": 1798736934247,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-poysian-6",
@@ -21625,7 +21645,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OioqX?t=p-i4TPtqV-sOlt9y1",
-     "price": 1019,
+     "price": 1180,
      "full": 3999,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -21659,11 +21679,15 @@
     [
      "2026-12-30",
      1019
+    ],
+    [
+     "2027-01-01",
+     1027
     ]
    ],
-   "rev": 1798577098769,
+   "rev": 1798736934239,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-tapo-c200",
@@ -22313,7 +22337,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkC6r?t=p-iHGsbT-sQdZ6n",
-     "price": 236,
+     "price": 297,
      "full": 354,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -22347,11 +22371,15 @@
     [
      "2026-12-30",
      236
+    ],
+    [
+     "2027-01-01",
+     236
     ]
    ],
-   "rev": 1798593363514,
+   "rev": 1798736934250,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-protex-refill2",
@@ -22381,7 +22409,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkChT?t=p-iQ5xKT-sohYEd",
-     "price": 115,
+     "price": 106,
      "full": 250,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -22415,11 +22443,15 @@
     [
      "2026-12-30",
      113
+    ],
+    [
+     "2027-01-01",
+     106
     ]
    ],
-   "rev": 1798593357410,
+   "rev": 1798736934252,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-parrot-4",
@@ -22637,7 +22669,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCiC?t=p-i5zKnGh-sPPeYcR",
-     "price": 99,
+     "price": 109,
      "full": 112,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -22683,11 +22715,15 @@
     [
      "2026-12-30",
      99
+    ],
+    [
+     "2027-01-01",
+     99
     ]
    ],
-   "rev": 1798607154220,
+   "rev": 1798736934257,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-biore-moist",
@@ -22717,7 +22753,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCRW?t=p-i5zLAb7-sPPeZCN",
-     "price": 99,
+     "price": 109,
      "full": 112,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -22751,11 +22787,15 @@
     [
      "2026-12-30",
      99
+    ],
+    [
+     "2027-01-01",
+     99
     ]
    ],
-   "rev": 1798580730455,
+   "rev": 1798736934255,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-benice-peach",
@@ -24081,7 +24121,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCo9?t=p-iERE3j-sLpxNM",
-     "price": 191,
+     "price": 171,
      "full": 218,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -24127,11 +24167,15 @@
     [
      "2026-12-30",
      169
+    ],
+    [
+     "2027-01-01",
+     169
     ]
    ],
-   "rev": 1798607160429,
+   "rev": 1798736934259,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-nivea-bright2",
@@ -27752,7 +27796,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZCC?t=p-i5flGBR-sRevJli",
-     "price": 25,
+     "price": 13,
      "full": 30,
      "mall": false,
      "shop": "BLIVO · สเปรย์ 1 ขวด",
@@ -27767,11 +27811,15 @@
     [
      "2026-12-31",
      19
+    ],
+    [
+     "2027-01-01",
+     13
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798736938412,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-mat-greenforst",
@@ -27802,7 +27850,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZBZ?t=p-i2fQqs2-sGWXvB0",
-     "price": 29,
+     "price": 31,
      "full": 69,
      "mall": true,
      "shop": "Greenforst",
@@ -27816,11 +27864,15 @@
     [
      "2026-12-31",
      29
+    ],
+    [
+     "2027-01-01",
+     31
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798736944228,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-mat-foam",
@@ -27914,7 +27966,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQ0Zg?t=p-i18XIJs-s2WtT8Q",
-     "price": 19,
+     "price": 20,
      "full": 56,
      "mall": true,
      "shop": "Greenforst · เล็ก",
@@ -27929,11 +27981,15 @@
     [
      "2026-12-31",
      19
+    ],
+    [
+     "2027-01-01",
+     20
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798736942292,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-box-wheel",
@@ -28017,7 +28073,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQ03c?t=p-i6HZWSK-sQluvkm",
-     "price": 48,
+     "price": 49,
      "full": 99,
      "mall": false,
      "shop": "SAMCHANG",
@@ -28031,11 +28087,15 @@
     [
      "2026-12-31",
      48
+    ],
+    [
+     "2027-01-01",
+     49
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798736944492,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-rain-coat",
@@ -28148,11 +28208,15 @@
     [
      "2026-12-31",
      95
+    ],
+    [
+     "2027-01-01",
+     100
     ]
    ],
-   "rev": 1798734535155,
+   "rev": 1798736934221,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-hose-set",
@@ -28212,7 +28276,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQ0ir?t=p-i5YYRX1-sNRVwj6",
-     "price": 155,
+     "price": 160,
      "full": 420,
      "mall": false,
      "shop": "LK THAI · 10 เมตร",
@@ -28253,12 +28317,16 @@
     [
      "2026-12-31",
      68
+    ],
+    [
+     "2027-01-01",
+     68
     ]
    ],
-   "rev": 1798734535168,
+   "rev": 1798736934228,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   }
  ],
- "exported": "2026-12-31T16:59:15.269Z"
+ "exported": "2026-12-31T17:09:04.531Z"
 }
