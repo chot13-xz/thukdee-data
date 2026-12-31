@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798747147210,
+  "version": 1798747751838,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -29276,7 +29276,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQ0ir?t=p-i5YYRX1-sNRVwj6",
-     "price": 160,
+     "price": 154,
      "full": 420,
      "mall": false,
      "shop": "LK THAI · 10 เมตร",
@@ -29323,10 +29323,10 @@
      68
     ]
    ],
-   "rev": 1798738152876,
+   "rev": 1798747735132,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   }
  ],
- "exported": "2026-12-31T19:59:07.210Z"
+ "exported": "2026-12-31T20:09:11.838Z"
 }
