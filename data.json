@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798741151158,
+  "version": 1798741780945,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -2628,7 +2628,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0jwMwD?t=p-iHeHXQE-s2EqofOL",
-     "price": 647,
+     "price": 677,
      "full": 1269,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -2682,11 +2682,15 @@
     [
      "2026-12-31",
      459
+    ],
+    [
+     "2027-01-01",
+     459
     ]
    ],
-   "rev": 1798731711149,
+   "rev": 1798741729172,
    "added": "2026-12-17",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "s-8vblidql13",
@@ -7764,7 +7768,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktbEV?t=p-i6MhySA-sR6NUgf",
-     "price": 1590,
+     "price": 1463,
      "full": 1890,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -7822,11 +7826,15 @@
     [
      "2026-12-30",
      1590
+    ],
+    [
+     "2027-01-01",
+     1463
     ]
    ],
-   "rev": 1798578269464,
+   "rev": 1798741729143,
    "added": "2026-12-17",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "s-8pocg4wdo8",
@@ -7970,11 +7978,15 @@
     [
      "2026-12-30",
      643
+    ],
+    [
+     "2027-01-01",
+     643
     ]
    ],
-   "rev": 1798578269464,
+   "rev": 1798741729143,
    "added": "2026-12-17",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "s-80f5gyan7t",
@@ -8004,7 +8016,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0ktbwX?t=p-i5qo9ks-sPAddud",
-     "price": 849,
+     "price": 899,
      "full": 999,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -8074,11 +8086,15 @@
     [
      "2026-12-30",
      690
+    ],
+    [
+     "2027-01-01",
+     690
     ]
    ],
-   "rev": 1798578269464,
+   "rev": 1798741729152,
    "added": "2026-12-17",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "s-9fnjfdsf32",
@@ -18681,7 +18697,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OianM?t=p-i2Y5Y6q-sSk1OPP",
-     "price": 299,
+     "price": 275,
      "full": 390,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -18721,7 +18737,7 @@
      250
     ]
    ],
-   "rev": 1798739940183,
+   "rev": 1798741738286,
    "added": "2026-12-22",
    "updated": "2027-01-01"
   },
@@ -19465,7 +19481,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0Oidsp?t=p-i25KdfI-s6a0CnA",
-     "price": 519,
+     "price": 597,
      "full": 850,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -19511,11 +19527,15 @@
     [
      "2026-12-31",
      519
+    ],
+    [
+     "2027-01-01",
+     595
     ]
    ],
-   "rev": 1798736337119,
+   "rev": 1798741729170,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-cosrx-snail",
@@ -19953,7 +19973,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OiUUZ?t=p-iNKJrL-sjSdZB",
-     "price": 1103,
+     "price": 1250,
      "full": 2100,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -19965,7 +19985,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OiU55?t=p-in08Nv-sLGGlxG",
-     "price": 1200,
+     "price": 1371,
      "full": 2100,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -19999,11 +20019,15 @@
     [
      "2026-12-30",
      1103
+    ],
+    [
+     "2027-01-01",
+     1200
     ]
    ],
-   "rev": 1798577704842,
+   "rev": 1798741729160,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-eucerin-cc",
@@ -21961,7 +21985,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OiLt8?t=p-ighkRD-s1JjP0b",
-     "price": 790,
+     "price": 819,
      "full": 819,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -21995,11 +22019,15 @@
     [
      "2026-12-30",
      679
+    ],
+    [
+     "2027-01-01",
+     679
     ]
    ],
-   "rev": 1798578289404,
+   "rev": 1798741729162,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-eloop-e57",
@@ -22079,11 +22107,15 @@
     [
      "2026-12-31",
      959
+    ],
+    [
+     "2027-01-01",
+     959
     ]
    ],
-   "rev": 1798729903130,
+   "rev": 1798741729162,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-jbl-go4",
@@ -22113,7 +22145,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0Oiqlx?t=p-i5fFyC8-sO412f9",
-     "price": 1790,
+     "price": 1665,
      "full": 2190,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -22163,11 +22195,15 @@
     [
      "2026-12-31",
      1449
+    ],
+    [
+     "2027-01-01",
+     1449
     ]
    ],
-   "rev": 1798729903150,
+   "rev": 1798741729165,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-casio-f91w",
@@ -22197,7 +22233,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OireQ?t=p-iyjQMf-s1yTmpa",
-     "price": 603,
+     "price": 635,
      "full": 720,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -22235,11 +22271,15 @@
     [
      "2026-12-31",
      603
+    ],
+    [
+     "2027-01-01",
+     635
     ]
    ],
-   "rev": 1798729903150,
+   "rev": 1798741729179,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-masaru-cd204",
@@ -22269,7 +22309,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OiIOI?t=p-i5teUwG-sR2zRus",
-     "price": 719,
+     "price": 661,
      "full": 1498,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -22281,7 +22321,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0Ois81?t=p-i60oVZP-sR3ID42",
-     "price": 719,
+     "price": 669,
      "full": 999,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -22315,11 +22355,15 @@
     [
      "2026-12-30",
      719
+    ],
+    [
+     "2027-01-01",
+     661
     ]
    ],
-   "rev": 1798649052666,
+   "rev": 1798741729177,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-crocs-classic",
@@ -23297,7 +23341,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCQT?t=p-iHbuV7P-s2EjD9Xk",
-     "price": 102,
+     "price": 93,
      "full": 102,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -23327,11 +23371,15 @@
     [
      "2026-12-30",
      101
+    ],
+    [
+     "2027-01-01",
+     93
     ]
    ],
-   "rev": 1798585560022,
+   "rev": 1798741729167,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-sunsilk-2",
@@ -24771,11 +24819,15 @@
     [
      "2026-12-30",
      80
+    ],
+    [
+     "2027-01-01",
+     80
     ]
    ],
-   "rev": 1798568573844,
+   "rev": 1798741729179,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-duck-900",
@@ -25251,7 +25303,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0JljT2?t=p-i6YNhlK-sSFvPO6",
-     "price": 649,
+     "price": 629,
      "full": 909,
      "mall": true,
      "shop": "ร้านบน Lazada",
@@ -25269,11 +25321,15 @@
     [
      "2026-12-30",
      564
+    ],
+    [
+     "2027-01-01",
+     564
     ]
    ],
-   "rev": 1798643116078,
+   "rev": 1798741739197,
    "added": "2026-12-29",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "pt-simplus-009",
@@ -25324,11 +25380,15 @@
     [
      "2026-12-30",
      582
+    ],
+    [
+     "2027-01-01",
+     582
     ]
    ],
-   "rev": 1798642521025,
+   "rev": 1798741739755,
    "added": "2026-12-29",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "pt-simplus-013",
@@ -28680,5 +28740,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2026-12-31T18:19:11.158Z"
+ "exported": "2026-12-31T18:29:40.945Z"
 }
