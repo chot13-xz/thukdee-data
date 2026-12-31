@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798746547915,
+  "version": 1798747147210,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -11974,11 +11974,15 @@
     [
      "2026-12-31",
      58
+    ],
+    [
+     "2027-01-01",
+     58
     ]
    ],
-   "rev": 1798736337119,
+   "rev": 1798747133151,
    "added": "2026-12-17",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "s-6vqhughemq",
@@ -19777,7 +19781,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0Oid0c?t=p-iHi1gyX-s2F6l8ed",
-     "price": 890,
+     "price": 930,
      "full": 1490,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -19811,11 +19815,15 @@
     [
      "2026-12-31",
      745
+    ],
+    [
+     "2027-01-01",
+     745
     ]
    ],
-   "rev": 1798736337119,
+   "rev": 1798747133168,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-anua-toner",
@@ -19941,7 +19949,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OiWKC?t=p-i3HDbRy-sC1fik6",
-     "price": 379,
+     "price": 352,
      "full": 620,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -19953,7 +19961,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0Oi3Qy?t=p-i5JjpO7-sMHJ2ct",
-     "price": 550,
+     "price": 512,
      "full": 620,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -19987,11 +19995,15 @@
     [
      "2026-12-31",
      379
+    ],
+    [
+     "2027-01-01",
+     352
     ]
    ],
-   "rev": 1798736337119,
+   "rev": 1798747133180,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-boj-sun",
@@ -20269,7 +20281,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0Oif6S?t=p-i5RqFIS-sMzBXPf",
-     "price": 619,
+     "price": 655,
      "full": 990,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -20303,11 +20315,15 @@
     [
      "2026-12-31",
      619
+    ],
+    [
+     "2027-01-01",
+     619
     ]
    ],
-   "rev": 1798736337119,
+   "rev": 1798747133186,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-bioderma-2",
@@ -20505,7 +20521,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0Oig8r?t=p-i43hgac-sLtPqyv",
-     "price": 199,
+     "price": 219,
      "full": 249,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -20551,11 +20567,15 @@
     [
      "2026-12-31",
      199
+    ],
+    [
+     "2027-01-01",
+     199
     ]
    ],
-   "rev": 1798729183184,
+   "rev": 1798747133194,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-bnb-steel",
@@ -20585,7 +20605,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OiTZ9?t=p-i6FRFcV-sQeXFRh",
-     "price": 195,
+     "price": 219,
      "full": 249,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -20619,11 +20639,15 @@
     [
      "2026-12-31",
      175
+    ],
+    [
+     "2027-01-01",
+     175
     ]
    ],
-   "rev": 1798736337119,
+   "rev": 1798747133201,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-bnb-lily",
@@ -26524,7 +26548,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQaxM?t=p-i6A4eT1-sQFwxNq",
-     "price": 30,
+     "price": 26,
      "full": 87,
      "mall": true,
      "shop": "อิมิโล · ทุกสี",
@@ -26545,7 +26569,7 @@
      18
     ]
    ],
-   "rev": 1798745338136,
+   "rev": 1798747147196,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -26779,8 +26803,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQazn?t=p-i2sogT5-sAMRmSe",
-     "price": 659,
-     "full": 659,
+     "price": 657,
+     "full": 1290,
      "mall": false,
      "shop": "SMARTHOME Store Mall",
      "rating": 4.8,
@@ -26793,11 +26817,15 @@
     [
      "2026-12-31",
      441
+    ],
+    [
+     "2027-01-01",
+     441
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798747139903,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-stove-wpa",
@@ -26887,8 +26915,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZaN?t=p-i5GMEFk-sLsdos5",
-     "price": 12,
-     "full": 12,
+     "price": 8,
+     "full": 8,
      "mall": false,
      "shop": "เมล็ดพันธุ์ ผักสวนครัว · เกือบทุกชนิด",
      "rating": 5,
@@ -26914,11 +26942,15 @@
     [
      "2026-12-31",
      12
+    ],
+    [
+     "2027-01-01",
+     8
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798747146793,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-seed-salad",
@@ -29296,5 +29328,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2026-12-31T19:49:07.915Z"
+ "exported": "2026-12-31T19:59:07.210Z"
 }
