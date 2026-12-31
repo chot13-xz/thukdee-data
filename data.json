@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798756927868,
+  "version": 1798757531635,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -21861,7 +21861,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OilBd?t=p-i1dTtw1-s4Jlcpn",
-     "price": 97,
+     "price": 105,
      "full": 115,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -21901,7 +21901,7 @@
      97
     ]
    ],
-   "rev": 1798738154339,
+   "rev": 1798757528663,
    "added": "2026-12-22",
    "updated": "2027-01-01"
   },
@@ -24557,7 +24557,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/30qWuu9LMX",
-     "price": 185,
+     "price": 190,
      "full": 207,
      "mall": true,
      "shop": "ร้านบน Shopee",
@@ -24609,7 +24609,7 @@
      163
     ]
    ],
-   "rev": 1798738745165,
+   "rev": 1798757522621,
    "added": "2026-12-22",
    "updated": "2027-01-01"
   },
@@ -26604,8 +26604,8 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/7KzkmWjAM1",
-     "price": 59,
-     "full": 169,
+     "price": 52,
+     "full": 109,
      "mall": false,
      "shop": "ร้านบน Shopee · 40 ซม.",
      "rating": 0,
@@ -26677,7 +26677,7 @@
      45
     ]
    ],
-   "rev": 1798745338151,
+   "rev": 1798757529716,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -28846,7 +28846,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/2BHedcZWOd",
-     "price": 31,
+     "price": 33,
      "full": 238,
      "mall": true,
      "shop": "ร้านบน Shopee",
@@ -28878,7 +28878,7 @@
      31
     ]
    ],
-   "rev": 1798755469708,
+   "rev": 1798757509133,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -28954,7 +28954,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/2BHedemBgK",
-     "price": 21,
+     "price": 22,
      "full": 57,
      "mall": true,
      "shop": "ร้านบน Shopee",
@@ -28999,7 +28999,7 @@
      20
     ]
    ],
-   "rev": 1798755480800,
+   "rev": 1798757509141,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -29313,7 +29313,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQ0Rx?t=p-i5aR2po-sPRUy2K",
-     "price": 159,
+     "price": 153,
      "full": 358,
      "mall": false,
      "shop": "SATAS TOOL · 10 เมตร",
@@ -29347,10 +29347,10 @@
      68
     ]
    ],
-   "rev": 1798747735132,
+   "rev": 1798757520206,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   }
  ],
- "exported": "2026-12-31T22:42:07.868Z"
+ "exported": "2026-12-31T22:52:11.635Z"
 }
