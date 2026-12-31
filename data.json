@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798731163118,
+  "version": 1798731465231,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -2390,8 +2390,7 @@
      "count": 0,
      "sold": 2000,
      "ref": "1810830930.40033835453",
-     "gone": true,
-     "goneHits": 2
+     "gone": true
     },
     {
      "plat": "Shopee",
@@ -2404,8 +2403,7 @@
      "count": 0,
      "sold": 2000,
      "ref": "1937806938.54922181184",
-     "gone": true,
-     "goneHits": 1
+     "gone": true
     },
     {
      "plat": "Lazada",
@@ -2966,7 +2964,6 @@
      "count": 0,
      "sold": 7000,
      "ref": "65302368.27326070522",
-     "goneHits": 2,
      "gone": true
     },
     {
@@ -6184,8 +6181,7 @@
      "count": 0,
      "sold": 662,
      "ref": "1928975152.45421585872",
-     "gone": true,
-     "goneHits": 2
+     "gone": true
     }
    ],
    "history": [
@@ -10590,8 +10586,7 @@
      "count": 0,
      "sold": 8000,
      "ref": "1770934058.58058331284",
-     "gone": true,
-     "goneHits": 2
+     "gone": true
     },
     {
      "plat": "Shopee",
@@ -10676,8 +10671,7 @@
      "count": 0,
      "sold": 10000,
      "ref": "1770934058.56008331519",
-     "gone": true,
-     "goneHits": 2
+     "gone": true
     },
     {
      "plat": "Lazada",
@@ -12066,8 +12060,7 @@
      "count": 0,
      "sold": 4000,
      "ref": "1937806938.57472205993",
-     "gone": true,
-     "goneHits": 1
+     "gone": true
     },
     {
      "plat": "Lazada",
@@ -12797,7 +12790,7 @@
    "cat": "home",
    "name": "น้ำยาซักผ้าแคปซูล Breeze",
    "brand": "Breeze",
-   "img": "https://filebroker-cdn.lazada.co.th/kf/S676e0e7db0c84daa81592909ce05c6f9o.jpg",
+   "img": "",
    "about": "",
    "pros": [],
    "cons": [],
@@ -15762,8 +15755,7 @@
      "count": 0,
      "sold": 726,
      "ref": "1937806938.54322164554",
-     "gone": true,
-     "goneHits": 2
+     "gone": true
     },
     {
      "plat": "Lazada",
@@ -15856,8 +15848,7 @@
      "count": 0,
      "sold": 4000,
      "ref": "1937806938.57672200723",
-     "gone": true,
-     "goneHits": 2
+     "gone": true
     }
    ],
    "history": [
@@ -16018,8 +16009,7 @@
      "count": 0,
      "sold": 166,
      "ref": "1937806934.48971104994",
-     "gone": true,
-     "goneHits": 2
+     "gone": true
     },
     {
      "plat": "Shopee",
@@ -16032,8 +16022,7 @@
      "count": 0,
      "sold": 72,
      "ref": "1937806938.52971638255",
-     "gone": true,
-     "goneHits": 1
+     "gone": true
     }
    ],
    "history": [
@@ -16133,8 +16122,7 @@
      "rating": 0,
      "count": 0,
      "sold": 0,
-     "ref": "1793475159.45408962400",
-     "goneHits": 1
+     "ref": "1793475159.45408962400"
     }
    ],
    "history": [
@@ -18998,8 +18986,7 @@
      "rating": 0,
      "count": 0,
      "sold": 676,
-     "ref": "1938010082.40236628931",
-     "goneHits": 1
+     "ref": "1938010082.40236628931"
     },
     {
      "plat": "Lazada",
@@ -22360,6 +22347,42 @@
      "count": 0,
      "sold": 1783,
      "ref": "L5495671347-23317684606"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/40jIoaZ8PO",
+     "price": 59,
+     "full": 68,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.25255107991"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZUY?t=p-i2Uxm8Y-s8OonaI",
+     "price": 85,
+     "full": 88,
+     "mall": true,
+     "shop": "Big C",
+     "rating": 5,
+     "count": 2711,
+     "sold": 8900,
+     "ref": "L2289802138-7695801726"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZ5Q?t=p-i5xvZ7B-sPIXdXx",
+     "price": 69,
+     "full": 79,
+     "mall": false,
+     "shop": "ET Beauty",
+     "rating": 5,
+     "count": 1620,
+     "sold": 3400,
+     "ref": "L5466187665-23177311693"
     }
    ],
    "history": [
@@ -22380,7 +22403,7 @@
      61
     ]
    ],
-   "rev": 1798593965136,
+   "rev": 1798731428108,
    "added": "2026-12-22",
    "updated": "2026-12-30"
   },
@@ -25200,7 +25223,3912 @@
    "rev": 1798644315679,
    "added": "2026-12-29",
    "updated": "2026-12-30"
+  },
+  {
+   "id": "dm-mop-spin",
+   "cat": "home",
+   "name": "ไม้ถูพื้นพร้อมถังปั่นสแตนเลส ครบชุด ผ้าไมโครไฟเบอร์",
+   "brand": "",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztf-mn14s1xi0o3n65.webp",
+   "about": "",
+   "pros": [
+    "ได้ทั้งไม้ ถังปั่น และผ้าม็อบ",
+    "ปั่นแห้งในถัง ไม่ต้องใช้มือบิด"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3qPsc3oMTl",
+     "price": 98,
+     "full": 200,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000,
+     "ref": "?.29012408368"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/gSqqFCW1q",
+     "price": 135,
+     "full": 281,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.57800782241"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4VfZPIBG7d",
+     "price": 147,
+     "full": 327,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.28758853686"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQaF1?t=p-i11O32r-sPJnkJG",
+     "price": 99,
+     "full": 189,
+     "mall": true,
+     "shop": "BIN BIN MALL",
+     "rating": 4.7,
+     "count": 11120,
+     "sold": 90200,
+     "ref": "L936640749-23195927274"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQav4?t=p-i4YiWne-sPJnVC8",
+     "price": 108,
+     "full": 299,
+     "mall": true,
+     "shop": "FlyingCat OfficiaI Store",
+     "rating": 4.8,
+     "count": 23705,
+     "sold": 79100,
+     "ref": "L4177539270-23195869172"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQav8?t=p-i5nDQiX-sOejVpx",
+     "price": 168,
+     "full": 399,
+     "mall": false,
+     "shop": "Cleaning Tools",
+     "rating": 4.9,
+     "count": 9546,
+     "sold": 27400,
+     "ref": "L5307905593-22589088553"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     98
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-mop-sj",
+   "cat": "home",
+   "name": "ไม้ถูพื้นพร้อมถังรีดน้ำ SJ EASY MOP ซักและรีดในตัว",
+   "brand": "SJ",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81zth-mwcjvbuvfa4q75.webp",
+   "about": "",
+   "pros": [
+    "ซักน้ำและรีดน้ำในถังเดียว",
+    "ร้าน Mall"
+   ],
+   "cons": [
+    "มีหลายรุ่น เช็กรุ่นในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6fk3zHPu4B",
+     "price": 280,
+     "full": 350,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.19345892993"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/115hErXJWy",
+     "price": 320,
+     "full": 400,
+     "mall": true,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.18245897275"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     280
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-mop-bw",
+   "cat": "home",
+   "name": "ไม้ถูพื้นแบบรีดน้ำ Blue Whale หมุน 360 องศา",
+   "brand": "Blue Whale",
+   "img": "https://th-live-01.slatic.net/p/e0430a33bba8ed8d0564829a8f4a1c2e.png",
+   "about": "",
+   "pros": [
+    "รีดน้ำในตัว ไม่ต้องมีถังปั่น"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQaEb?t=p-i3MuSmf-sKlVg8l",
+     "price": 57,
+     "full": 129,
+     "mall": false,
+     "shop": "Blue Whale Healthy Lifestyle",
+     "rating": 4.9,
+     "count": 10453,
+     "sold": 33300,
+     "ref": "L3086934905-19024694591"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     57
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-hanger-sil",
+   "cat": "home",
+   "name": "ไม้แขวนเสื้อเคลือบซิลิโคน กันลื่น แพ็ก 10 ชิ้น",
+   "brand": "",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7ra0t-mcd0f4saaxv78b.webp",
+   "about": "",
+   "pros": [
+    "เคลือบกันลื่น เสื้อไม่หล่น",
+    "เฉลี่ยชิ้นละไม่กี่บาท"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9ph5l7I39O",
+     "price": 25,
+     "full": 60,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.25940095529"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5LEgOrGu3c",
+     "price": 24,
+     "full": 60,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000,
+     "ref": "?.50105665623"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1DA33rubM",
+     "price": 29,
+     "full": 29,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 649,
+     "ref": "?.24974267323"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQawV?t=p-i5icXbx-sOHYFup",
+     "price": 18,
+     "full": 72,
+     "mall": false,
+     "shop": "Hoptech Store TH",
+     "rating": 5,
+     "count": 39347,
+     "sold": 177200,
+     "ref": "L5240008613-22246550015"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQax5?t=p-i5bIZ1Q-sNeSQ4l",
+     "price": 29,
+     "full": 50,
+     "mall": false,
+     "shop": "super baby",
+     "rating": 5,
+     "count": 19610,
+     "sold": 112300,
+     "ref": "L5131813124-21668881999"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQaxM?t=p-i6A4eT1-sQFwxNq",
+     "price": 26,
+     "full": 87,
+     "mall": true,
+     "shop": "อิมิโล",
+     "rating": 5,
+     "count": 9542,
+     "sold": 47100,
+     "ref": "L5645669223-24055149970"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     18
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-hanger-ss",
+   "cat": "home",
+   "name": "ไม้แขวนเสื้อสแตนเลส ลวดหนา แพ็ก 10 ชิ้น",
+   "brand": "",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7rasi-m6jvu0vi39o5de.webp",
+   "about": "",
+   "pros": [
+    "สแตนเลส แขวนผ้าเปียกได้"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7KzkmWjAM1",
+     "price": 52,
+     "full": 149,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 829,
+     "ref": "?.5291021041"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8VBiAfriXq",
+     "price": 45,
+     "full": 105,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 712,
+     "ref": "?.1447399176"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2gDvDxw3lB",
+     "price": 55,
+     "full": 55,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.57307152085"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQaxt?t=p-i4kK0gW-sIuqGq8",
+     "price": 67,
+     "full": 159,
+     "mall": false,
+     "shop": "(HT STORE) เอชที สโตร์ ขายส่ง",
+     "rating": 4.9,
+     "count": 8484,
+     "sold": 63100,
+     "ref": "L4349011980-17330323584"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQaCy?t=p-i5EV73c-sLcLLSi",
+     "price": 72,
+     "full": 112,
+     "mall": false,
+     "shop": "Oumichu-2",
+     "rating": 5,
+     "count": 8738,
+     "sold": 38200,
+     "ref": "L4794948164-19805377632"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     45
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-stove-in1300",
+   "cat": "appliance",
+   "name": "เตาแม่เหล็กไฟฟ้า Smarthome IN-1300 พร้อมหม้อและฝาแก้ว",
+   "brand": "Smarthome",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7r98r-lp1v3wfh5k72bf.webp",
+   "about": "",
+   "pros": [
+    "แถมหม้อพร้อมฝาแก้ว",
+    "รับประกัน 3 ปี"
+   ],
+   "cons": [
+    "หอพักบางแห่งห้ามใช้เตาไฟฟ้า เช็กกฎหอก่อนซื้อ",
+    "ต้องใช้กับหม้อก้นแม่เหล็กเท่านั้น"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8poYZKKMzb",
+     "price": 490,
+     "full": 1000,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.23448817447"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/50bq0yHrtk",
+     "price": 490,
+     "full": 1000,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.10519866919"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5LEgPaXmn5",
+     "price": 488,
+     "full": 1084,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.1914216155"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQayc?t=p-i30b7c2-sDhNGhX",
+     "price": 459,
+     "full": 1290,
+     "mall": false,
+     "shop": "SMARTHOME Store Mall",
+     "rating": 4.9,
+     "count": 4773,
+     "sold": 15400,
+     "ref": "L2757245898-12550655011"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQaBi?t=p-i3uuM6I-sEdStij",
+     "price": 459,
+     "full": 1590,
+     "mall": true,
+     "shop": "Smarthome Online Store",
+     "rating": 4.9,
+     "count": 1821,
+     "sold": 5100,
+     "ref": "L3589304638-13409024129"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     459
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-stove-eg1302",
+   "cat": "appliance",
+   "name": "เตาไฟฟ้าปิ้งย่างพร้อมหม้อชาบู Smarthome SM-EG1302 1300W",
+   "brand": "Smarthome",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7qul5-ljcebfwcimxde1.webp",
+   "about": "",
+   "pros": [
+    "ปิ้งย่างและต้มในเครื่องเดียว"
+   ],
+   "cons": [
+    "หอพักบางแห่งห้ามใช้เตาไฟฟ้า เช็กกฎหอก่อนซื้อ"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/Lq0SOLCIf",
+     "price": 479,
+     "full": 1089,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000,
+     "ref": "?.23974053951"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9KkpAwaZMg",
+     "price": 441,
+     "full": 980,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 106,
+     "ref": "?.12613449408"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQazn?t=p-i2sogT5-sAMRmSe",
+     "price": 609,
+     "full": 1290,
+     "mall": false,
+     "shop": "SMARTHOME Store Mall",
+     "rating": 4.8,
+     "count": 128,
+     "sold": 773,
+     "ref": "L2642267459-9493028856"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     441
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-stove-wpa",
+   "cat": "appliance",
+   "name": "เตาแม่เหล็กไฟฟ้า Ceflar/Smarthome WPA-2009 1200W",
+   "brand": "Ceflar",
+   "img": "https://th-live-01.slatic.net/p/0d495de1458aef5a3496076594a25c75.jpg",
+   "about": "",
+   "pros": [
+    "กำลังไฟ 1200 วัตต์"
+   ],
+   "cons": [
+    "หอพักบางแห่งห้ามใช้เตาไฟฟ้า เช็กกฎหอก่อนซื้อ",
+    "ต้องใช้กับหม้อก้นแม่เหล็กเท่านั้น"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQazD?t=p-i2076ss-s62WTHq",
+     "price": 467,
+     "full": 489,
+     "mall": false,
+     "shop": "t.electric2",
+     "rating": 4.8,
+     "count": 870,
+     "sold": 3700,
+     "ref": "L1833960426-5534088742"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     467
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-seed-chiatai",
+   "cat": "home",
+   "name": "เมล็ดผักเจียไต๋ แบบซอง เลือกชนิดได้",
+   "brand": "เจียไต๋",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81zte-mp1osg086z9c12.webp",
+   "about": "",
+   "pros": [
+    "เลือกได้หลายสิบชนิด",
+    "ซองละไม่ถึง 20 บาท"
+   ],
+   "cons": [
+    "ราคาต่อ 1 ซอง ซื้อหลายซองคุ้มค่าส่งกว่า"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6fk3zNAHQn",
+     "price": 7,
+     "full": 15,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "?.41851384126"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQaAX?t=p-i1h18Yg-s4WsqBf",
+     "price": 12,
+     "full": 15,
+     "mall": false,
+     "shop": "KU GARDEN",
+     "rating": 5,
+     "count": 109378,
+     "sold": 2200000,
+     "ref": "L1551786510-4150444403"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZaN?t=p-i5GMEFk-sLsdos5",
+     "price": 8,
+     "full": 8,
+     "mall": false,
+     "shop": "เมล็ดพันธุ์ ผักสวนครัว",
+     "rating": 5,
+     "count": 34791,
+     "sold": 181100,
+     "ref": "L4822383544-20046201961"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZaG?t=p-iKsPb0-s1VsTdG",
+     "price": 13,
+     "full": 15,
+     "mall": false,
+     "shop": "Thammachad Farm",
+     "rating": 5,
+     "count": 11142,
+     "sold": 227900,
+     "ref": "L308494826-1387182870"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     7
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-seed-salad",
+   "cat": "home",
+   "name": "เมล็ดผักสลัด กรีนโอ๊ค เรดโอ๊ค คอส แบ่งซอง",
+   "brand": "",
+   "img": "https://down-tx-th.img.susercontent.com/681af22e4a95a8d73adf0b7242c61869.webp",
+   "about": "",
+   "pros": [
+    "มีหลายสายพันธุ์ให้คละ",
+    "หลายร้านมีคู่มือปลูกหรือของแถม"
+   ],
+   "cons": [
+    "จำนวนเมล็ดต่อซองแต่ละร้านไม่เท่ากัน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1DA38CMam",
+     "price": 8,
+     "full": 10,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000,
+     "ref": "?.5053286414"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/gSqqN1NY3",
+     "price": 2,
+     "full": 4,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000,
+     "ref": "?.23345266733"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1W1xptl0TY",
+     "price": 2,
+     "full": 4,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000,
+     "ref": "?.21080703835"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7KzkmdFjYR",
+     "price": 23,
+     "full": 25,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (3)",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.7334793618"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZ0Y?t=p-i3QM886-sCl7P9A",
+     "price": 6,
+     "full": 12,
+     "mall": false,
+     "shop": "Local Seeds",
+     "rating": 4.9,
+     "count": 21738,
+     "sold": 368800,
+     "ref": "L3137857702-11689846740"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZ0N?t=p-i58bdsN-sLBXQDc",
+     "price": 5,
+     "full": 8,
+     "mall": false,
+     "shop": "good harvest",
+     "rating": 5,
+     "count": 26228,
+     "sold": 139900,
+     "ref": "L4707846271-19409294780"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZbD?t=p-i1CYjGV-s5ZWQx3",
+     "price": 19,
+     "full": 25,
+     "mall": false,
+     "shop": "Thammachad Farm",
+     "rating": 5,
+     "count": 10925,
+     "sold": 131400,
+     "ref": "L1101726019-5105566021"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     2
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-seed-garden",
+   "cat": "home",
+   "name": "เมล็ดผักสวนครัว กะเพรา คะน้า พริก ผักชี แบ่งซอง",
+   "brand": "",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztp-mqnn3iopxsleec.webp",
+   "about": "",
+   "pros": [
+    "ซองละไม่กี่บาท เหมาะลองปลูก"
+   ],
+   "cons": [
+    "จำนวนเมล็ดต่อซองแต่ละร้านไม่เท่ากัน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/W9Qe2tgax",
+     "price": 7,
+     "full": 10,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.9030121747"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3g6SPtB3vn",
+     "price": 2,
+     "full": 8,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000,
+     "ref": "?.20184903726"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/60UNCA7sQq",
+     "price": 2,
+     "full": 4,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000,
+     "ref": "?.20520579981"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZ1j?t=p-i5QXTn9-sMr2kBE",
+     "price": 3,
+     "full": 7,
+     "mall": false,
+     "shop": "KTY plant",
+     "rating": 5,
+     "count": 43173,
+     "sold": 187800,
+     "ref": "L4972828243-20938722288"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZ1B?t=p-i490jct-sFlzODC",
+     "price": 5,
+     "full": 5,
+     "mall": false,
+     "shop": "Kasetphanthai",
+     "rating": 5,
+     "count": 15831,
+     "sold": 128700,
+     "ref": "L3797693743-14451111354"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     2
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-soil-1kg",
+   "cat": "home",
+   "name": "ดินพร้อมปลูก ดินปลูกต้นไม้ ปลูกผัก ถุงละประมาณ 1 กก.",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r98v-lm7r8ncvptzbd1.webp",
+   "about": "",
+   "pros": [
+    "ถุงเล็ก เหมาะกับกระถางในหอ"
+   ],
+   "cons": [
+    "ดินหนัก ค่าส่งอาจแพงกว่าตัวดิน เช็กค่าส่งก่อน",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4LM9Do4QHO",
+     "price": 20,
+     "full": 39,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 50000,
+     "ref": "?.22081811398"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AAJwAWvHFd",
+     "price": 12,
+     "full": 12,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.5161690758"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7AgKaLOpgu",
+     "price": 17,
+     "full": 35,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000,
+     "ref": "?.44318073478"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AUwmYTbN9M",
+     "price": 9,
+     "full": 9,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (3)",
+     "rating": 0,
+     "count": 0,
+     "sold": 730,
+     "ref": "?.25018133975"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZce?t=p-i5MkbzM-sMb5kSa",
+     "price": 20,
+     "full": 25,
+     "mall": false,
+     "shop": "We garden shop",
+     "rating": 5,
+     "count": 922,
+     "sold": 6200,
+     "ref": "L4916852672-20703016972"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZXD?t=p-i5YxEVa-sNStLla",
+     "price": 8,
+     "full": 9,
+     "mall": false,
+     "shop": "baansuansuksawasdi",
+     "rating": 4.8,
+     "count": 844,
+     "sold": 6900,
+     "ref": "L5097176710-21497984258"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZ2g?t=p-i4iVewd-sInHBWp",
+     "price": 15,
+     "full": 15,
+     "mall": false,
+     "shop": "Albero",
+     "rating": 4.9,
+     "count": 703,
+     "sold": 8400,
+     "ref": "L4322235675-17218527335"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     8
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-soil-cactus",
+   "cat": "home",
+   "name": "ดินปลูกแคคตัสและไม้อวบน้ำ ผสมสำเร็จ",
+   "brand": "",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81zte-mtse047zh7nm51.webp",
+   "about": "",
+   "pros": [
+    "ผสมมาแล้ว เปิดถุงปลูกได้เลย"
+   ],
+   "cons": [
+    "น้ำหนักต่อถุงแต่ละร้านไม่เท่ากัน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6q3UBjcGmZ",
+     "price": 33,
+     "full": 33,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.7732796399"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZ2w?t=p-i457Ain-sFUX66x",
+     "price": 25,
+     "full": 25,
+     "mall": false,
+     "shop": "บีเอ็ม การ์เด้น",
+     "rating": 5,
+     "count": 1324,
+     "sold": 11200,
+     "ref": "L3740122521-14193170879"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZdm?t=p-i3epqJu-sKMg1DB",
+     "price": 26,
+     "full": 26,
+     "mall": false,
+     "shop": "We garden shop",
+     "rating": 5,
+     "count": 1444,
+     "sold": 7000,
+     "ref": "L3351807786-18657750469"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZ3b?t=p-i1mpqeP-s2FFhrPX",
+     "price": 35,
+     "full": 70,
+     "mall": false,
+     "shop": "Plants Center",
+     "rating": 4.9,
+     "count": 2124,
+     "sold": 15800,
+     "ref": "L1637754081-127574562107"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     25
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-tissue-30",
+   "cat": "home",
+   "name": "ทิชชู่ห่อเล็กยกลัง 30–40 ห่อ พกพาง่าย",
+   "brand": "",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztq-muvx160hko3p23.webp",
+   "about": "",
+   "pros": [
+    "ยกลังใช้ได้นาน เฉลี่ยห่อละไม่กี่บาท"
+   ],
+   "cons": [
+    "จำนวนห่อและแผ่นต่อห่อแต่ละร้านไม่เท่ากัน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8KsHyW5DQY",
+     "price": 64,
+     "full": 121,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.7073951985"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5qAwzvklgV",
+     "price": 65,
+     "full": 250,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.23031714679"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZVU?t=p-i5RqUbK-sMzLeZe",
+     "price": 77,
+     "full": 199,
+     "mall": false,
+     "shop": "XTJ.Soft",
+     "rating": 4.8,
+     "count": 93836,
+     "sold": 385600,
+     "ref": "L4992135922-21061439658"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZe4?t=p-i4ch0Tu-sIFxNVk",
+     "price": 59,
+     "full": 259,
+     "mall": false,
+     "shop": "Mommy Home",
+     "rating": 4.9,
+     "count": 11727,
+     "sold": 43600,
+     "ref": "L4236282054-16726187748"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     59
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-tissue-paseo",
+   "cat": "home",
+   "name": "ทิชชู่แบบแขวน PASEO หนา 4 ชั้น 300 แผ่น 1 ลัง 4 หิ้ว",
+   "brand": "PASEO",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81ztq-mil4otmgl5oh04.webp",
+   "about": "",
+   "pros": [
+    "แบบแขวน ประหยัดที่วาง",
+    "ร้าน Mall"
+   ],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7AgKaNNonn",
+     "price": 232,
+     "full": 280,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.53303487731"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZ4w?t=p-iHcDd7j-s2EkUpTn",
+     "price": 255,
+     "full": 280,
+     "mall": true,
+     "shop": "Paseo ของใช้ในบ้าน",
+     "rating": 4.8,
+     "count": 171,
+     "sold": 623,
+     "ref": "L16139007571-127113390003"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     232
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-tissue-lampure",
+   "cat": "home",
+   "name": "ทิชชู่แบบแขวน LamPure ยกลัง 6 ห่อ",
+   "brand": "LamPure",
+   "img": "https://down-tx-th.img.susercontent.com/cn-11134207-820l4-mler83njwhkxee.webp",
+   "about": "",
+   "pros": [
+    "แบบแขวน ประหยัดที่วาง",
+    "ร้าน Mall"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4VfZPT7dmV",
+     "price": 86,
+     "full": 391,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 8000,
+     "ref": "?.52856730523"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     86
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-tissue-botare",
+   "cat": "home",
+   "name": "ทิชชู่แบบแขวนดึงได้ Botare 5 ห่อ",
+   "brand": "Botare",
+   "img": "https://th-live-01.slatic.net/p/3e4a6371285d0a3f0f360f5453f49826.jpg",
+   "about": "",
+   "pros": [
+    "แบบแขวน ประหยัดที่วาง",
+    "ร้าน LazMall"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZVK?t=p-i6GhIxV-sS7ZyVq",
+     "price": 126,
+     "full": 199,
+     "mall": true,
+     "shop": "botare-TH",
+     "rating": 4.9,
+     "count": 37979,
+     "sold": 186700,
+     "ref": "L5743539353-25763727742"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     126
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-soap-lux",
+   "cat": "beauty",
+   "name": "สบู่ก้อน LUX ลักส์ 70 กรัม แพ็ก 4 ก้อน",
+   "brand": "LUX",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81zti-mjtkrg1b6mtib7.webp",
+   "about": "",
+   "pros": [
+    "แพ็ก 4 ก้อน",
+    "มีหลายกลิ่น"
+   ],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9fNfZ0qCH3",
+     "price": 49,
+     "full": 69,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.24158931952"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZgr?t=p-i5m6p5s-sOb3db2",
+     "price": 49,
+     "full": 69,
+     "mall": false,
+     "shop": "ET Beauty",
+     "rating": 5,
+     "count": 1906,
+     "sold": 6600,
+     "ref": "L5291554664-22534779596"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZT6?t=p-i60ooYB-sPX33wE",
+     "price": 42,
+     "full": 48,
+     "mall": false,
+     "shop": "MIRACLE SHOPTHAI",
+     "rating": 5,
+     "count": 1456,
+     "sold": 4200,
+     "ref": "L5508907711-23391670014"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     42
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-soap-flore",
+   "cat": "beauty",
+   "name": "สบู่ก้อน FLORE ฟลอเร่ เฮอร์บัล 80 กรัม แพ็ก 4 ก้อน",
+   "brand": "FLORE",
+   "img": "https://down-tx-th.img.susercontent.com/d61fe123b3f6ca42ace344a3f4fe085b.webp",
+   "about": "",
+   "pros": [
+    "ตกก้อนละไม่ถึง 10 บาท"
+   ],
+   "cons": [
+    "แต่ละร้านคนละสูตร เลือกกลิ่นในหน้าร้าน"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4VfZPVxprc",
+     "price": 31,
+     "full": 33,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.2418131190"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZTq?t=p-i2E3AIZ-s7DsZPr",
+     "price": 34,
+     "full": 40,
+     "mall": true,
+     "shop": "Sahapat",
+     "rating": 5,
+     "count": 717,
+     "sold": 2000,
+     "ref": "L2039888943-6618028047"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZ6q?t=p-i5icytw-sOHXjGZ",
+     "price": 37,
+     "full": 37,
+     "mall": false,
+     "shop": "กา-ช็อป",
+     "rating": 5,
+     "count": 137,
+     "sold": 521,
+     "ref": "L5240113516-22246424511"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     31
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-plate-ceramic",
+   "cat": "home",
+   "name": "จาน ชาม ถ้วยเซรามิก แยกใบ เข้าไมโครเวฟได้",
+   "brand": "",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7r992-lutilbomupf2b9.webp",
+   "about": "",
+   "pros": [
+    "ซื้อแยกใบได้ เหมาะอยู่คนเดียว"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/70MuO8HgI6",
+     "price": 19,
+     "full": 54,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.25977660143"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1qeoEdxDBG",
+     "price": 25,
+     "full": 43,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 797,
+     "ref": "?.22377812504"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     19
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-plate-set",
+   "cat": "home",
+   "name": "ชุดจานชามพลาสติก 6–12 ใบ",
+   "brand": "",
+   "img": "https://down-tx-th.img.susercontent.com/9909153ebf4ad039afc8e9e791368262.webp",
+   "about": "",
+   "pros": [
+    "ได้หลายใบในชุดเดียว",
+    "ตกไม่แตก"
+   ],
+   "cons": [
+    "บางรุ่นไม่ควรเข้าไมโครเวฟ เช็กในหน้าร้าน",
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1DA3GwDSu",
+     "price": 127,
+     "full": 127,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.19547169180"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZ6y?t=p-i4bjMsH-sMnaHHc",
+     "price": 76,
+     "full": 199,
+     "mall": false,
+     "shop": "FJ-PS",
+     "rating": 4.9,
+     "count": 3565,
+     "sold": 13800,
+     "ref": "L4222068453-20887609016"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZSd?t=p-i2XPk23-s9R7iz2",
+     "price": 168,
+     "full": 180,
+     "mall": false,
+     "shop": "Birdbird09",
+     "rating": 4.9,
+     "count": 3305,
+     "sold": 12400,
+     "ref": "L2326019903-8645997776"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZS7?t=p-i5RGAxN-sMvqfpN",
+     "price": 168,
+     "full": 180,
+     "mall": false,
+     "shop": "Birdbird09",
+     "rating": 4.9,
+     "count": 4522,
+     "sold": 12700,
+     "ref": "L4983480601-21009727301"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     76
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-spoon-korea",
+   "cat": "home",
+   "name": "ช้อนส้อมสแตนเลสสไตล์เกาหลี 1 คู่ ยาวประมาณ 21 ซม.",
+   "brand": "",
+   "img": "https://down-tx-th.img.susercontent.com/sg-11134201-7rdw2-lyk71o52drfsc1.webp",
+   "about": "",
+   "pros": [
+    "คู่ละไม่ถึง 15 บาท"
+   ],
+   "cons": [
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AAJw9yWaCq",
+     "price": 8,
+     "full": 18,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 30000,
+     "ref": "?.29357031958"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/W9QeDOmA2",
+     "price": 9,
+     "full": 17,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 20000,
+     "ref": "?.29857238951"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZib?t=p-i5f9Ydg-sO3YsPW",
+     "price": 11,
+     "full": 22,
+     "mall": false,
+     "shop": "JOYBOSบ้าน",
+     "rating": 5,
+     "count": 486,
+     "sold": 6300,
+     "ref": "L5188772044-22039829286"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZR3?t=p-i675XxG-sQ0qWNK",
+     "price": 13,
+     "full": 58,
+     "mall": false,
+     "shop": "JOYBOSบ้าน",
+     "rating": 4.9,
+     "count": 420,
+     "sold": 4200,
+     "ref": "L5601553510-23831971142"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     8
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-spoon-seagull",
+   "cat": "home",
+   "name": "ชุดช้อนส้อมพกพา Seagull ข้าวไทย พร้อมกล่อง",
+   "brand": "Seagull",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-81zte-mwpkkan8kkcvb5.webp",
+   "about": "",
+   "pros": [
+    "มีกล่อง พกไปมหาลัยได้",
+    "ร้าน Mall"
+   ],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2qXLQVWjeq",
+     "price": 55,
+     "full": 70,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.47850924843"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZRS?t=p-i5Lkbio-sMYC7e6",
+     "price": 49,
+     "full": 70,
+     "mall": true,
+     "shop": "Seagull Official Store",
+     "rating": 5,
+     "count": 2425,
+     "sold": 8100,
+     "ref": "L4902075310-20660207058"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     49
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-pot-set3",
+   "cat": "home",
+   "name": "หม้อสแตนเลสมีฝา ชุด 3 ชิ้น",
+   "brand": "",
+   "img": "https://down-tx-th.img.susercontent.com/sg-11134201-821ej-mh7m37jdokr3bf.webp",
+   "about": "",
+   "pros": [
+    "ได้ 3 ขนาดในชุดเดียว"
+   ],
+   "cons": [
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9V4FMmGiKk",
+     "price": 164,
+     "full": 298,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 8000,
+     "ref": "?.49151663106"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZRr?t=p-i4WDtJY-sHj451k",
+     "price": 83,
+     "full": 290,
+     "mall": false,
+     "shop": "Delicions food mall",
+     "rating": 4.9,
+     "count": 1676,
+     "sold": 6100,
+     "ref": "L4140684976-16240165904"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     83
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-pot-handle",
+   "cat": "home",
+   "name": "หม้อสแตนเลสมีด้าม พร้อมฝา 18–22 ซม.",
+   "brand": "",
+   "img": "https://th-live-01.slatic.net/p/231f733402fb106bcac622a187f6576e.jpg",
+   "about": "",
+   "pros": [
+    "มีด้ามจับ ต้มมาม่าสะดวก"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZRA?t=p-i5aW418-s2EfWi9Z",
+     "price": 95,
+     "full": 169,
+     "mall": false,
+     "shop": "S.sundryshop",
+     "rating": 4.9,
+     "count": 3156,
+     "sold": 9700,
+     "ref": "L5120254198-127039956817"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     95
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-dishrack-dl",
+   "cat": "home",
+   "name": "ที่คว่ำจานมีฝาปิด Double Lock ทรงโค้ง ขนาดใหญ่",
+   "brand": "Double Lock",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zte-mx0wcljd4qhk09.webp",
+   "about": "",
+   "pros": [
+    "มีฝาปิดกันฝุ่น",
+    "มีถาดรองน้ำ"
+   ],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AUwmZAFjxw",
+     "price": 205,
+     "full": 512,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.924122007"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZMN?t=p-iBe8Sv-sP5CNPc",
+     "price": 199,
+     "full": 366,
+     "mall": true,
+     "shop": "Double Lock",
+     "rating": 4.9,
+     "count": 11932,
+     "sold": 37200,
+     "ref": "L172105361-22980152416"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     199
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-dishrack",
+   "cat": "home",
+   "name": "ที่คว่ำจานอเนกประสงค์ ระบายน้ำได้",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ra0n-mcd95a1w8y105b.webp",
+   "about": "",
+   "pros": [
+    "ช่วยให้จานแห้งเร็ว"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/80FRa5Xs0s",
+     "price": 69,
+     "full": 192,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 4000,
+     "ref": "?.28888833623"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7fcbBUD0ma",
+     "price": 66,
+     "full": 189,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.29650494106"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZMH?t=p-i5EIsth-sLijkhc",
+     "price": 128,
+     "full": 256,
+     "mall": false,
+     "shop": "Moseehome",
+     "rating": 4.9,
+     "count": 8940,
+     "sold": 25200,
+     "ref": "L4792033797-19899852544"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     66
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-spice",
+   "cat": "home",
+   "name": "กระปุกเครื่องปรุงพร้อมช้อน",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/0223e936d637640bac93228085d18206.webp",
+   "about": "",
+   "pros": [
+    "มีช้อนในตัว",
+    "เริ่มไม่ถึง 10 บาท"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1W1xqCZ08P",
+     "price": 9,
+     "full": 19,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 714,
+     "ref": "?.12852426854"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZLI?t=p-i3HngIi-sC541OX",
+     "price": 9,
+     "full": 36,
+     "mall": false,
+     "shop": "zhuoman mall",
+     "rating": 4.8,
+     "count": 4835,
+     "sold": 57500,
+     "ref": "L3011436888-11068434341"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     9
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-pot-black",
+   "cat": "home",
+   "name": "กระถางต้นไม้พลาสติก 4–10 นิ้ว",
+   "brand": "",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7r98r-lvhkoda7n09548.webp",
+   "about": "",
+   "pros": [
+    "มีหลายขนาด",
+    "เริ่มใบละไม่กี่บาท"
+   ],
+   "cons": [
+    "ราคาเริ่มต้นเป็นไซส์เล็กสุด"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/BWaFe2lVp",
+     "price": 2,
+     "full": 2,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 9000,
+     "ref": "?.13919277690"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/40jIohAEuO",
+     "price": 2,
+     "full": 5,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000,
+     "ref": "?.21888186824"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2gDvEFbeq1",
+     "price": 3,
+     "full": 3,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 5000,
+     "ref": "?.26201820427"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZ83?t=p-i4Td2FD-sHVHSZC",
+     "price": 10,
+     "full": 13,
+     "mall": false,
+     "shop": "Nplantpot",
+     "rating": 5,
+     "count": 2123,
+     "sold": 64200,
+     "ref": "L4102348495-16036485950"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZ9H?t=p-i5wvta8-sPF7hJN",
+     "price": 2,
+     "full": 5,
+     "mall": false,
+     "shop": "KTY plant",
+     "rating": 5,
+     "count": 1023,
+     "sold": 34000,
+     "ref": "L5451490004-23126800629"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZlT?t=p-i4njv5N-s2EqKrt4",
+     "price": 10,
+     "full": 10,
+     "mall": false,
+     "shop": "Grow Tools",
+     "rating": 4.9,
+     "count": 1631,
+     "sold": 28700,
+     "ref": "L4399515993-127199673994"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     2
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-pot-bella",
+   "cat": "home",
+   "name": "กระถางเบลล่า สไตล์มินิมอล 5–12 นิ้ว",
+   "brand": "",
+   "img": "https://down-tx-th.img.susercontent.com/th-11134207-7qula-lg6u8kr13z7z2c.webp",
+   "about": "",
+   "pros": [
+    "ทรงเรียบ วางในห้องสวย"
+   ],
+   "cons": [
+    "ราคาเริ่มต้นเป็นไซส์เล็กสุด"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2Lb4pdtDf8",
+     "price": 29,
+     "full": 51,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.20479309648"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/60UNCNxGvR",
+     "price": 25,
+     "full": 76,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.24709543178"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZmo?t=p-i51abEn-sKaubBu",
+     "price": 33,
+     "full": 45,
+     "mall": false,
+     "shop": "We garden shop",
+     "rating": 4.9,
+     "count": 14613,
+     "sold": 71600,
+     "ref": "L4604163449-18868094070"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     25
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-shelf-cart",
+   "cat": "home",
+   "name": "ชั้นวางของรถเข็นพลาสติก 3–5 ชั้น มีล้อ",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-824je-mpuy19kn2old62.webp",
+   "about": "",
+   "pros": [
+    "มีล้อ เข็นย้ายง่าย",
+    "แคบ วางซอกตู้ได้"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/Lq0S0MEKW",
+     "price": 56,
+     "full": 80,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.49612765962"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZNI?t=p-i5rKlw0-sOuSEN5",
+     "price": 69,
+     "full": 129,
+     "mall": false,
+     "shop": "Good Advance",
+     "rating": 4.9,
+     "count": 5804,
+     "sold": 22800,
+     "ref": "L5368760792-22821391215"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZna?t=p-i69dVpx-sQD4Qab",
+     "price": 60,
+     "full": 78,
+     "mall": false,
+     "shop": "การใช้ชีวิตที่บ้าน174.th",
+     "rating": 4.7,
+     "count": 9817,
+     "sold": 47600,
+     "ref": "L5639201193-24012601525"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     56
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-shelf-steel",
+   "cat": "home",
+   "name": "ชั้นวางของเหล็ก 3–5 ชั้น รับน้ำหนักได้ดี",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztj-mi1gzyioyex045.webp",
+   "about": "",
+   "pros": [
+    "วางของหนักหรือกระถางได้"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/Lq0S1RG08",
+     "price": 343,
+     "full": 762,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.24715382139"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/4VfZPfoMhU",
+     "price": 348,
+     "full": 414,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.54952502682"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZM6?t=p-i5TGICy-sNGWDoU",
+     "price": 329,
+     "full": 678,
+     "mall": false,
+     "shop": "AIBG",
+     "rating": 4.8,
+     "count": 2613,
+     "sold": 9700,
+     "ref": "L5013061148-21315156110"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     329
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-broom-set",
+   "cat": "home",
+   "name": "ชุดไม้กวาดพร้อมที่โกยผง มีซี่หวีสางเส้นผม",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-82589-mwmmkvm1bpqm59.webp",
+   "about": "",
+   "pros": [
+    "สางเส้นผมออกจากไม้กวาดได้",
+    "ตั้งเก็บได้"
+   ],
+   "cons": [
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6q3UC39MPo",
+     "price": 84,
+     "full": 153,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 970,
+     "ref": "?.23026151711"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6L7Db778BV",
+     "price": 76,
+     "full": 281,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 648,
+     "ref": "?.17499447680"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9ph5lYbjd4",
+     "price": 62,
+     "full": 98,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 366,
+     "ref": "?.19472109861"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZLz?t=p-i50MKqQ-sKScJFW",
+     "price": 55,
+     "full": 110,
+     "mall": false,
+     "shop": "Zhuomangroceries1",
+     "rating": 4.9,
+     "count": 604,
+     "sold": 2200,
+     "ref": "L4585987506-18745524510"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     55
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-broom-deli",
+   "cat": "home",
+   "name": "ชุดไม้กวาดพร้อมที่ตักผง Deli มีตัวล็อก",
+   "brand": "Deli",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztf-mgx70xgzf1fv52.webp",
+   "about": "",
+   "pros": [
+    "ล็อกติดกัน เก็บง่าย",
+    "ร้าน Mall"
+   ],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6fk3zkVeM4",
+     "price": 157,
+     "full": 320,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.25276080175"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/W9QeOshlY",
+     "price": 157,
+     "full": 320,
+     "mall": true,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.22057406602"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     157
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-broom-rubber",
+   "cat": "home",
+   "name": "ไม้กวาดยางรีดน้ำ กวาดเส้นผมและขนสัตว์",
+   "brand": "",
+   "img": "https://th-live-01.slatic.net/p/8762299a6e8ad631e56da60fe084e677.png",
+   "about": "",
+   "pros": [
+    "กวาดเส้นผมติดพื้นได้ดี",
+    "ใช้รีดน้ำในห้องน้ำได้"
+   ],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZKe?t=p-i3Xp5N3-sDAnGws",
+     "price": 22,
+     "full": 32,
+     "mall": false,
+     "shop": "zhuomanshop",
+     "rating": 4.8,
+     "count": 635,
+     "sold": 3500,
+     "ref": "L3248192961-12069233402"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZKR?t=p-i3NkM8V-sCUQJ76",
+     "price": 22,
+     "full": 36,
+     "mall": false,
+     "shop": "zhuoman store",
+     "rating": 4.9,
+     "count": 330,
+     "sold": 1600,
+     "ref": "L3099302407-11443154068"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     22
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-det-hygiene",
+   "cat": "home",
+   "name": "น้ำยาซักผ้าไฮยีน เอ็กซ์เพิร์ท วอช 1200–1400 มล.",
+   "brand": "Hygiene",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zte-mw8mi5c612bo38.webp",
+   "about": "",
+   "pros": [
+    "แบบน้ำ ใช้ได้ทั้งซักมือและเครื่อง"
+   ],
+   "cons": [
+    "ขนาดของสองร้านไม่เท่ากัน (1200 กับ 1400 มล.)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9fNfZZgOF3",
+     "price": 137,
+     "full": 138,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000,
+     "ref": "?.25406507896"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZKC?t=p-i5YAHWP-sQ6OaT3",
+     "price": 139,
+     "full": 139,
+     "mall": true,
+     "shop": "Konvy",
+     "rating": 5,
+     "count": 425,
+     "sold": 1000,
+     "ref": "L5085510221-23913971705"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     137
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-det-pao",
+   "cat": "home",
+   "name": "น้ำยาซักผ้าเปา วินวอช ลิควิด ถุงเติม 1200–1300 มล.",
+   "brand": "เปา",
+   "img": "https://th-live-01.slatic.net/p/1fbd04f7c52015513becfe7c3caa6d7e.jpg",
+   "about": "",
+   "pros": [
+    "ไม่ถึง 100 บาท",
+    "ร้าน LazMall"
+   ],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZKJ?t=p-i3A7Ii8-s2DvTLso",
+     "price": 95,
+     "full": 185,
+     "mall": true,
+     "shop": "Lion",
+     "rating": 5,
+     "count": 1971,
+     "sold": 13400,
+     "ref": "L2897902080-126359444770"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     95
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-det-breeze-s",
+   "cat": "home",
+   "name": "น้ำยาซักผ้าบรีส ถุงเล็ก 550–700 มล.",
+   "brand": "บรีส",
+   "img": "https://th-live-01.slatic.net/p/9eb90372a423981aa05e5fa7623cf732.png",
+   "about": "",
+   "pros": [
+    "ถุงเล็ก ราคาเบา"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZql?t=p-i5Bp0Zi-s2EEegmF",
+     "price": 49,
+     "full": 99,
+     "mall": false,
+     "shop": "ET Beauty",
+     "rating": 5,
+     "count": 13446,
+     "sold": 36400,
+     "ref": "L4755360798-126642897079"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     49
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-det-breeze-l",
+   "cat": "home",
+   "name": "น้ำยาซักผ้าบรีส แกลลอน 3.2–3.4 ลิตร",
+   "brand": "บรีส",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zth-mh56yc69fsp625.webp",
+   "about": "",
+   "pros": [
+    "แกลลอนใหญ่ แชร์กับรูมเมตได้",
+    "ร้าน Mall"
+   ],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9AROyf186R",
+     "price": 299,
+     "full": 329,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 6000,
+     "ref": "?.42226467434"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     299
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-shoe-x",
+   "cat": "home",
+   "name": "ชั้นวางรองเท้าทรง X พับได้ 4–5 ชั้น",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztd-mt4tizmp3jt3e8.webp",
+   "about": "",
+   "pros": [
+    "ประกอบง่าย ไม่เปลืองที่"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/A00Vxn7zFp",
+     "price": 77,
+     "full": 275,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.18274971323"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZqo?t=p-i6ZlyGc-sSPiz8i",
+     "price": 54,
+     "full": 70,
+     "mall": false,
+     "shop": "SIG081",
+     "rating": 4.6,
+     "count": 9676,
+     "sold": 73400,
+     "ref": "L6025401838-26031849152"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZqv?t=p-i5xtsLy-sPIR5WI",
+     "price": 89,
+     "full": 299,
+     "mall": false,
+     "shop": "New speed",
+     "rating": 4.9,
+     "count": 1634,
+     "sold": 6900,
+     "ref": "L5465784962-23175750926"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     54
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-shoe-steel",
+   "cat": "home",
+   "name": "ชั้นวางรองเท้าโครงเหล็ก หลายชั้น",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zth-mfs28jw4unt7cc.webp",
+   "about": "",
+   "pros": [
+    "เลือกจำนวนชั้นได้"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/5VY6bWfga9",
+     "price": 63,
+     "full": 300,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.42623916373"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6AnnOrJoz0",
+     "price": 63,
+     "full": 300,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 746,
+     "ref": "?.25495329253"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1qeoEtIVrR",
+     "price": 89,
+     "full": 189,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 917,
+     "ref": "?.28728290032"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZJr?t=p-i5DGLYP-sLVxNz9",
+     "price": 144,
+     "full": 269,
+     "mall": false,
+     "shop": "M-Experience store",
+     "rating": 4.9,
+     "count": 14479,
+     "sold": 43700,
+     "ref": "L4776652633-19711009443"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZrv?t=p-i5hDg8c-sPtcLWm",
+     "price": 93,
+     "full": 285,
+     "mall": false,
+     "shop": "Aiwater",
+     "rating": 4.9,
+     "count": 2980,
+     "sold": 10400,
+     "ref": "L5219306854-23725158500"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZI3?t=p-i5lyaV3-sOaJBaH",
+     "price": 99,
+     "full": 218,
+     "mall": false,
+     "shop": "BIRD'S NEST09",
+     "rating": 4.8,
+     "count": 1765,
+     "sold": 5900,
+     "ref": "L5289591941-22523708829"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     63
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-bath-corner",
+   "cat": "home",
+   "name": "ชั้นเข้ามุมห้องน้ำ ติดผนัง ไม่ต้องเจาะ",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-7rd60-luk2nx7h9und3d.webp",
+   "about": "",
+   "pros": [
+    "ไม่ต้องเจาะผนัง เหมาะกับหอ"
+   ],
+   "cons": [
+    "ผนังต้องเรียบและแห้งก่อนติด"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9ph5lcqgeu",
+     "price": 29,
+     "full": 88,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.23789946786"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZs5?t=p-i4KXdTY-sGkiyls",
+     "price": 39,
+     "full": 70,
+     "mall": false,
+     "shop": "Zhuoman_Closet",
+     "rating": 4.8,
+     "count": 7543,
+     "sold": 48900,
+     "ref": "L3968074620-15348556808"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZsk?t=p-i3Gwdry-sC05MaG",
+     "price": 29,
+     "full": 99,
+     "mall": false,
+     "shop": "GoodieCup Living",
+     "rating": 4.8,
+     "count": 2935,
+     "sold": 26400,
+     "ref": "L2998796158-10994872440"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     29
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-bath-rack",
+   "cat": "home",
+   "name": "ตะแกรงวางของในห้องน้ำ ติดผนัง ไม่ต้องเจาะ",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-7rd6v-lwp5wqij19hv0d.webp",
+   "about": "",
+   "pros": [
+    "ไม่ต้องเจาะผนัง เหมาะกับหอ"
+   ],
+   "cons": [
+    "ผนังต้องเรียบและแห้งก่อนติด",
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8KsHyrX1wz",
+     "price": 49,
+     "full": 129,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.17994625722"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/20yERDcVjT",
+     "price": 69,
+     "full": 138,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.26112004285"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3BABpMyOmi",
+     "price": 87,
+     "full": 181,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 8000,
+     "ref": "?.42421831124"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZsJ?t=p-i3mlutc-sE2HiYx",
+     "price": 79,
+     "full": 199,
+     "mall": false,
+     "shop": "BSShop Online",
+     "rating": 4.9,
+     "count": 9043,
+     "sold": 35100,
+     "ref": "L3469082752-12859635199"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZsv?t=p-i53SFPg-sKl5ies",
+     "price": 79,
+     "full": 199,
+     "mall": false,
+     "shop": "LuckyLife Shopping",
+     "rating": 5,
+     "count": 5688,
+     "sold": 18900,
+     "ref": "L4631725604-19018507742"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZHe?t=p-i5cnNHd-sNmIzAg",
+     "price": 58,
+     "full": 118,
+     "mall": true,
+     "shop": "Gaozun9988",
+     "rating": 4.9,
+     "count": 2076,
+     "sold": 7300,
+     "ref": "L5153932505-21784844314"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     49
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-bath-brush",
+   "cat": "home",
+   "name": "แปรงขัดห้องน้ำ RANDY หัวใช้แล้วทิ้ง พร้อมรีฟิล",
+   "brand": "RANDY",
+   "img": "https://down-bs-th.img.susercontent.com/472ce165b0142b91a8bc8da4700adee6.webp",
+   "about": "",
+   "pros": [
+    "เปลี่ยนหัวได้ ไม่ต้องเก็บแปรงเปียก",
+    "ร้าน Mall"
+   ],
+   "cons": [
+    "ต้องซื้อรีฟิลเพิ่มเมื่อหมด"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6fk405Dokn",
+     "price": 87,
+     "full": 178,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.17376185616"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     87
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-table-jp",
+   "cat": "home",
+   "name": "โต๊ะพับญี่ปุ่น วางโน้ตบุ๊ก อ่านหนังสือ",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zth-meb6w8ldqi9w6c.webp",
+   "about": "",
+   "pros": [
+    "พับเก็บได้",
+    "ใช้บนเตียงหรือพื้นได้"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/20yERFXRMu",
+     "price": 85,
+     "full": 189,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.24587207603"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8KsHytNUXS",
+     "price": 85,
+     "full": 212,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.21268151089"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7VJAzMr8BV",
+     "price": 100,
+     "full": 127,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.2289592119"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZHC?t=p-i2T875G-s8HesAp",
+     "price": 85,
+     "full": 159,
+     "mall": false,
+     "shop": "CHANGDING",
+     "rating": 4.9,
+     "count": 20393,
+     "sold": 67000,
+     "ref": "L2262713266-7590001735"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZt6?t=p-i6OcEVX-sRFpq45",
+     "price": 85,
+     "full": 179,
+     "mall": false,
+     "shop": "changting28",
+     "rating": 4.9,
+     "count": 811,
+     "sold": 2600,
+     "ref": "L5860541291-24969586373"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZuo?t=p-i2Lj0sf-sD67Xgl",
+     "price": 113,
+     "full": 282,
+     "mall": false,
+     "shop": "Home Best Furniture",
+     "rating": 4.8,
+     "count": 2249,
+     "sold": 10700,
+     "ref": "L2153296869-12000182631"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     85
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-table-tld",
+   "cat": "home",
+   "name": "โต๊ะพับญี่ปุ่น Took Lae Dee 60x60 ซม.",
+   "brand": "Took Lae Dee",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zto-mukdamoddhqg7d.webp",
+   "about": "",
+   "pros": [
+    "หน้าโต๊ะกว้าง 60x60 ซม.",
+    "พับเก็บได้"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/7Kzkn3dXFB",
+     "price": 223,
+     "full": 446,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 752,
+     "ref": "?.24919388469"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZEU?t=p-i5ZKRDg-sNUkHf8",
+     "price": 173,
+     "full": 432,
+     "mall": false,
+     "shop": "Took Lae Dee Thailand",
+     "rating": 4.9,
+     "count": 3886,
+     "sold": 10200,
+     "ref": "L5102707116-21525376202"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     173
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-deo-toilet",
+   "cat": "home",
+   "name": "เจลดับกลิ่นชักโครก กลิ่นหอม",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-82598-mvlj40uyn18nbd.webp",
+   "about": "",
+   "pros": [
+    "ชิ้นละไม่ถึง 10 บาท"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9AROySITpG",
+     "price": 3,
+     "full": 9,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.28497099459"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2qXLQpOaUz",
+     "price": 2,
+     "full": 3,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.27058114028"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/70MuOTEUXm",
+     "price": 8,
+     "full": 32,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.10309053220"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZEl?t=p-i63Vs37-sPlbr1p",
+     "price": 7,
+     "full": 12,
+     "mall": false,
+     "shop": "JIANTAI",
+     "rating": 4.9,
+     "count": 3278,
+     "sold": 28500,
+     "ref": "L5548721937-23606830573"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZwJ?t=p-i5QcoUd-sMrbOzP",
+     "price": 7,
+     "full": 20,
+     "mall": false,
+     "shop": "Mickey Land",
+     "rating": 4.9,
+     "count": 615,
+     "sold": 4900,
+     "ref": "L4974099459-20946982311"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     2
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-deo-shoe",
+   "cat": "home",
+   "name": "สเปรย์ดับกลิ่นรองเท้าและเท้า",
+   "brand": "",
+   "img": "https://sg-live-01.slatic.net/p/74a2e1a77b7df432aff52f03f44cc647.png",
+   "about": "",
+   "pros": [
+    "ขวดละไม่ถึง 20 บาท"
+   ],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZxQ?t=p-i2oWaXT-sA1AmAZ",
+     "price": 19,
+     "full": 49,
+     "mall": false,
+     "shop": "zhuoman 0fficialshop",
+     "rating": 4.9,
+     "count": 5166,
+     "sold": 32100,
+     "ref": "L2578849419-9178673103"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZCC?t=p-i5flGBR-sRevJli",
+     "price": 13,
+     "full": 30,
+     "mall": false,
+     "shop": "BLIVO",
+     "rating": 4.9,
+     "count": 2239,
+     "sold": 9800,
+     "ref": "L5197757565-25340300594"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     13
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-deo-ambi",
+   "cat": "home",
+   "name": "เจลปรับอากาศดับกลิ่นห้อง Ambi Pur 180 กรัม แพ็ก 3",
+   "brand": "Ambi Pur",
+   "img": "https://down-bs-th.img.susercontent.com/863743d7da31a65afcdf21dc5184bbea.webp",
+   "about": "",
+   "pros": [
+    "วางไว้ในห้องได้เลย",
+    "ร้าน Mall"
+   ],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3qPsce8wqB",
+     "price": 234,
+     "full": 249,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.23118241869"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     234
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-deo-chupa",
+   "cat": "home",
+   "name": "เจลหอมดับกลิ่นห้อง FreshTime x Chupa Chups",
+   "brand": "FreshTime",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztl-mweo1fzvi424f8.webp",
+   "about": "",
+   "pros": [
+    "วางไว้ในห้องหรือตู้ได้"
+   ],
+   "cons": [],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2VuV2Cvx7X",
+     "price": 75,
+     "full": 89,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.3652085803"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3LTc1kARo9",
+     "price": 84,
+     "full": 158,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.6483301068"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     75
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-mat-greenforst",
+   "cat": "home",
+   "name": "พรมเช็ดเท้า Greenforst เนื้อนุ่ม ซับน้ำ แห้งไว",
+   "brand": "Greenforst",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-7rd71-m7m0u1alcfxj18.webp",
+   "about": "",
+   "pros": [
+    "ซับน้ำดี",
+    "ร้าน Mall"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2BHedcZWOd",
+     "price": 31,
+     "full": 238,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.24142962842"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZBZ?t=p-i2fQqs2-sGWXvB0",
+     "price": 29,
+     "full": 69,
+     "mall": true,
+     "shop": "Greenforst",
+     "rating": 5,
+     "count": 12399,
+     "sold": 49900,
+     "ref": "L2444495206-15139052678"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     29
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-mat-foam",
+   "cat": "home",
+   "name": "พรมเช็ดเท้าเมมโมรี่โฟม 60x40 ซม.",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7ra0u-mbdkulvex28193.webp",
+   "about": "",
+   "pros": [
+    "นุ่มเท้า",
+    "ราคาไม่ถึง 30 บาท"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/6AnnOybtO2",
+     "price": 23,
+     "full": 59,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.8894996432"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQZzL?t=p-i3fEwWF-sNKvbjs",
+     "price": 24,
+     "full": 99,
+     "mall": false,
+     "shop": "Threesheep&shop",
+     "rating": 4.9,
+     "count": 11601,
+     "sold": 85700,
+     "ref": "L3357789815-21380311624"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ0ab?t=p-i3LqMrd-sNgh0VC",
+     "price": 24,
+     "full": 99,
+     "mall": false,
+     "shop": "seez_shop",
+     "rating": 4.9,
+     "count": 2567,
+     "sold": 18000,
+     "ref": "L3071182501-21701911286"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     23
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-mat-diatom",
+   "cat": "home",
+   "name": "พรมเช็ดเท้าไดอะตอม ซับน้ำไว กันลื่น",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-7repg-mdvdr9phnv7n9c.webp",
+   "about": "",
+   "pros": [
+    "แห้งไว เหมาะหน้าห้องน้ำ"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/W9QeZBUOb",
+     "price": 68,
+     "full": 158,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.18388710415"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3Vn2E5Hnx4",
+     "price": 79,
+     "full": 226,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.50300844832"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     68
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-box-greenforst",
+   "cat": "home",
+   "name": "กล่องผ้าลินินเก็บเสื้อผ้า Greenforst 5300 พับได้",
+   "brand": "Greenforst",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-7rd74-m7j3notmabqn05.webp",
+   "about": "",
+   "pros": [
+    "พับเก็บได้เมื่อไม่ใช้",
+    "เริ่มประมาณ 20 บาท"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2BHedemBgK",
+     "price": 21,
+     "full": 57,
+     "mall": true,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.26330128046"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/3g6SQPyh7r",
+     "price": 22,
+     "full": 58,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.2738633162"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ0Zg?t=p-i18XIJs-s2WtT8Q",
+     "price": 19,
+     "full": 56,
+     "mall": true,
+     "shop": "Greenforst",
+     "rating": 4.9,
+     "count": 16758,
+     "sold": 145600,
+     "ref": "L1042278768-2318328454"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     19
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-box-wheel",
+   "cat": "home",
+   "name": "กล่องพลาสติกมีล้อ 65/100 ลิตร ใส่เสื้อผ้า",
+   "brand": "",
+   "img": "https://th-live.slatic.net/p/68b93456bcec5e00d96b251d53be6b65.jpg",
+   "about": "",
+   "pros": [
+    "มีล้อ เข็นย้ายหอง่าย"
+   ],
+   "cons": [
+    "ราคาเริ่มต้นเป็นขนาดเล็กกว่า"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ0bQ?t=p-i51vmLu-sKckRcM",
+     "price": 115,
+     "full": 299,
+     "mall": false,
+     "shop": "น้ำเต้า88",
+     "rating": 4.9,
+     "count": 11827,
+     "sold": 53700,
+     "ref": "L4609211062-18895226662"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ01b?t=p-i5FyxAS-sOEDPtQ",
+     "price": 115,
+     "full": 250,
+     "mall": false,
+     "shop": "PET POINT",
+     "rating": 4.9,
+     "count": 5054,
+     "sold": 22400,
+     "ref": "L4816836324-22197254472"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     115
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-umb-uv",
+   "cat": "home",
+   "name": "ร่มพับกันแดดกันฝน กัน UV น้ำหนักเบา",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/sg-11134201-7reqm-m8zuuo8qoof619.webp",
+   "about": "",
+   "pros": [
+    "พับเล็ก ใส่กระเป๋าเรียนได้"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/gSqqvvUQ7",
+     "price": 29,
+     "full": 66,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 30000,
+     "ref": "?.26384873500"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/9fNfZStFq6",
+     "price": 58,
+     "full": 58,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.25931529041"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ0XN?t=p-i41gYJe-sFDgHpM",
+     "price": 51,
+     "full": 108,
+     "mall": false,
+     "shop": "zhuoman Bontiques",
+     "rating": 4.9,
+     "count": 12856,
+     "sold": 60700,
+     "ref": "L3689449354-13944163156"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ03c?t=p-i6HZWSK-sQluvkm",
+     "price": 48,
+     "full": 99,
+     "mall": false,
+     "shop": "SAMCHANG",
+     "rating": 4.9,
+     "count": 1643,
+     "sold": 13500,
+     "ref": "L5756460948-24527509800"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     29
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-umb-capsule",
+   "cat": "home",
+   "name": "ร่มแคปซูล พับจิ๋ว กัน UV",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zto-mthsicm3cd1ef7.webp",
+   "about": "",
+   "pros": [
+    "เล็กมาก พกติดกระเป๋าได้"
+   ],
+   "cons": [
+    "ร่มเล็ก ไม่เหมาะกับฝนหนักลมแรง",
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2gDvEbAxx3",
+     "price": 68,
+     "full": 213,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.21473279624"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/1LiXe9gRL8",
+     "price": 27,
+     "full": 108,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.16392669121"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     27
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-rain-coat",
+   "cat": "home",
+   "name": "เสื้อกันฝน EVA/PEVA แบบคลุม ใช้ซ้ำได้",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7rash-m8c6yyl23qq1da.webp",
+   "about": "",
+   "pros": [
+    "พับเก็บใส่กระเป๋าได้",
+    "ใช้ซ้ำได้"
+   ],
+   "cons": [
+    "ราคาเริ่มต้น ราคาจริงขึ้นกับตัวเลือก (ขนาด/สี/จำนวน)",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/AUwmZ1bneL",
+     "price": 32,
+     "full": 70,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 2000,
+     "ref": "?.28161812868"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/30qldFLsjQ",
+     "price": 59,
+     "full": 109,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 10000,
+     "ref": "?.26062384690"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2Lb4q0sjCO",
+     "price": 23,
+     "full": 100,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee (2)",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.10437508937"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ0eN?t=p-i5A09aN-sLHlA78",
+     "price": 23,
+     "full": 49,
+     "mall": false,
+     "shop": "Moris shop",
+     "rating": 5,
+     "count": 1874,
+     "sold": 13000,
+     "ref": "L4728464371-19501227482"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ0VA?t=p-i5Bb4Q9-sLO5mzV",
+     "price": 32,
+     "full": 96,
+     "mall": false,
+     "shop": "Cocoblueshop",
+     "rating": 4.9,
+     "count": 2585,
+     "sold": 12800,
+     "ref": "L4752038989-19594801501"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     23
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-rain-suit",
+   "cat": "home",
+   "name": "ชุดกันฝนเสื้อพร้อมกางเกง มีแถบสะท้อนแสง",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81zth-mornzj8490qp4f.webp",
+   "about": "",
+   "pros": [
+    "กันได้ทั้งตัว เหมาะขี่มอเตอร์ไซค์"
+   ],
+   "cons": [
+    "เช็กไซซ์และแถบสะท้อนแสงของแต่ละร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/A00Vy78hvX",
+     "price": 129,
+     "full": 258,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 325,
+     "ref": "?.18290173442"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ0Uf?t=p-i2opirl-sJnubUD",
+     "price": 100,
+     "full": 199,
+     "mall": false,
+     "shop": "go ahead-shop",
+     "rating": 4.9,
+     "count": 8639,
+     "sold": 22900,
+     "ref": "L2583409661-18144054741"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ0gm?t=p-i5pNt4l-sOluf8q",
+     "price": 99,
+     "full": 199,
+     "mall": false,
+     "shop": "Kerena",
+     "rating": 4.9,
+     "count": 3846,
+     "sold": 12200,
+     "ref": "L5339950555-22695180280"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ0Tx?t=p-i5TO5qf-sN8J1Qu",
+     "price": 119,
+     "full": 269,
+     "mall": false,
+     "shop": "Grace Vita",
+     "rating": 4.9,
+     "count": 4451,
+     "sold": 11800,
+     "ref": "L5014920261-21193799568"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     99
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-hose-set",
+   "cat": "home",
+   "name": "ชุดสายยางรดน้ำ 4 หุน พร้อมหัวฉีดและข้อต่อ",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-7r990-lx9j1z9w0yq7b6.webp",
+   "about": "",
+   "pros": [
+    "ครบชุด ต่อก๊อกใช้ได้เลย"
+   ],
+   "cons": [
+    "ราคาเริ่มต้นเป็นความยาวสั้นสุด"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/8KsHz4MU9j",
+     "price": 139,
+     "full": 139,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 3000,
+     "ref": "?.26204421431"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ0S0?t=p-i5Jp7Ax-s2EPP8eI",
+     "price": 135,
+     "full": 399,
+     "mall": false,
+     "shop": "DreamHome88",
+     "rating": 4.7,
+     "count": 4254,
+     "sold": 11900,
+     "ref": "L4873596859-126801730666"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     135
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
+  },
+  {
+   "id": "dm-hose-blue",
+   "cat": "home",
+   "name": "สายยางรดน้ำสีฟ้า 4 หุน 10–50 เมตร",
+   "brand": "",
+   "img": "https://down-bs-th.img.susercontent.com/th-11134207-81ztf-mrba6pq1f08w6c.webp",
+   "about": "",
+   "pros": [
+    "เลือกความยาวได้"
+   ],
+   "cons": [
+    "ราคาเริ่มต้นเป็นความยาวสั้นสุด",
+    "แต่ละร้านรุ่นและขนาดอาจต่างกันเล็กน้อย เช็กในหน้าร้านก่อนสั่ง"
+   ],
+   "opinion": "",
+   "offers": [
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/80FRaSbmLF",
+     "price": 64,
+     "full": 156,
+     "mall": false,
+     "shop": "ร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 1000,
+     "ref": "?.24289076081"
+    },
+    {
+     "plat": "Shopee",
+     "url": "https://s.shopee.co.th/2gDvEf8JpQ",
+     "price": 85,
+     "full": 139,
+     "mall": false,
+     "shop": "อีกร้านบน Shopee",
+     "rating": 0,
+     "count": 0,
+     "sold": 728,
+     "ref": "?.41957619853"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ0ir?t=p-i5YYRX1-sNRVwj6",
+     "price": 155,
+     "full": 420,
+     "mall": false,
+     "shop": "LK THAI",
+     "rating": 4.9,
+     "count": 8768,
+     "sold": 29300,
+     "ref": "L5091268571-21477630124"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ0Rx?t=p-i5aR2po-sPRUy2K",
+     "price": 159,
+     "full": 358,
+     "mall": false,
+     "shop": "SATAS TOOL",
+     "rating": 4.9,
+     "count": 4451,
+     "sold": 13400,
+     "ref": "L5119058012-23309662496"
+    },
+    {
+     "plat": "Lazada",
+     "url": "https://s.lazada.co.th/s.0sQ0jq?t=p-i6K6Jem-sQvJUgD",
+     "price": 101,
+     "full": 296,
+     "mall": false,
+     "shop": "HomeSweetHome5599",
+     "rating": 4.9,
+     "count": 7737,
+     "sold": 24600,
+     "ref": "L5793829244-24666350953"
+    }
+   ],
+   "history": [
+    [
+     "2026-12-31",
+     64
+    ]
+   ],
+   "rev": 1798731428108,
+   "added": "2026-12-31",
+   "updated": "2026-12-31"
   }
  ],
- "exported": "2026-12-31T15:32:43.118Z"
+ "exported": "2026-12-31T15:37:45.231Z"
 }
