@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798736944531,
+  "version": 1798737559865,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -22825,7 +22825,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkC87?t=p-i4Epm4r-sGFU62s",
-     "price": 169,
+     "price": 157,
      "full": 178,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -22855,11 +22855,15 @@
     [
      "2026-12-30",
      138
+    ],
+    [
+     "2027-01-01",
+     138
     ]
    ],
-   "rev": 1798586759906,
+   "rev": 1798737545179,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-tros-pro",
@@ -22901,7 +22905,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCjF?t=p-iHa7W3q-s2EYg3gs",
-     "price": 199,
+     "price": 185,
      "full": 300,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -22931,11 +22935,15 @@
     [
      "2026-12-30",
      153
+    ],
+    [
+     "2027-01-01",
+     153
     ]
    ],
-   "rev": 1798596359895,
+   "rev": 1798737545184,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-tros-pump",
@@ -22965,7 +22973,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCjz?t=p-iHbsgOM-s2Ej8d64",
-     "price": 138,
+     "price": 128,
      "full": 138,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -22977,7 +22985,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCQc?t=p-i3iXKSy-s2EiKrOG",
-     "price": 138,
+     "price": 128,
      "full": 138,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -23011,11 +23019,15 @@
     [
      "2026-12-30",
      138
+    ],
+    [
+     "2027-01-01",
+     128
     ]
    ],
-   "rev": 1798585552283,
+   "rev": 1798737545199,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-tros-refill",
@@ -23227,11 +23239,15 @@
     [
      "2026-12-30",
      219
+    ],
+    [
+     "2027-01-01",
+     219
     ]
    ],
-   "rev": 1798608782515,
+   "rev": 1798737545199,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-dove-set",
@@ -23261,7 +23277,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkC9u?t=p-iHZGz6h-s2EP0B2A",
-     "price": 219,
+     "price": 249,
      "full": 398,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -23295,11 +23311,15 @@
     [
      "2026-12-30",
      219
+    ],
+    [
+     "2027-01-01",
+     219
     ]
    ],
-   "rev": 1798581337463,
+   "rev": 1798737545207,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-tresemme-set",
@@ -23329,7 +23349,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCkf?t=p-iHZ17rL-s2EMOD69",
-     "price": 249,
+     "price": 370,
      "full": 398,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -23363,11 +23383,15 @@
     [
      "2026-12-31",
      249
+    ],
+    [
+     "2027-01-01",
+     249
     ]
    ],
-   "rev": 1798730517852,
+   "rev": 1798737545213,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-rejoice-set",
@@ -23439,11 +23463,15 @@
     [
      "2026-12-30",
      170
+    ],
+    [
+     "2027-01-01",
+     170
     ]
    ],
-   "rev": 1798598751996,
+   "rev": 1798737545213,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-rejoice-900",
@@ -23473,7 +23501,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCPf?t=p-i55intQ-sKxFAZ4",
-     "price": 212,
+     "price": 202,
      "full": 259,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -23503,11 +23531,15 @@
     [
      "2026-12-30",
      201
+    ],
+    [
+     "2027-01-01",
+     201
     ]
    ],
-   "rev": 1798598750889,
+   "rev": 1798737545217,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-darlie-white2",
@@ -23537,7 +23569,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCPu?t=p-i5WtBDF-sNMLqB9",
-     "price": 125,
+     "price": 135,
      "full": 139,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -23583,11 +23615,15 @@
     [
      "2026-12-30",
      115
+    ],
+    [
+     "2027-01-01",
+     115
     ]
    ],
-   "rev": 1798600552769,
+   "rev": 1798737545222,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-systema-od3",
@@ -23617,7 +23653,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCO2?t=p-i5CKfnz-sLRNr5D",
-     "price": 159,
+     "price": 146,
      "full": 240,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -23647,11 +23683,15 @@
     [
      "2026-12-30",
      159
+    ],
+    [
+     "2027-01-01",
+     146
     ]
    ],
-   "rev": 1798599343981,
+   "rev": 1798737545225,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "bt-twin-ever",
@@ -24628,7 +24668,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0JlWSp?t=p-i6O2lOC-sRD03FD",
-     "price": 259,
+     "price": 241,
      "full": 538,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -24646,11 +24686,15 @@
     [
      "2026-12-30",
      259
+    ],
+    [
+     "2027-01-01",
+     241
     ]
    ],
-   "rev": 1798642533253,
+   "rev": 1798737545230,
    "added": "2026-12-29",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "pt-gaabor-n18a",
@@ -24701,11 +24745,15 @@
     [
      "2026-12-30",
      269
+    ],
+    [
+     "2027-01-01",
+     269
     ]
    ],
-   "rev": 1798642533787,
+   "rev": 1798737545230,
    "added": "2026-12-29",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "pt-gaabor-s25d",
@@ -28142,11 +28190,15 @@
     [
      "2026-12-31",
      23
+    ],
+    [
+     "2027-01-01",
+     23
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798737550890,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-rain-suit",
@@ -28180,7 +28232,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQ0gm?t=p-i5pNt4l-sOluf8q",
-     "price": 109,
+     "price": 99,
      "full": 199,
      "mall": false,
      "shop": "Kerena · ไซซ์ L",
@@ -28211,10 +28263,10 @@
     ],
     [
      "2027-01-01",
-     100
+     99
     ]
    ],
-   "rev": 1798736934221,
+   "rev": 1798737559844,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -28328,5 +28380,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2026-12-31T17:09:04.531Z"
+ "exported": "2026-12-31T17:19:19.865Z"
 }
