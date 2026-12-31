@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798745947182,
+  "version": 1798746547915,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -19469,7 +19469,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OiYwc?t=p-i35PVxk-sLdCCaU",
-     "price": 151,
+     "price": 139,
      "full": 390,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -19481,7 +19481,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OiYwU?t=p-imq8je-s7hte3C",
-     "price": 135,
+     "price": 127,
      "full": 490,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -19511,11 +19511,15 @@
     [
      "2026-12-30",
      135
+    ],
+    [
+     "2027-01-01",
+     127
     ]
    ],
-   "rev": 1798590941586,
+   "rev": 1798746533293,
    "added": "2026-12-22",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-vaseline-gluta",
@@ -19579,11 +19583,15 @@
     [
      "2026-12-31",
      129
+    ],
+    [
+     "2027-01-01",
+     129
     ]
    ],
-   "rev": 1798735735123,
+   "rev": 1798746533293,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-skintific-5x",
@@ -19613,7 +19621,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0Oicf4?t=p-i5RDY03-sMvYpHz",
-     "price": 359,
+     "price": 399,
      "full": 679,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -19647,11 +19655,15 @@
     [
      "2026-12-31",
      294
+    ],
+    [
+     "2027-01-01",
+     294
     ]
    ],
-   "rev": 1798735735123,
+   "rev": 1798746533297,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-medi-pad",
@@ -19681,7 +19693,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OiXfV?t=p-i6XbMXO-sS9ZjvU",
-     "price": 636,
+     "price": 675,
      "full": 2988,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -19693,7 +19705,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0Oi2cz?t=p-iHe8ACa-s2ErAGBO",
-     "price": 750,
+     "price": 698,
      "full": 1085,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -19727,11 +19739,15 @@
     [
      "2026-12-31",
      636
+    ],
+    [
+     "2027-01-01",
+     675
     ]
    ],
-   "rev": 1798735735123,
+   "rev": 1798746533308,
    "added": "2026-12-22",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "tt-medi-capsule",
@@ -26277,7 +26293,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQaF1?t=p-i11O32r-sPJnkJG",
-     "price": 99,
+     "price": 107,
      "full": 189,
      "mall": true,
      "shop": "BIN BIN MALL · ถัง+ผ้า 1 ผืน",
@@ -26290,7 +26306,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQav4?t=p-i4YiWne-sPJnVC8",
-     "price": 108,
+     "price": 105,
      "full": 299,
      "mall": true,
      "shop": "FlyingCat OfficiaI Store · ถัง+ผ้า 2 ผืน",
@@ -26324,7 +26340,7 @@
      99
     ]
    ],
-   "rev": 1798745338195,
+   "rev": 1798746544311,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -26963,11 +26979,15 @@
     [
      "2026-12-31",
      5
+    ],
+    [
+     "2027-01-01",
+     5
     ]
    ],
-   "rev": 1798733940641,
+   "rev": 1798746533253,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-seed-garden",
@@ -27174,11 +27194,15 @@
     [
      "2026-12-31",
      25
+    ],
+    [
+     "2027-01-01",
+     25
     ]
    ],
-   "rev": 1798734542213,
+   "rev": 1798746537656,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-tissue-30",
@@ -28189,11 +28213,15 @@
     [
      "2026-12-31",
      137
+    ],
+    [
+     "2027-01-01",
+     137
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798746547889,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-det-pao",
@@ -28614,7 +28642,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZEU?t=p-i5ZKRDg-sNUkHf8",
-     "price": 173,
+     "price": 168,
      "full": 432,
      "mall": false,
      "shop": "Took Lae Dee Thailand · ทุกลาย",
@@ -28629,11 +28657,15 @@
     [
      "2026-12-31",
      173
+    ],
+    [
+     "2027-01-01",
+     168
     ]
    ],
-   "rev": 1798733931183,
+   "rev": 1798746533274,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-deo-toilet",
@@ -28678,11 +28710,15 @@
     [
      "2026-12-31",
      7
+    ],
+    [
+     "2027-01-01",
+     7
     ]
    ],
-   "rev": 1798733457576,
+   "rev": 1798746533274,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-deo-shoe",
@@ -29164,7 +29200,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQ0S0?t=p-i5Jp7Ax-s2EPP8eI",
-     "price": 135,
+     "price": 187,
      "full": 399,
      "mall": false,
      "shop": "DreamHome88 · 20 เมตร",
@@ -29179,11 +29215,15 @@
     [
      "2026-12-31",
      135
+    ],
+    [
+     "2027-01-01",
+     187
     ]
    ],
-   "rev": 1798734535160,
+   "rev": 1798746533280,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-hose-blue",
@@ -29256,5 +29296,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2026-12-31T19:39:07.182Z"
+ "exported": "2026-12-31T19:49:07.915Z"
 }
