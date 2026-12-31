@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798747751838,
+  "version": 1798748337855,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -27481,7 +27481,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZTq?t=p-i2E3AIZ-s7DsZPr",
-     "price": 34,
+     "price": 40,
      "full": 40,
      "mall": true,
      "shop": "Sahapat",
@@ -27507,11 +27507,15 @@
     [
      "2026-12-31",
      31
+    ],
+    [
+     "2027-01-01",
+     31
     ]
    ],
-   "rev": 1798734548462,
+   "rev": 1798748337837,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-plate-set",
@@ -29328,5 +29332,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2026-12-31T20:09:11.838Z"
+ "exported": "2026-12-31T20:18:57.855Z"
 }
