@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798800081792,
+  "version": 1798800748891,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -16750,7 +16750,7 @@
      "sold": 4000,
      "ref": "1937806938.57672200723",
      "gone": true,
-     "goneHits": 1
+     "goneHits": 2
     }
    ],
    "history": [
@@ -27299,7 +27299,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQazn?t=p-i2sogT5-sAMRmSe",
-     "price": 657,
+     "price": 650,
      "full": 1290,
      "mall": false,
      "shop": "SMARTHOME Store Mall",
@@ -27319,7 +27319,7 @@
      441
     ]
    ],
-   "rev": 1798747139903,
+   "rev": 1798800716094,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -29836,5 +29836,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T10:41:21.792Z"
+ "exported": "2027-01-01T10:52:28.891Z"
 }
