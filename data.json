@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798801283349,
+  "version": 1798801890493,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -27444,7 +27444,7 @@
      7
     ]
    ],
-   "rev": 1798801280051,
+   "rev": 1798801890473,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -29671,7 +29671,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQ0Uf?t=p-i2opirl-sJnubUD",
-     "price": 100,
+     "price": 95,
      "full": 199,
      "mall": false,
      "shop": "go ahead-shop · เสื้อ+กางเกง L",
@@ -29715,10 +29715,10 @@
     ],
     [
      "2027-01-01",
-     99
+     95
     ]
    ],
-   "rev": 1798755766690,
+   "rev": 1798801880988,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -29784,8 +29784,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQ0ir?t=p-i5YYRX1-sNRVwj6",
-     "price": 154,
-     "full": 420,
+     "price": 83,
+     "full": 210,
      "mall": false,
      "shop": "LK THAI · 10 เมตร",
      "rating": 4.9,
@@ -29831,10 +29831,10 @@
      68
     ]
    ],
-   "rev": 1798757520206,
+   "rev": 1798801883626,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T11:01:23.349Z"
+ "exported": "2027-01-01T11:11:30.493Z"
 }
