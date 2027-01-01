@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798780328139,
+  "version": 1798780924449,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -13803,7 +13803,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0jDJer?t=p-i6LrF60-sR34EhL",
-     "price": 126,
+     "price": 131,
      "full": 340,
      "mall": true,
      "shop": "LazMall",
@@ -13859,7 +13859,7 @@
      126
     ]
    ],
-   "rev": 1798743529174,
+   "rev": 1798780920435,
    "added": "2026-12-18",
    "updated": "2027-01-01"
   },
@@ -29674,5 +29674,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T05:12:08.139Z"
+ "exported": "2027-01-01T05:22:04.449Z"
 }
