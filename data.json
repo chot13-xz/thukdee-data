@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798781538201,
+  "version": 1798782125007,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -2194,7 +2194,7 @@
     {
      "plat": "Shopee",
      "url": "https://shopee.co.th/universal-link/product/1744489996/45657036012?utm_source=an_15328100484&utm_medium=affiliates&utm_campaign=-&utm_content=thukdee----",
-     "price": 129,
+     "price": 125,
      "full": 207,
      "mall": false,
      "shop": "ร้านบน Shopee",
@@ -2220,11 +2220,15 @@
     [
      "2026-12-28",
      129
+    ],
+    [
+     "2027-01-01",
+     125
     ]
    ],
-   "rev": 1798448256475,
+   "rev": 1798782095145,
    "added": "2026-12-21",
-   "updated": "2026-12-28"
+   "updated": "2027-01-01"
   },
   {
    "id": "sp-42175130918",
@@ -2684,11 +2688,15 @@
     [
      "2026-12-28",
      120
+    ],
+    [
+     "2027-01-01",
+     120
     ]
    ],
-   "rev": 1798448855460,
+   "rev": 1798782095145,
    "added": "2026-12-17",
-   "updated": "2026-12-28"
+   "updated": "2027-01-01"
   },
   {
    "id": "s-9pgjj5ytxh",
@@ -3044,8 +3052,8 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/6AnQwOCmtE",
-     "price": 460,
-     "full": 460,
+     "price": 461,
+     "full": 461,
      "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
@@ -3100,7 +3108,7 @@
      377
     ]
    ],
-   "rev": 1798756922504,
+   "rev": 1798782095153,
    "added": "2026-12-17",
    "updated": "2027-01-01"
   },
@@ -10291,7 +10299,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0QaaNX?t=p-i4gPRNl-sIc2gCb",
-     "price": 539,
+     "price": 586,
      "full": 610,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -10343,7 +10351,7 @@
      539
     ]
    ],
-   "rev": 1798743529186,
+   "rev": 1798782110051,
    "added": "2026-12-17",
    "updated": "2027-01-01"
   },
@@ -12901,7 +12909,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/70MY63OSND",
-     "price": 279,
+     "price": 349,
      "full": 350,
      "mall": true,
      "shop": "ร้านบน Shopee",
@@ -12913,7 +12921,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/9AR7KPDYW2",
-     "price": 296,
+     "price": 399,
      "full": 399,
      "mall": false,
      "shop": "อีกร้านบน Shopee",
@@ -12951,11 +12959,15 @@
     [
      "2026-12-30",
      279
+    ],
+    [
+     "2027-01-01",
+     296
     ]
    ],
-   "rev": 1798599364445,
+   "rev": 1798782111923,
    "added": "2026-12-17",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "srichand-glow",
@@ -12971,7 +12983,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/BWDxV1Smq",
-     "price": 279,
+     "price": 349,
      "full": 350,
      "mall": true,
      "shop": "ร้านบน Shopee",
@@ -12997,11 +13009,15 @@
     [
      "2026-12-30",
      279
+    ],
+    [
+     "2027-01-01",
+     349
     ]
    ],
-   "rev": 1798599345590,
+   "rev": 1798782120026,
    "added": "2026-12-17",
-   "updated": "2026-12-30"
+   "updated": "2027-01-01"
   },
   {
    "id": "lz-monster-mqt52",
@@ -13139,8 +13155,8 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/9AR7KQZHtZ",
-     "price": 314,
-     "full": 314,
+     "price": 254,
+     "full": 254,
      "mall": true,
      "shop": "ร้านบน Shopee",
      "rating": 0,
@@ -13192,10 +13208,10 @@
     ],
     [
      "2027-01-01",
-     291
+     254
     ]
    ],
-   "rev": 1798779711645,
+   "rev": 1798782124975,
    "added": "2026-12-18",
    "updated": "2027-01-01"
   },
@@ -15055,7 +15071,7 @@
      236
     ]
    ],
-   "rev": 1798743529181,
+   "rev": 1798782101970,
    "added": "2026-12-18",
    "updated": "2027-01-01"
   },
@@ -16117,7 +16133,7 @@
      122
     ]
    ],
-   "rev": 1798774908150,
+   "rev": 1798782108474,
    "added": "2026-12-18",
    "updated": "2027-01-01"
   },
@@ -16205,7 +16221,7 @@
      108
     ]
    ],
-   "rev": 1798743529183,
+   "rev": 1798782116562,
    "added": "2026-12-18",
    "updated": "2027-01-01"
   },
@@ -29694,5 +29710,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T05:32:18.201Z"
+ "exported": "2027-01-01T05:42:05.007Z"
 }
