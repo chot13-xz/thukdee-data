@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798803851270,
+  "version": 1798804386897,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -10702,7 +10702,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/50bThJESUp",
-     "price": 501,
+     "price": 559,
      "full": 578,
      "mall": false,
      "shop": "ร้านบน Shopee",
@@ -10714,7 +10714,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/2qX3mevbyg",
-     "price": 501,
+     "price": 559,
      "full": 578,
      "mall": false,
      "shop": "อีกร้านบน Shopee",
@@ -10758,7 +10758,7 @@
      501
     ]
    ],
-   "rev": 1798771924778,
+   "rev": 1798804364510,
    "added": "2026-12-17",
    "updated": "2027-01-01"
   },
@@ -19424,7 +19424,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/6VQM8k7Z1f",
-     "price": 209,
+     "price": 219,
      "full": 378,
      "mall": false,
      "shop": "อีกร้านบน Shopee",
@@ -19484,7 +19484,7 @@
      199
     ]
    ],
-   "rev": 1798803834357,
+   "rev": 1798804371928,
    "added": "2026-12-20",
    "updated": "2027-01-01"
   },
@@ -20993,7 +20993,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/7KzVwvXbSY",
-     "price": 175,
+     "price": 199,
      "full": 199,
      "mall": true,
      "shop": "ร้านบน Shopee",
@@ -21069,7 +21069,7 @@
      175
     ]
    ],
-   "rev": 1798755745191,
+   "rev": 1798804364518,
    "added": "2026-12-22",
    "updated": "2027-01-01"
   },
@@ -24589,7 +24589,7 @@
      249
     ]
    ],
-   "rev": 1798765306071,
+   "rev": 1798804378842,
    "added": "2026-12-22",
    "updated": "2027-01-01"
   },
@@ -25041,7 +25041,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/30qWuu9LMX",
-     "price": 190,
+     "price": 199,
      "full": 207,
      "mall": true,
      "shop": "ร้านบน Shopee",
@@ -25093,7 +25093,7 @@
      163
     ]
    ],
-   "rev": 1798758727145,
+   "rev": 1798804386889,
    "added": "2026-12-22",
    "updated": "2027-01-01"
   },
@@ -28432,8 +28432,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZ83?t=p-i4Td2FD-sHVHSZC",
-     "price": 10,
-     "full": 13,
+     "price": 4,
+     "full": 8,
      "mall": false,
      "shop": "Nplantpot · 6 นิ้ว",
      "rating": 5,
@@ -28479,7 +28479,7 @@
      2
     ]
    ],
-   "rev": 1798745931184,
+   "rev": 1798804374628,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -28571,11 +28571,15 @@
     [
      "2026-12-31",
      60
+    ],
+    [
+     "2027-01-01",
+     60
     ]
    ],
-   "rev": 1798735749535,
+   "rev": 1798804383636,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-shelf-steel",
@@ -28654,11 +28658,15 @@
     [
      "2026-12-31",
      55
+    ],
+    [
+     "2027-01-01",
+     55
     ]
    ],
-   "rev": 1798735750168,
+   "rev": 1798804379960,
    "added": "2026-12-31",
-   "updated": "2026-12-31"
+   "updated": "2027-01-01"
   },
   {
    "id": "dm-broom-rubber",
@@ -29840,5 +29848,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T11:44:11.270Z"
+ "exported": "2027-01-01T11:53:06.897Z"
 }
