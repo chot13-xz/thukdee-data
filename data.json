@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798797194067,
+  "version": 1798797743953,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -16745,7 +16745,8 @@
      "count": 0,
      "sold": 4000,
      "ref": "1937806938.57672200723",
-     "gone": true
+     "gone": true,
+     "goneHits": 1
     }
    ],
    "history": [
@@ -27463,7 +27464,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZ0Y?t=p-i3QM886-sCl7P9A",
-     "price": 6,
+     "price": 9,
      "full": 12,
      "mall": false,
      "shop": "Local Seeds · เกือบทุกชนิด",
@@ -27508,7 +27509,7 @@
      5
     ]
    ],
-   "rev": 1798746533253,
+   "rev": 1798797699976,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -29177,7 +29178,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZEU?t=p-i5ZKRDg-sNUkHf8",
-     "price": 168,
+     "price": 216,
      "full": 432,
      "mall": false,
      "shop": "Took Lae Dee Thailand · ทุกลาย",
@@ -29198,7 +29199,7 @@
      168
     ]
    ],
-   "rev": 1798746533274,
+   "rev": 1798797704587,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -29831,5 +29832,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T09:53:14.067Z"
+ "exported": "2027-01-01T10:02:23.953Z"
 }
