@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798800748891,
+  "version": 1798801283349,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -27044,7 +27044,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQaxM?t=p-i6A4eT1-sQFwxNq",
-     "price": 26,
+     "price": 29,
      "full": 87,
      "mall": true,
      "shop": "อิมิโล · ทุกสี",
@@ -27065,7 +27065,7 @@
      18
     ]
    ],
-   "rev": 1798747147196,
+   "rev": 1798801282585,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -27411,8 +27411,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZaN?t=p-i5GMEFk-sLsdos5",
-     "price": 8,
-     "full": 8,
+     "price": 12,
+     "full": 12,
      "mall": false,
      "shop": "เมล็ดพันธุ์ ผักสวนครัว · เกือบทุกชนิด",
      "rating": 5,
@@ -27444,7 +27444,7 @@
      7
     ]
    ],
-   "rev": 1798758120767,
+   "rev": 1798801280051,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -29836,5 +29836,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T10:52:28.891Z"
+ "exported": "2027-01-01T11:01:23.349Z"
 }
