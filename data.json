@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798788138064,
+  "version": 1798788721062,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -19874,7 +19874,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OibFn?t=p-i6ENigc-s2ECiO1x",
-     "price": 441,
+     "price": 465,
      "full": 500,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -19914,7 +19914,7 @@
      441
     ]
    ],
-   "rev": 1798744727184,
+   "rev": 1798788699002,
    "added": "2026-12-22",
    "updated": "2027-01-01"
   },
@@ -23690,7 +23690,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZUY?t=p-i2Uxm8Y-s8OonaI",
-     "price": 78,
+     "price": 85,
      "full": 88,
      "mall": true,
      "shop": "Big C",
@@ -23738,7 +23738,7 @@
      59
     ]
    ],
-   "rev": 1798744727189,
+   "rev": 1798788708252,
    "added": "2026-12-22",
    "updated": "2027-01-01"
   },
@@ -29813,5 +29813,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T07:22:18.064Z"
+ "exported": "2027-01-01T07:32:01.062Z"
 }
