@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798804913199,
+  "version": 1798806679914,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -29304,8 +29304,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZCC?t=p-i5flGBR-sRevJli",
-     "price": 13,
-     "full": 30,
+     "price": 25,
+     "full": 39,
      "mall": false,
      "shop": "BLIVO · สเปรย์ 1 ขวด",
      "rating": 4.9,
@@ -29325,7 +29325,7 @@
      13
     ]
    ],
-   "rev": 1798736938412,
+   "rev": 1798806679902,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -29852,5 +29852,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T12:01:53.199Z"
+ "exported": "2027-01-01T12:31:19.914Z"
 }
