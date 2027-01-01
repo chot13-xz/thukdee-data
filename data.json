@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798806679914,
+  "version": 1798811552797,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -6610,7 +6610,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/40iwUkIE32",
-     "price": 419,
+     "price": 350,
      "full": 700,
      "mall": false,
      "shop": "ร้านบน Shopee",
@@ -6634,7 +6634,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/1gL6OCM9ij",
-     "price": 419,
+     "price": 350,
      "full": 419,
      "mall": false,
      "shop": "อีกร้านบน Shopee",
@@ -6690,7 +6690,7 @@
      322
     ]
    ],
-   "rev": 1798803822125,
+   "rev": 1798811535175,
    "added": "2026-12-17",
    "updated": "2027-01-01"
   },
@@ -6907,7 +6907,7 @@
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/6AnR4mLYIN",
      "price": 125,
-     "full": 200,
+     "full": 199,
      "mall": false,
      "shop": "ร้านบน Shopee",
      "rating": 0,
@@ -6931,7 +6931,7 @@
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/BWIbTMNqI",
      "price": 125,
-     "full": 125,
+     "full": 199,
      "mall": false,
      "shop": "อีกร้านบน Shopee",
      "rating": 0,
@@ -6943,7 +6943,7 @@
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/50bYMMGdHi",
      "price": 120,
-     "full": 125,
+     "full": 199,
      "mall": false,
      "shop": "อีกร้านบน Shopee (2)",
      "rating": 0,
@@ -6998,7 +6998,7 @@
      106
     ]
    ],
-   "rev": 1798803822128,
+   "rev": 1798811551715,
    "added": "2026-12-17",
    "updated": "2027-01-01"
   },
@@ -7679,8 +7679,8 @@
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/8AYVSXqknk",
      "price": 179,
-     "full": 221,
-     "mall": false,
+     "full": 219,
+     "mall": true,
      "shop": "ร้านบน Shopee",
      "rating": 0,
      "count": 0,
@@ -7758,7 +7758,7 @@
      165
     ]
    ],
-   "rev": 1798780299160,
+   "rev": 1798811552780,
    "added": "2026-12-17",
    "updated": "2027-01-01"
   },
@@ -29852,5 +29852,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T12:31:19.914Z"
+ "exported": "2027-01-01T13:52:32.797Z"
 }
