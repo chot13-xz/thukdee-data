@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798798343174,
+  "version": 1798799485625,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -26813,7 +26813,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQaF1?t=p-i11O32r-sPJnkJG",
-     "price": 107,
+     "price": 115,
      "full": 189,
      "mall": true,
      "shop": "BIN BIN MALL · ถัง+ผ้า 1 ผืน",
@@ -26826,7 +26826,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQav4?t=p-i4YiWne-sPJnVC8",
-     "price": 105,
+     "price": 114,
      "full": 299,
      "mall": true,
      "shop": "FlyingCat OfficiaI Store · ถัง+ผ้า 2 ผืน",
@@ -26860,7 +26860,7 @@
      99
     ]
    ],
-   "rev": 1798791723390,
+   "rev": 1798799479950,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -29836,5 +29836,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T10:12:23.174Z"
+ "exported": "2027-01-01T10:31:25.625Z"
 }
