@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798779734967,
+  "version": 1798780328139,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -7621,7 +7621,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/8AYVSXqknk",
-     "price": 165,
+     "price": 179,
      "full": 221,
      "mall": false,
      "shop": "ร้านบน Shopee",
@@ -7645,8 +7645,8 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/6q3CXnUvhv",
-     "price": 165,
-     "full": 165,
+     "price": 179,
+     "full": 179,
      "mall": false,
      "shop": "อีกร้านบน Shopee",
      "rating": 0,
@@ -7701,7 +7701,7 @@
      165
     ]
    ],
-   "rev": 1798768935616,
+   "rev": 1798780299160,
    "added": "2026-12-17",
    "updated": "2027-01-01"
   },
@@ -7781,7 +7781,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/1gL1ibjCGo",
-     "price": 72,
+     "price": 79,
      "full": 85,
      "mall": false,
      "shop": "ร้านบน Shopee",
@@ -7805,8 +7805,8 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/1qeWacZwt1",
-     "price": 72,
-     "full": 72,
+     "price": 79,
+     "full": 79,
      "mall": false,
      "shop": "อีกร้านบน Shopee",
      "rating": 0,
@@ -7861,7 +7861,7 @@
      72
     ]
    ],
-   "rev": 1798741135291,
+   "rev": 1798780299171,
    "added": "2026-12-17",
    "updated": "2027-01-01"
   },
@@ -13619,7 +13619,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0jDKW0?t=p-iw3wnU-s1tPHwQ",
-     "price": 1953,
+     "price": 2100,
      "full": 2230,
      "mall": true,
      "shop": "LazMall",
@@ -13687,7 +13687,7 @@
      1953
     ]
    ],
-   "rev": 1798770103146,
+   "rev": 1798780319986,
    "added": "2026-12-18",
    "updated": "2027-01-01"
   },
@@ -18671,7 +18671,7 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/A00EJ17QF3",
-     "price": 359,
+     "price": 334,
      "full": 359,
      "mall": true,
      "shop": "ร้านบน Shopee",
@@ -18743,7 +18743,7 @@
      285
     ]
    ],
-   "rev": 1798755745189,
+   "rev": 1798780299148,
    "added": "2026-12-20",
    "updated": "2027-01-01"
   },
@@ -29674,5 +29674,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T05:02:14.968Z"
+ "exported": "2027-01-01T05:12:08.139Z"
 }
