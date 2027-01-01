@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798802488615,
+  "version": 1798803091212,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -27694,8 +27694,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZdm?t=p-i3epqJu-sKMg1DB",
-     "price": 26,
-     "full": 26,
+     "price": 43,
+     "full": 45,
      "mall": false,
      "shop": "We garden shop · 1 กก.",
      "rating": 5,
@@ -27728,7 +27728,7 @@
      25
     ]
    ],
-   "rev": 1798746537656,
+   "rev": 1798803081169,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -29836,5 +29836,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T11:21:28.615Z"
+ "exported": "2027-01-01T11:31:31.212Z"
 }
