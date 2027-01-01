@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798796931742,
+  "version": 1798797194067,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -28301,7 +28301,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZMN?t=p-iBe8Sv-sP5CNPc",
-     "price": 185,
+     "price": 199,
      "full": 366,
      "mall": true,
      "shop": "Double Lock",
@@ -28321,7 +28321,7 @@
      185
     ]
    ],
-   "rev": 1798758733369,
+   "rev": 1798797129136,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -29831,5 +29831,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T09:48:51.742Z"
+ "exported": "2027-01-01T09:53:14.067Z"
 }
