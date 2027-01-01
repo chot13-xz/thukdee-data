@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798793499014,
+  "version": 1798795936371,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -28583,7 +28583,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZM6?t=p-i5TGICy-sNGWDoU",
-     "price": 348,
+     "price": 359,
      "full": 678,
      "mall": false,
      "shop": "AIBG · 3 ชั้น 60x30x100",
@@ -28604,7 +28604,7 @@
      348
     ]
    ],
-   "rev": 1798745931189,
+   "rev": 1798795915589,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -29827,5 +29827,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T08:51:39.014Z"
+ "exported": "2027-01-01T09:32:16.371Z"
 }
