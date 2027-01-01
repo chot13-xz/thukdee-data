@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798801890493,
+  "version": 1798802488615,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -28929,8 +28929,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZrv?t=p-i5hDg8c-sPtcLWm",
-     "price": 93,
-     "full": 285,
+     "price": 129,
+     "full": 387,
      "mall": false,
      "shop": "Aiwater · 4 ชั้น 45 ซม.",
      "rating": 4.9,
@@ -28963,7 +28963,7 @@
      93
     ]
    ],
-   "rev": 1798745931192,
+   "rev": 1798802478167,
    "added": "2026-12-31",
    "updated": "2027-01-01"
   },
@@ -29836,5 +29836,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-01T11:11:30.493Z"
+ "exported": "2027-01-01T11:21:28.615Z"
 }
