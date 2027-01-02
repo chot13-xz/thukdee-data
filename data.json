@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798875116271,
+  "version": 1798894785372,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -7026,9 +7026,9 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/70MY4JblYb",
-     "price": 135,
-     "full": 642,
-     "mall": false,
+     "price": 44,
+     "full": 899,
+     "mall": true,
      "shop": "ร้านบน Shopee",
      "rating": 0,
      "count": 0,
@@ -7050,9 +7050,9 @@
     {
      "plat": "Shopee",
      "url": "https://s.shopee.co.th/2BHMzAER09",
-     "price": 135,
-     "full": 149,
-     "mall": false,
+     "price": 44,
+     "full": 899,
+     "mall": true,
      "shop": "อีกร้านบน Shopee",
      "rating": 0,
      "count": 0,
@@ -7116,11 +7116,15 @@
     [
      "2027-01-01",
      122
+    ],
+    [
+     "2027-01-02",
+     44
     ]
    ],
-   "rev": 1798803822132,
+   "rev": 1798894774364,
    "added": "2026-12-17",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "id": "s-70my4jou3x",
@@ -24059,11 +24063,15 @@
     [
      "2027-01-01",
      138
+    ],
+    [
+     "2027-01-02",
+     138
     ]
    ],
-   "rev": 1798770120486,
+   "rev": 1798894764498,
    "added": "2026-12-22",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "id": "bt-tros-pro",
@@ -24105,7 +24113,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCjF?t=p-iHa7W3q-s2EYg3gs",
-     "price": 199,
+     "price": 185,
      "full": 300,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -24145,7 +24153,7 @@
      154
     ]
    ],
-   "rev": 1798875111774,
+   "rev": 1798894770314,
    "added": "2026-12-22",
    "updated": "2027-01-02"
   },
@@ -24177,7 +24185,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCjz?t=p-iHbsgOM-s2Ej8d64",
-     "price": 138,
+     "price": 127,
      "full": 138,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -24189,7 +24197,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCQc?t=p-i3iXKSy-s2EiKrOG",
-     "price": 138,
+     "price": 127,
      "full": 138,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -24227,11 +24235,15 @@
     [
      "2027-01-01",
      128
+    ],
+    [
+     "2027-01-02",
+     127
     ]
    ],
-   "rev": 1798753728710,
+   "rev": 1798894785350,
    "added": "2026-12-22",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "id": "bt-tros-refill",
@@ -29876,5 +29888,5 @@
    "updated": "2027-01-01"
   }
  ],
- "exported": "2027-01-02T07:31:56.271Z"
+ "exported": "2027-01-02T12:59:45.372Z"
 }
