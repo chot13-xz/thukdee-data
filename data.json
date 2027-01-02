@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798904528351,
+  "version": 1798905171516,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -21681,7 +21681,7 @@
      199
     ]
    ],
-   "rev": 1798897327219,
+   "rev": 1798905129836,
    "added": "2026-12-22",
    "updated": "2027-01-02"
   },
@@ -21905,7 +21905,7 @@
      489
     ]
    ],
-   "rev": 1798897325287,
+   "rev": 1798905128601,
    "added": "2026-12-22",
    "updated": "2027-01-02"
   },
@@ -25565,7 +25565,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0OkCPu?t=p-i5WtBDF-sNMLqB9",
-     "price": 124,
+     "price": 126,
      "full": 139,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -25621,7 +25621,7 @@
      115
     ]
    ],
-   "rev": 1798897326749,
+   "rev": 1798905100895,
    "added": "2026-12-22",
    "updated": "2027-01-02"
   },
@@ -27852,7 +27852,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQaEb?t=p-i3MuSmf-sKlVg8l",
-     "price": 59,
+     "price": 69,
      "full": 129,
      "mall": false,
      "shop": "Blue Whale Healthy Lifestyl · ม็อบ+ผ้า 2",
@@ -27871,11 +27871,15 @@
     [
      "2027-01-01",
      59
+    ],
+    [
+     "2027-01-02",
+     69
     ]
    ],
-   "rev": 1798745931168,
+   "rev": 1798905119671,
    "added": "2026-12-31",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "id": "dm-hanger-sil",
@@ -28483,7 +28487,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZ1j?t=p-i5QXTn9-sMr2kBE",
-     "price": 3,
+     "price": 5,
      "full": 7,
      "mall": false,
      "shop": "KTY plant · ส่วนใหญ่",
@@ -28514,11 +28518,15 @@
     [
      "2027-01-01",
      2
+    ],
+    [
+     "2027-01-02",
+     2
     ]
    ],
-   "rev": 1798758709527,
+   "rev": 1798905114066,
    "added": "2026-12-31",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "id": "dm-soil-1kg",
@@ -28689,8 +28697,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZVU?t=p-i5RqUbK-sMzLeZe",
-     "price": 85,
-     "full": 199,
+     "price": 159,
+     "full": 380,
      "mall": false,
      "shop": "XTJ.Soft · 30 ห่อ",
      "rating": 4.8,
@@ -28721,11 +28729,15 @@
     [
      "2027-01-01",
      59
+    ],
+    [
+     "2027-01-02",
+     59
     ]
    ],
-   "rev": 1798745931177,
+   "rev": 1798905138876,
    "added": "2026-12-31",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "id": "dm-tissue-paseo",
@@ -30876,5 +30888,5 @@
    "updated": "2027-01-02"
   }
  ],
- "exported": "2027-01-02T15:42:08.351Z"
+ "exported": "2027-01-02T15:52:51.516Z"
 }
