@@ -1,6 +1,6 @@
 {
  "site": {
-  "version": 1798905740032,
+  "version": 1798906331920,
   "affId": "15328100484",
   "contactEmail": "",
   "lineId": "",
@@ -2586,7 +2586,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0kHAup?t=p-iHls6Ck-s2FJXe9P",
-     "price": 167,
+     "price": 182,
      "full": 498,
      "mall": false,
      "shop": "อีกร้านบน Lazada",
@@ -2646,7 +2646,7 @@
      167
     ]
    ],
-   "rev": 1798896109377,
+   "rev": 1798906300895,
    "added": "2026-12-17",
    "updated": "2027-01-02"
   },
@@ -3278,7 +3278,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0jAvgC?t=p-i1KzPKQ-sLWmZOh",
-     "price": 271,
+     "price": 279,
      "full": 649,
      "mall": false,
      "shop": "ร้านบน Lazada",
@@ -3334,7 +3334,7 @@
      271
     ]
    ],
-   "rev": 1798894885936,
+   "rev": 1798906300900,
    "added": "2026-12-17",
    "updated": "2027-01-02"
   },
@@ -20016,7 +20016,7 @@
      199
     ]
    ],
-   "rev": 1798905723495,
+   "rev": 1798906321454,
    "added": "2026-12-20",
    "updated": "2027-01-02"
   },
@@ -25381,7 +25381,7 @@
      186
     ]
    ],
-   "rev": 1798898535399,
+   "rev": 1798906331858,
    "added": "2026-12-22",
    "updated": "2027-01-02"
   },
@@ -29088,7 +29088,7 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZR3?t=p-i675XxG-sQ0qWNK",
-     "price": 13,
+     "price": 21,
      "full": 58,
      "mall": false,
      "shop": "JOYBOSบ้าน · ช้อน+ส้อม",
@@ -29113,7 +29113,7 @@
      13
     ]
    ],
-   "rev": 1798905740026,
+   "rev": 1798906313699,
    "added": "2026-12-31",
    "updated": "2027-01-02"
   },
@@ -29208,11 +29208,15 @@
     [
      "2027-01-01",
      89
+    ],
+    [
+     "2027-01-02",
+     89
     ]
    ],
-   "rev": 1798745931184,
+   "rev": 1798906320711,
    "added": "2026-12-31",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "id": "dm-pot-handle",
@@ -29429,8 +29433,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZ9H?t=p-i5wvta8-sPF7hJN",
-     "price": 2,
-     "full": 5,
+     "price": 4,
+     "full": 10,
      "mall": false,
      "shop": "KTY plant · 6 นิ้ว",
      "rating": 5,
@@ -29442,8 +29446,8 @@
     {
      "plat": "Lazada",
      "url": "https://s.lazada.co.th/s.0sQZlT?t=p-i4njv5N-s2EqKrt4",
-     "price": 10,
-     "full": 10,
+     "price": 4,
+     "full": 4,
      "mall": false,
      "shop": "Grow Tools · 6 นิ้ว",
      "rating": 4.9,
@@ -29461,11 +29465,15 @@
     [
      "2027-01-01",
      2
+    ],
+    [
+     "2027-01-02",
+     2
     ]
    ],
-   "rev": 1798804374628,
+   "rev": 1798906330621,
    "added": "2026-12-31",
-   "updated": "2027-01-01"
+   "updated": "2027-01-02"
   },
   {
    "id": "dm-pot-bella",
@@ -30900,5 +30908,5 @@
    "updated": "2027-01-02"
   }
  ],
- "exported": "2027-01-02T16:02:20.032Z"
+ "exported": "2027-01-02T16:12:11.920Z"
 }
